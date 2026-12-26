@@ -34,37 +34,263 @@
 <footer class="footer"><div><img src="premium-stitches-logo.svg" alt="Premium Stitches"><p>Elevated streetwear. Curated for you.</p></div><div><strong>HELP & INFORMATION</strong><br><a href="#">Shipping & Returns</a><br><a href="#">Contact</a><br><a href="#">Privacy Policy</a></div><div><strong>FOLLOW US</strong><br><a href="#">Instagram</a><br><br><span>Brand image sources: <a href="https://ksubi.com/">Ksubi</a> · <a href="https://purple-brand.com/">Purple Brand</a> · <a href="https://denimtears.com/">Denim Tears</a> · <a href="https://www.off---white.com/">Off-White</a> · <a href="https://www.godspeedstyle.com/">Godspeed</a></span><br><br>© PREMIUM STITCHES</div></footer>
 <div class="drawer-overlay" id="overlay"></div><aside class="cart-drawer" id="cart"><div class="drawer-head"><strong>YOUR BAG</strong><button id="cartClose" aria-label="Close bag">×</button></div><div id="cartItems" class="empty">Your bag is empty.</div><div id="cartTotal"></div><button class="checkout" id="checkout">CONTINUE TO CHECKOUT</button><p class="fineprint">Preview only. No payment is collected and no order is sent. Live checkout, shipping and inventory sync will be configured after the store owner approves the providers and Lightspeed connection.</p></aside>
 <script>
-const brands=[
-{name:'Ksubi',image:'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2026/02/03/ksubi-spring-2026-collection-future-memory-release-info-16.jpg?cbr=1&fit=max&q=75&w=800',source:'https://ksubi.com/'},
-{name:'Purple Brand',image:'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',source:'https://purple-brand.com/'},
-{name:'Denim Tears',image:'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',source:'https://denimtears.com/'},
-{name:'Off-White',image:'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',source:'https://www.off---white.com/'},
-{name:'Godspeed',image:'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp',source:'https://www.godspeedstyle.com/'}
-];
-const categories=['All','Tops','Denim','Outerwear','Accessories'];
-const products=[
-{id:1,name:'Graphic Logo Tee',brand:'Off-White',category:'Tops',price:95,image:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80',tag:'NEW'},
-{id:2,name:'Relaxed Graphic Hoodie',brand:'Godspeed',category:'Tops',price:145,image:'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80',tag:'FEATURED'},
-{id:3,name:'Distressed Premium Denim',brand:'Purple Brand',category:'Denim',price:298,image:'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80',tag:'NEW'},
-{id:4,name:'Statement Denim Jacket',brand:'Ksubi',category:'Outerwear',price:245,image:'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80',tag:'EXCLUSIVE'},
-{id:5,name:'Everyday Logo Tee',brand:'Denim Tears',category:'Tops',price:110,image:'https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=800&q=80',tag:'NEW'},
-{id:6,name:'Classic Streetwear Denim',brand:'Ksubi',category:'Denim',price:220,image:'https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=800&q=80',tag:'POPULAR'},
-{id:7,name:'Utility Outerwear',brand:'Off-White',category:'Outerwear',price:390,image:'https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=800&q=80',tag:'FEATURED'},
-{id:8,name:'Signature Cap',brand:'Godspeed',category:'Accessories',price:65,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80',tag:'NEW'}
-];
-let activeBrand='All',activeCategory='All',query='',bag=[];
-const money=n=>'$'+n.toFixed(2);
-const brandGrid=document.getElementById('brandGrid');
-brandGrid.innerHTML=brands.map(b=>`<a class="brand-card" href="#shop" data-brand="${b.name}"><img src="${b.image}" alt="${b.name} fashion campaign" loading="lazy"><strong>${b.name.toUpperCase()}</strong><span>SHOP COLLECTION →</span></a>`).join('');
-function card(p){return `<article class="product-card"><div class="product-image"><span class="product-tag">${p.tag}</span><img src="${p.image}" alt="${p.name}" loading="lazy"></div><div class="product-info"><div class="product-brand">${p.brand.toUpperCase()}</div><div class="product-name">${p.name}</div><div class="product-meta"><span>${p.category}</span><strong>${money(p.price)}</strong></div><button class="add-button" data-add="${p.id}">ADD TO BAG</button></div></article>`}
-function renderProducts(){const filtered=products.filter(p=>(activeBrand==='All'||p.brand===activeBrand)&&(activeCategory==='All'||p.category===activeCategory)&&(`${p.name} ${p.brand} ${p.category}`.toLowerCase().includes(query.toLowerCase())));document.getElementById('allProducts').innerHTML=filtered.length?filtered.map(card).join(''):'<div class="empty">No demo products match this selection.</div>';document.getElementById('shopHeading').textContent=activeBrand!=='All'?activeBrand.toUpperCase():activeCategory!=='All'?activeCategory.toUpperCase():'SHOP ALL';}
-function renderFilters(){document.getElementById('filters').innerHTML=categories.map(c=>`<button class="filter ${activeCategory===c?'active':''}" data-category="${c}">${c.toUpperCase()}</button>`).join('')}
-document.getElementById('newProducts').innerHTML=products.slice(0,4).map(card).join('');renderFilters();renderProducts();
-document.addEventListener('click',e=>{const b=e.target.closest('[data-brand]');if(b){activeBrand=b.dataset.brand;activeCategory='All';query='';document.getElementById('searchInput').value='';renderFilters();renderProducts()}const c=e.target.closest('[data-category]');if(c){activeCategory=c.dataset.category;activeBrand='All';renderFilters();renderProducts()}const cl=e.target.closest('[data-category-link]');if(cl){activeCategory=cl.dataset.categoryLink;activeBrand='All';renderFilters();renderProducts()}const add=e.target.closest('[data-add]');if(add){const p=products.find(x=>x.id===Number(add.dataset.add));bag.push(p);renderBag();openCart()}});
-document.getElementById('searchInput').addEventListener('input',e=>{query=e.target.value;activeBrand='All';activeCategory='All';renderFilters();renderProducts()});
-function renderBag(){document.getElementById('bagCount').textContent=bag.length;document.getElementById('cartItems').innerHTML=bag.length?bag.map((p,i)=>`<div class="cart-line"><div>${p.name}<small>${p.brand} · Demo item</small></div><div>${money(p.price)}<br><button data-remove="${i}" style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">REMOVE</button></div></div>`).join(''):'Your bag is empty.';document.getElementById('cartTotal').innerHTML=bag.length?`<div class="cart-total"><span>SUBTOTAL</span><span>${money(bag.reduce((s,p)=>s+p.price,0))}</span></div>`:''}
-document.addEventListener('click',e=>{const r=e.target.closest('[data-remove]');if(r){bag.splice(Number(r.dataset.remove),1);renderBag()}});
-function openCart(){document.getElementById('cart').classList.add('open');document.getElementById('overlay').classList.add('open')}function closeCart(){document.getElementById('cart').classList.remove('open');document.getElementById('overlay').classList.remove('open')}
-document.getElementById('cartOpen').onclick=openCart;document.getElementById('cartClose').onclick=closeCart;document.getElementById('overlay').onclick=closeCart;document.getElementById('searchToggle').onclick=()=>document.getElementById('searchPanel').classList.toggle('open');document.getElementById('checkout').onclick=()=>alert('Demo checkout only. A live payment provider and shipping setup are required before accepting orders.');
+  
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+
+const SUPABASE_URL = 'https://upckywwrstxlhdgxxsfa.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_LJKKM-toBQEbbUrpyWv_Mg_9nyNY-kC';
+
+const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+let brands = [];
+let categories = [];
+let products = [];
+let activeBrand = 'All';
+let activeCategory = 'All';
+let query = '';
+let bag = [];
+
+const money = n => '$' + Number(n || 0).toFixed(2);
+
+const brandImages = {
+  'Ksubi': 'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2026/02/03/ksubi-spring-2026-collection-future-memory-release-info-16.jpg?cbr=1&fit=max&q=75&w=800',
+  'Purple Brand': 'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',
+  'Denim Tears': 'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',
+  'Off-White': 'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',
+  'Godspeed': 'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp'
+};
+
+const categoryImages = {
+  'Tops': 'https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=80',
+  'Denim': 'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=80',
+  'Outerwear': 'https://images.unsplash.com/photo-1551028579-4be4c2c7e4a4?auto=format&fit=crop&w=900&q=80',
+  'Accessories': 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80'
+};
+
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+}[c]));
+
+const brandGrid = document.getElementById('brandGrid');
+
+function renderBrands() {
+  brandGrid.innerHTML = brands.length
+    ? brands.map(b => {
+        const image = b.logo_url || brandImages[b.name] || '';
+        return `<a class="brand-card" href="#shop" data-brand="${escapeHTML(b.name)}">
+          ${image ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(b.name)}" loading="lazy">` : ''}
+          <strong>${escapeHTML(b.name.toUpperCase())}</strong>
+          <span>SHOP COLLECTION →</span>
+        </a>`;
+      }).join('')
+    : '<p class="empty">No brands available yet.</p>';
+}
+
+function renderCategories() {
+  const grid = document.querySelector('.category-grid');
+  grid.innerHTML = categories.length
+    ? categories.map(c => {
+        const image = categoryImages[c.name] || c.image_url || '';
+        return `<a class="category" href="#shop" data-category-link="${escapeHTML(c.name)}">
+          ${image ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(c.name)}">` : ''}
+          <span>${escapeHTML(c.name.toUpperCase())}</span>
+        </a>`;
+      }).join('')
+    : '<p class="empty">No categories available yet.</p>';
+}
+
+function card(p) {
+  return `<article class="product-card">
+    <div class="product-image">
+      ${p.tag ? `<span class="product-tag">${escapeHTML(p.tag)}</span>` : ''}
+      <img src="${escapeHTML(p.image || '')}" alt="${escapeHTML(p.name)}" loading="lazy">
+    </div>
+    <div class="product-info">
+      <div class="product-brand">${escapeHTML(p.brand.toUpperCase())}</div>
+      <div class="product-name">${escapeHTML(p.name)}</div>
+      <div class="product-meta">
+        <span>${escapeHTML(p.category)}</span>
+        <strong>${money(p.price)}</strong>
+      </div>
+      <button class="add-button" data-add="${escapeHTML(p.id)}">ADD TO BAG</button>
+    </div>
+  </article>`;
+}
+
+function renderProducts() {
+  const filtered = products.filter(p =>
+    (activeBrand === 'All' || p.brand === activeBrand) &&
+    (activeCategory === 'All' || p.category === activeCategory) &&
+    (`${p.name} ${p.brand} ${p.category}`.toLowerCase().includes(query.toLowerCase()))
+  );
+
+  document.getElementById('allProducts').innerHTML = filtered.length
+    ? filtered.map(card).join('')
+    : '<p class="empty">No products available for this selection.</p>';
+
+  document.getElementById('shopHeading').textContent =
+    activeBrand !== 'All' ? activeBrand.toUpperCase() :
+    activeCategory !== 'All' ? activeCategory.toUpperCase() : 'SHOP ALL';
+
+  document.getElementById('newProducts').innerHTML = products
+    .filter(p => p.is_featured)
+    .slice(0, 4)
+    .map(card).join('') || '<p class="empty">New arrivals will appear here.</p>';
+}
+
+function renderFilters() {
+  const names = ['All', ...categories.map(c => c.name)];
+  document.getElementById('filters').innerHTML = names.map(c =>
+    `<button class="filter ${activeCategory === c ? 'active' : ''}"
+      data-category="${escapeHTML(c)}">${escapeHTML(c.toUpperCase())}</button>`
+  ).join('');
+}
+
+function renderBag() {
+  document.getElementById('bagCount').textContent = bag.length;
+
+  document.getElementById('cartItems').innerHTML = bag.length
+    ? bag.map((p, i) => `<div class="cart-line">
+        <div>${escapeHTML(p.name)}<small>${escapeHTML(p.brand)}</small></div>
+        <div>${money(p.price)}<br>
+          <button data-remove="${i}" style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">REMOVE</button>
+        </div>
+      </div>`).join('')
+    : 'Your bag is empty.';
+
+  document.getElementById('cartTotal').innerHTML = bag.length
+    ? `<div class="cart-total"><span>SUBTOTAL</span><span>${money(bag.reduce((s,p) => s + p.price, 0))}</span></div>`
+    : '';
+}
+
+function openCart() {
+  document.getElementById('cart').classList.add('open');
+  document.getElementById('overlay').classList.add('open');
+}
+
+function closeCart() {
+  document.getElementById('cart').classList.remove('open');
+  document.getElementById('overlay').classList.remove('open');
+}
+
+async function loadStore() {
+  try {
+    const [brandResult, categoryResult, productResult, imageResult] = await Promise.all([
+      supabase.from('brands').select('id,name,logo_url').eq('is_active', true).order('name'),
+      supabase.from('categories').select('id,name,image_url').eq('is_active', true).order('name'),
+      supabase.from('products').select('id,name,brand_id,category_id,base_price,is_featured').eq('is_active', true).order('created_at', { ascending: false }),
+      supabase.from('product_images').select('product_id,image_url,display_order').order('display_order')
+    ]);
+
+    const errors = [brandResult, categoryResult, productResult, imageResult]
+      .filter(r => r.error);
+
+    if (errors.length) {
+      throw new Error(errors.map(r => r.error.message).join(' | '));
+    }
+
+    brands = brandResult.data || [];
+    categories = categoryResult.data || [];
+
+    const brandMap = Object.fromEntries(brands.map(b => [b.id, b.name]));
+    const categoryMap = Object.fromEntries(categories.map(c => [c.id, c.name]));
+    const imageMap = {};
+
+    (imageResult.data || []).forEach(img => {
+      if (!imageMap[img.product_id]) imageMap[img.product_id] = img.image_url;
+    });
+
+    products = (productResult.data || []).map(p => ({
+      id: p.id,
+      name: p.name,
+      brand: brandMap[p.brand_id] || 'Premium Stitches',
+      category: categoryMap[p.category_id] || 'Other',
+      price: Number(p.base_price || 0),
+      image: imageMap[p.id] || '',
+      is_featured: p.is_featured
+    }));
+
+    renderBrands();
+    renderCategories();
+    renderFilters();
+    renderProducts();
+
+  } catch (error) {
+    console.error('Supabase connection error:', error);
+    document.getElementById('allProducts').innerHTML =
+      '<p class="empty">Unable to load products. Please check the database connection and permissions.</p>';
+    document.getElementById('newProducts').innerHTML =
+      '<p class="empty">Products could not be loaded.</p>';
+    brandGrid.innerHTML = '<p class="empty">Brands could not be loaded.</p>';
+  }
+}
+
+document.addEventListener('click', e => {
+  const brand = e.target.closest('[data-brand]');
+  if (brand) {
+    activeBrand = brand.dataset.brand;
+    activeCategory = 'All';
+    query = '';
+    document.getElementById('searchInput').value = '';
+    renderFilters();
+    renderProducts();
+  }
+
+  const category = e.target.closest('[data-category]');
+  if (category) {
+    activeCategory = category.dataset.category;
+    activeBrand = 'All';
+    renderFilters();
+    renderProducts();
+  }
+
+  const categoryLink = e.target.closest('[data-category-link]');
+  if (categoryLink) {
+    activeCategory = categoryLink.dataset.categoryLink;
+    activeBrand = 'All';
+    renderFilters();
+    renderProducts();
+  }
+
+  const add = e.target.closest('[data-add]');
+  if (add) {
+    const product = products.find(p => p.id === add.dataset.add);
+    if (product) {
+      bag.push(product);
+      renderBag();
+      openCart();
+    }
+  }
+
+  const remove = e.target.closest('[data-remove]');
+  if (remove) {
+    bag.splice(Number(remove.dataset.remove), 1);
+    renderBag();
+  }
+});
+
+document.getElementById('searchInput').addEventListener('input', e => {
+  query = e.target.value;
+  activeBrand = 'All';
+  activeCategory = 'All';
+  renderFilters();
+  renderProducts();
+});
+
+document.getElementById('cartOpen').onclick = openCart;
+document.getElementById('cartClose').onclick = closeCart;
+document.getElementById('overlay').onclick = closeCart;
+
+document.getElementById('searchToggle').onclick = () =>
+  document.getElementById('searchPanel').classList.toggle('open');
+
+document.getElementById('checkout').onclick = () =>
+  alert('Preview only. Live checkout is not enabled yet.');
+
+renderBag();
+loadStore();
+</script>
+
 </script>
 </body></html>
