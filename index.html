@@ -34,37 +34,1089 @@
 <footer class="footer"><div><img src="premium-stitches-logo.svg" alt="Premium Stitches"><p>Elevated streetwear. Curated for you.</p></div><div><strong>HELP & INFORMATION</strong><br><a href="#">Shipping & Returns</a><br><a href="#">Contact</a><br><a href="#">Privacy Policy</a></div><div><strong>FOLLOW US</strong><br><a href="#">Instagram</a><br><br><span>Brand image sources: <a href="https://ksubi.com/">Ksubi</a> · <a href="https://purple-brand.com/">Purple Brand</a> · <a href="https://denimtears.com/">Denim Tears</a> · <a href="https://www.off---white.com/">Off-White</a> · <a href="https://www.godspeedstyle.com/">Godspeed</a></span><br><br>© PREMIUM STITCHES</div></footer>
 <div class="drawer-overlay" id="overlay"></div><aside class="cart-drawer" id="cart"><div class="drawer-head"><strong>YOUR BAG</strong><button id="cartClose" aria-label="Close bag">×</button></div><div id="cartItems" class="empty">Your bag is empty.</div><div id="cartTotal"></div><button class="checkout" id="checkout">CONTINUE TO CHECKOUT</button><p class="fineprint">Preview only. No payment is collected and no order is sent. Live checkout, shipping and inventory sync will be configured after the store owner approves the providers and Lightspeed connection.</p></aside>
 <script>
-const brands=[
-{name:'Ksubi',image:'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2026/02/03/ksubi-spring-2026-collection-future-memory-release-info-16.jpg?cbr=1&fit=max&q=75&w=800',source:'https://ksubi.com/'},
-{name:'Purple Brand',image:'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',source:'https://purple-brand.com/'},
-{name:'Denim Tears',image:'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',source:'https://denimtears.com/'},
-{name:'Off-White',image:'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',source:'https://www.off---white.com/'},
-{name:'Godspeed',image:'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp',source:'https://www.godspeedstyle.com/'}
+
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+
+const SUPABASE_URL = 'https://upckywwrstxlhdgxxsfa.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_LJKKM-toBQEbbUrpyWv_Mg_9nyNY-kC';
+
+const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+const categoriesFallback = [
+  'All', 'Tops', 'Bottoms', 'Denim',
+  'Outerwear', 'Hoodies & Sweatshirts',
+  'T-Shirts', 'Accessories'
 ];
-const categories=['All','Tops','Denim','Outerwear','Accessories'];
-const products=[
-{id:1,name:'Graphic Logo Tee',brand:'Off-White',category:'Tops',price:95,image:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80',tag:'NEW'},
-{id:2,name:'Relaxed Graphic Hoodie',brand:'Godspeed',category:'Tops',price:145,image:'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80',tag:'FEATURED'},
-{id:3,name:'Distressed Premium Denim',brand:'Purple Brand',category:'Denim',price:298,image:'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80',tag:'NEW'},
-{id:4,name:'Statement Denim Jacket',brand:'Ksubi',category:'Outerwear',price:245,image:'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80',tag:'EXCLUSIVE'},
-{id:5,name:'Everyday Logo Tee',brand:'Denim Tears',category:'Tops',price:110,image:'https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=800&q=80',tag:'NEW'},
-{id:6,name:'Classic Streetwear Denim',brand:'Ksubi',category:'Denim',price:220,image:'https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=800&q=80',tag:'POPULAR'},
-{id:7,name:'Utility Outerwear',brand:'Off-White',category:'Outerwear',price:390,image:'https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=800&q=80',tag:'FEATURED'},
-{id:8,name:'Signature Cap',brand:'Godspeed',category:'Accessories',price:65,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80',tag:'NEW'}
+
+const brandImages = {
+  'Ksubi': 'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2026/02/03/ksubi-spring-2026-collection-future-memory-release-info-16.jpg?cbr=1&fit=max&q=75&w=800',
+  'Purple Brand': 'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',
+  'Denim Tears': 'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',
+  'Off-White': 'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',
+  'Godspeed': 'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp'
+};
+
+let brands = [];
+let categories = categoriesFallback;
+let products = [];
+let activeBrand = 'All';
+let activeCategory = 'All';
+let query = '';
+let bag = [];
+
+const $ = id => document.getElementById(id);
+
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
+  '&': '&amp;',
+  '<': '&lt;',
+  '>': '&gt;',
+  '"': '&quot;',
+  "'": '&#39;'
+}[ch]));
+
+const money = n => '$' + Number(n || 0).toFixed(2);
+
+async function loadStore() {
+  try {
+    const [
+      brandResult,
+      categoryResult,
+      productResult
+    ] = await Promise.all([
+      supabase
+        .from('brands')
+        .select('id,name,logo_url')
+        .eq('is_active', true)
+        .order('name'),
+
+      supabase
+        .from('categories')
+        .select('id,name')
+        .eq('is_active', true)
+        .order('name'),
+
+      supabase
+        .from('products')
+        .select(`
+          id,
+          name,
+          slug,
+          description,
+          base_price,
+          is_active,
+          is_featured,
+          brand:brands(name),
+          category:categories(name),
+          images:product_images(image_url,alt_text,display_order),
+          variants:product_variants(id,sku,size,color,price_override,is_active)
+        `)
+        .eq('is_active', true)
+        .order('created_at', { ascending: false })
+    ]);
+
+    if (brandResult.error) throw brandResult.error;
+    if (categoryResult.error) throw categoryResult.error;
+    if (productResult.error) throw productResult.error;
+
+    brands = brandResult.data || [];
+
+    categories = [
+      'All',
+      ...(categoryResult.data || []).map(c => c.name)
+    ];
+
+    products = (productResult.data || []).map(p => ({
+      ...p,
+      brandName: p.brand?.name || 'Premium Stitches',
+      categoryName: p.category?.name || 'Uncategorized',
+      image: (p.images || [])
+        .sort((a, b) => a.display_order - b.display_order)[0]?.image_url || '',
+      variants: (p.variants || []).filter(v => v.is_active)
+    }));
+
+    renderBrands();
+    renderFilters();
+    renderProducts();
+    renderNewArrivals();
+
+  } catch (error) {
+    console.error('Supabase loading error:', error);
+
+    $('brandGrid').innerHTML =
+      '<p class="empty">Unable to load brands. Please try again later.</p>';
+
+    $('newProducts').innerHTML =
+      '<p class="empty">Unable to load products.</p>';
+
+    $('allProducts').innerHTML =
+      '<p class="empty">Unable to load products. Please check the database connection.</p>';
+  }
+}
+
+function renderBrands() {
+  $('brandGrid').innerHTML = brands.map(b => {
+    const image = b.logo_url || brandImages[b.name] || '';
+
+    return `
+      <a class="brand-card" href="#shop" data-brand="${escapeHTML(b.name)}">
+        ${image ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(b.name)}" loading="lazy">` : ''}
+        <strong>${escapeHTML(b.name.toUpperCase())}</strong>
+        <span>SHOP COLLECTION →</span>
+      </a>
+    `;
+  }).join('');
+}
+
+function card(p) {
+  const variants = p.variants || [];
+
+  const options = variants.map(v => {
+    const label = [
+      v.size,
+      v.color,
+      v.sku ? 'SKU ' + v.sku : ''
+    ].filter(Boolean).join(' · ');
+
+    return `<option value="${escapeHTML(v.id)}">${escapeHTML(label)}</option>`;
+  }).join('');
+
+  const price = p.base_price;
+
+  return `
+    <article class="product-card">
+      <div class="product-image">
+        ${p.is_featured ? '<span class="product-tag">FEATURED</span>' : ''}
+        <img src="${escapeHTML(p.image)}"
+             alt="${escapeHTML(p.name)}"
+             loading="lazy">
+      </div>
+
+      <div class="product-info">
+        <div class="product-brand">${escapeHTML(p.brandName.toUpperCase())}</div>
+        <div class="product-name">${escapeHTML(p.name)}</div>
+
+        <div class="product-meta">
+          <span>${escapeHTML(p.categoryName)}</span>
+          <strong>${money(price)}</strong>
+        </div>
+
+        ${variants.length ? `
+          <select class="filter variant-select" data-product="${escapeHTML(p.id)}"
+                  style="width:100%;margin-top:12px">
+            <option value="">SELECT SIZE / COLOR</option>
+            ${options}
+          </select>
+          <button class="add-button" data-add="${escapeHTML(p.id)}">
+            ADD TO BAG
+          </button>
+        ` : `
+          <button class="add-button" disabled>
+            CURRENTLY UNAVAILABLE
+          </button>
+        `}
+      </div>
+    </article>
+  `;
+}
+
+function getFilteredProducts() {
+  return products.filter(p => {
+    const matchesBrand =
+      activeBrand === 'All' || p.brandName === activeBrand;
+
+    const matchesCategory =
+      activeCategory === 'All' || p.categoryName === activeCategory;
+
+    const text = `${p.name} ${p.brandName} ${p.categoryName}`.toLowerCase();
+    const matchesSearch = text.includes(query.toLowerCase());
+
+    return matchesBrand && matchesCategory && matchesSearch;
+  });
+}
+
+function renderProducts() {
+  const filtered = getFilteredProducts();
+
+  $('allProducts').innerHTML = filtered.length
+    ? filtered.map(card).join('')
+    : '<div class="empty">No products available in this collection yet.</div>';
+
+  $('shopHeading').textContent =
+    activeBrand !== 'All' ? activeBrand.toUpperCase() :
+    activeCategory !== 'All' ? activeCategory.toUpperCase() :
+    'SHOP ALL';
+}
+
+function renderNewArrivals() {
+  const featured = products.filter(p => p.is_featured);
+  const latest = (featured.length ? featured : products).slice(0, 4);
+
+  $('newProducts').innerHTML = latest.length
+    ? latest.map(card).join('')
+    : '<div class="empty">New arrivals coming soon.</div>';
+}
+
+function renderFilters() {
+  $('filters').innerHTML = categories.map(c => `
+    <button class="filter ${activeCategory === c ? 'active' : ''}"
+            data-category="${escapeHTML(c)}">
+      ${escapeHTML(c.toUpperCase())}
+    </button>
+  `).join('');
+}
+
+function addToBag(productId, variantId) {
+  const product = products.find(p => p.id === productId);
+  if (!product) return;
+
+  const variant = product.variants.find(v => v.id === variantId);
+  if (!variant) {
+    alert('Please select a size and color first.');
+    return;
+  }
+
+  const price = variant.price_override ?? product.base_price;
+
+  bag.push({ product, variant, price });
+  renderBag();
+  openCart();
+}
+
+function renderBag() {
+  $('bagCount').textContent = bag.length;
+
+  $('cartItems').innerHTML = bag.length
+    ? bag.map((item, i) => `
+      <div class="cart-line">
+        <div>
+          ${escapeHTML(item.product.name)}
+          <small>
+            ${escapeHTML(item.product.brandName)}
+            · ${escapeHTML(item.variant.size || '')}
+            · ${escapeHTML(item.variant.color || '')}
+          </small>
+        </div>
+        <div>
+          ${money(item.price)}
+          <br>
+          <button data-remove="${i}"
+            style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">
+            REMOVE
+          </button>
+        </div>
+      </div>
+    `).join('')
+    : 'Your bag is empty.';
+
+  $('cartTotal').innerHTML = bag.length ? `
+    <div class="cart-total">
+      <span>SUBTOTAL</span>
+      <span>${money(bag.reduce((sum, item) => sum + item.price, 0))}</span>
+    </div>
+  ` : '';
+}
+
+function openCart() {
+  $('cart').classList.add('open');
+  $('overlay').classList.add('open');
+}
+
+function closeCart() {
+  $('cart').classList.remove('open');
+  $('overlay').classList.remove('open');
+}
+
+document.addEventListener('click', e => {
+  const brand = e.target.closest('[data-brand]');
+  if (brand) {
+    activeBrand = brand.dataset.brand;
+    activeCategory = 'All';
+    query = '';
+    $('searchInput').value = '';
+    renderFilters();
+    renderProducts();
+  }
+
+  const category = e.target.closest('[data-category]');
+  if (category) {
+    activeCategory = category.dataset.category;
+    activeBrand = 'All';
+    renderFilters();
+    renderProducts();
+  }
+
+  const categoryLink = e.target.closest('[data-category-link]');
+  if (categoryLink) {
+    activeCategory = categoryLink.dataset.categoryLink;
+    activeBrand = 'All';
+    renderFilters();
+    renderProducts();
+  }
+
+  const add = e.target.closest('[data-add]');
+  if (add) {
+    const productId = add.dataset.add;
+    const cardElement = add.closest('.product-card');
+    const select = cardElement.querySelector('.variant-select');
+
+    if (!select || !select.value) {
+      alert('Please select a size and color first.');
+      return;
+    }
+
+    addToBag(productId, select.value);
+  }
+
+  const remove = e.target.closest('[data-remove]');
+  if (remove) {
+    bag.splice(Number(remove.dataset.remove), 1);
+    renderBag();
+  }
+});
+
+$('searchInput').addEventListener('input', e => {
+  query = e.target.value;
+  activeBrand = 'All';
+  activeCategory = 'All';
+  renderFilters();
+  renderProducts();
+});
+
+$('cartOpen').onclick = openCart;
+$('cartClose').onclick = closeCart;
+$('overlay').onclick = closeCart;
+
+$('searchToggle').onclick = () =>
+  $('searchPanel').classList.toggle('open');
+
+$('checkout').onclick = () =>
+  alert('Preview only. Live checkout is not enabled yet.');
+
+loadStore();
+</script>
+  
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+
+const SUPABASE_URL = 'https://upckywwrstxlhdgxxsfa.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_LJKKM-toBQEbbUrpyWv_Mg_9nyNY-kC';
+
+const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+const categoriesFallback = [
+  'All', 'Tops', 'Bottoms', 'Denim',
+  'Outerwear', 'Hoodies & Sweatshirts',
+  'T-Shirts', 'Accessories'
 ];
-let activeBrand='All',activeCategory='All',query='',bag=[];
-const money=n=>'$'+n.toFixed(2);
-const brandGrid=document.getElementById('brandGrid');
-brandGrid.innerHTML=brands.map(b=>`<a class="brand-card" href="#shop" data-brand="${b.name}"><img src="${b.image}" alt="${b.name} fashion campaign" loading="lazy"><strong>${b.name.toUpperCase()}</strong><span>SHOP COLLECTION →</span></a>`).join('');
-function card(p){return `<article class="product-card"><div class="product-image"><span class="product-tag">${p.tag}</span><img src="${p.image}" alt="${p.name}" loading="lazy"></div><div class="product-info"><div class="product-brand">${p.brand.toUpperCase()}</div><div class="product-name">${p.name}</div><div class="product-meta"><span>${p.category}</span><strong>${money(p.price)}</strong></div><button class="add-button" data-add="${p.id}">ADD TO BAG</button></div></article>`}
-function renderProducts(){const filtered=products.filter(p=>(activeBrand==='All'||p.brand===activeBrand)&&(activeCategory==='All'||p.category===activeCategory)&&(`${p.name} ${p.brand} ${p.category}`.toLowerCase().includes(query.toLowerCase())));document.getElementById('allProducts').innerHTML=filtered.length?filtered.map(card).join(''):'<div class="empty">No demo products match this selection.</div>';document.getElementById('shopHeading').textContent=activeBrand!=='All'?activeBrand.toUpperCase():activeCategory!=='All'?activeCategory.toUpperCase():'SHOP ALL';}
-function renderFilters(){document.getElementById('filters').innerHTML=categories.map(c=>`<button class="filter ${activeCategory===c?'active':''}" data-category="${c}">${c.toUpperCase()}</button>`).join('')}
-document.getElementById('newProducts').innerHTML=products.slice(0,4).map(card).join('');renderFilters();renderProducts();
-document.addEventListener('click',e=>{const b=e.target.closest('[data-brand]');if(b){activeBrand=b.dataset.brand;activeCategory='All';query='';document.getElementById('searchInput').value='';renderFilters();renderProducts()}const c=e.target.closest('[data-category]');if(c){activeCategory=c.dataset.category;activeBrand='All';renderFilters();renderProducts()}const cl=e.target.closest('[data-category-link]');if(cl){activeCategory=cl.dataset.categoryLink;activeBrand='All';renderFilters();renderProducts()}const add=e.target.closest('[data-add]');if(add){const p=products.find(x=>x.id===Number(add.dataset.add));bag.push(p);renderBag();openCart()}});
-document.getElementById('searchInput').addEventListener('input',e=>{query=e.target.value;activeBrand='All';activeCategory='All';renderFilters();renderProducts()});
-function renderBag(){document.getElementById('bagCount').textContent=bag.length;document.getElementById('cartItems').innerHTML=bag.length?bag.map((p,i)=>`<div class="cart-line"><div>${p.name}<small>${p.brand} · Demo item</small></div><div>${money(p.price)}<br><button data-remove="${i}" style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">REMOVE</button></div></div>`).join(''):'Your bag is empty.';document.getElementById('cartTotal').innerHTML=bag.length?`<div class="cart-total"><span>SUBTOTAL</span><span>${money(bag.reduce((s,p)=>s+p.price,0))}</span></div>`:''}
-document.addEventListener('click',e=>{const r=e.target.closest('[data-remove]');if(r){bag.splice(Number(r.dataset.remove),1);renderBag()}});
-function openCart(){document.getElementById('cart').classList.add('open');document.getElementById('overlay').classList.add('open')}function closeCart(){document.getElementById('cart').classList.remove('open');document.getElementById('overlay').classList.remove('open')}
-document.getElementById('cartOpen').onclick=openCart;document.getElementById('cartClose').onclick=closeCart;document.getElementById('overlay').onclick=closeCart;document.getElementById('searchToggle').onclick=()=>document.getElementById('searchPanel').classList.toggle('open');document.getElementById('checkout').onclick=()=>alert('Demo checkout only. A live payment provider and shipping setup are required before accepting orders.');
+
+const brandImages = {
+  'Ksubi': 'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2026/02/03/ksubi-spring-2026-collection-future-memory-release-info-16.jpg?cbr=1&fit=max&q=75&w=800',
+  'Purple Brand': 'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',
+  'Denim Tears': 'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',
+  'Off-White': 'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',
+  'Godspeed': 'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp'
+};
+
+let brands = [];
+let categories = categoriesFallback;
+let products = [];
+let activeBrand = 'All';
+let activeCategory = 'All';
+let query = '';
+let bag = [];
+
+const $ = id => document.getElementById(id);
+
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
+  '&': '&amp;',
+  '<': '&lt;',
+  '>': '&gt;',
+  '"': '&quot;',
+  "'": '&#39;'
+}[ch]));
+
+const money = n => '$' + Number(n || 0).toFixed(2);
+
+async function loadStore() {
+  try {
+    const [
+      brandResult,
+      categoryResult,
+      productResult
+    ] = await Promise.all([
+      supabase
+        .from('brands')
+        .select('id,name,logo_url')
+        .eq('is_active', true)
+        .order('name'),
+
+      supabase
+        .from('categories')
+        .select('id,name')
+        .eq('is_active', true)
+        .order('name'),
+
+      supabase
+        .from('products')
+        .select(`
+          id,
+          name,
+          slug,
+          description,
+          base_price,
+          is_active,
+          is_featured,
+          brand:brands(name),
+          category:categories(name),
+          images:product_images(image_url,alt_text,display_order),
+          variants:product_variants(id,sku,size,color,price_override,is_active)
+        `)
+        .eq('is_active', true)
+        .order('created_at', { ascending: false })
+    ]);
+
+    if (brandResult.error) throw brandResult.error;
+    if (categoryResult.error) throw categoryResult.error;
+    if (productResult.error) throw productResult.error;
+
+    brands = brandResult.data || [];
+
+    categories = [
+      'All',
+      ...(categoryResult.data || []).map(c => c.name)
+    ];
+
+    products = (productResult.data || []).map(p => ({
+      ...p,
+      brandName: p.brand?.name || 'Premium Stitches',
+      categoryName: p.category?.name || 'Uncategorized',
+      image: (p.images || [])
+        .sort((a, b) => a.display_order - b.display_order)[0]?.image_url || '',
+      variants: (p.variants || []).filter(v => v.is_active)
+    }));
+
+    renderBrands();
+    renderFilters();
+    renderProducts();
+    renderNewArrivals();
+
+  } catch (error) {
+    console.error('Supabase loading error:', error);
+
+    $('brandGrid').innerHTML =
+      '<p class="empty">Unable to load brands. Please try again later.</p>';
+
+    $('newProducts').innerHTML =
+      '<p class="empty">Unable to load products.</p>';
+
+    $('allProducts').innerHTML =
+      '<p class="empty">Unable to load products. Please check the database connection.</p>';
+  }
+}
+
+function renderBrands() {
+  $('brandGrid').innerHTML = brands.map(b => {
+    const image = b.logo_url || brandImages[b.name] || '';
+
+    return `
+      <a class="brand-card" href="#shop" data-brand="${escapeHTML(b.name)}">
+        ${image ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(b.name)}" loading="lazy">` : ''}
+        <strong>${escapeHTML(b.name.toUpperCase())}</strong>
+        <span>SHOP COLLECTION →</span>
+      </a>
+    `;
+  }).join('');
+}
+
+function card(p) {
+  const variants = p.variants || [];
+
+  const options = variants.map(v => {
+    const label = [
+      v.size,
+      v.color,
+      v.sku ? 'SKU ' + v.sku : ''
+    ].filter(Boolean).join(' · ');
+
+    return `<option value="${escapeHTML(v.id)}">${escapeHTML(label)}</option>`;
+  }).join('');
+
+  const price = p.base_price;
+
+  return `
+    <article class="product-card">
+      <div class="product-image">
+        ${p.is_featured ? '<span class="product-tag">FEATURED</span>' : ''}
+        <img src="${escapeHTML(p.image)}"
+             alt="${escapeHTML(p.name)}"
+             loading="lazy">
+      </div>
+
+      <div class="product-info">
+        <div class="product-brand">${escapeHTML(p.brandName.toUpperCase())}</div>
+        <div class="product-name">${escapeHTML(p.name)}</div>
+
+        <div class="product-meta">
+          <span>${escapeHTML(p.categoryName)}</span>
+          <strong>${money(price)}</strong>
+        </div>
+
+        ${variants.length ? `
+          <select class="filter variant-select" data-product="${escapeHTML(p.id)}"
+                  style="width:100%;margin-top:12px">
+            <option value="">SELECT SIZE / COLOR</option>
+            ${options}
+          </select>
+          <button class="add-button" data-add="${escapeHTML(p.id)}">
+            ADD TO BAG
+          </button>
+        ` : `
+          <button class="add-button" disabled>
+            CURRENTLY UNAVAILABLE
+          </button>
+        `}
+      </div>
+    </article>
+  `;
+}
+
+function getFilteredProducts() {
+  return products.filter(p => {
+    const matchesBrand =
+      activeBrand === 'All' || p.brandName === activeBrand;
+
+    const matchesCategory =
+      activeCategory === 'All' || p.categoryName === activeCategory;
+
+    const text = `${p.name} ${p.brandName} ${p.categoryName}`.toLowerCase();
+    const matchesSearch = text.includes(query.toLowerCase());
+
+    return matchesBrand && matchesCategory && matchesSearch;
+  });
+}
+
+function renderProducts() {
+  const filtered = getFilteredProducts();
+
+  $('allProducts').innerHTML = filtered.length
+    ? filtered.map(card).join('')
+    : '<div class="empty">No products available in this collection yet.</div>';
+
+  $('shopHeading').textContent =
+    activeBrand !== 'All' ? activeBrand.toUpperCase() :
+    activeCategory !== 'All' ? activeCategory.toUpperCase() :
+    'SHOP ALL';
+}
+
+function renderNewArrivals() {
+  const featured = products.filter(p => p.is_featured);
+  const latest = (featured.length ? featured : products).slice(0, 4);
+
+  $('newProducts').innerHTML = latest.length
+    ? latest.map(card).join('')
+    : '<div class="empty">New arrivals coming soon.</div>';
+}
+
+function renderFilters() {
+  $('filters').innerHTML = categories.map(c => `
+    <button class="filter ${activeCategory === c ? 'active' : ''}"
+            data-category="${escapeHTML(c)}">
+      ${escapeHTML(c.toUpperCase())}
+    </button>
+  `).join('');
+}
+
+function addToBag(productId, variantId) {
+  const product = products.find(p => p.id === productId);
+  if (!product) return;
+
+  const variant = product.variants.find(v => v.id === variantId);
+  if (!variant) {
+    alert('Please select a size and color first.');
+    return;
+  }
+
+  const price = variant.price_override ?? product.base_price;
+
+  bag.push({ product, variant, price });
+  renderBag();
+  openCart();
+}
+
+function renderBag() {
+  $('bagCount').textContent = bag.length;
+
+  $('cartItems').innerHTML = bag.length
+    ? bag.map((item, i) => `
+      <div class="cart-line">
+        <div>
+          ${escapeHTML(item.product.name)}
+          <small>
+            ${escapeHTML(item.product.brandName)}
+            · ${escapeHTML(item.variant.size || '')}
+            · ${escapeHTML(item.variant.color || '')}
+          </small>
+        </div>
+        <div>
+          ${money(item.price)}
+          <br>
+          <button data-remove="${i}"
+            style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">
+            REMOVE
+          </button>
+        </div>
+      </div>
+    `).join('')
+    : 'Your bag is empty.';
+
+  $('cartTotal').innerHTML = bag.length ? `
+    <div class="cart-total">
+      <span>SUBTOTAL</span>
+      <span>${money(bag.reduce((sum, item) => sum + item.price, 0))}</span>
+    </div>
+  ` : '';
+}
+
+function openCart() {
+  $('cart').classList.add('open');
+  $('overlay').classList.add('open');
+}
+
+function closeCart() {
+  $('cart').classList.remove('open');
+  $('overlay').classList.remove('open');
+}
+
+document.addEventListener('click', e => {
+  const brand = e.target.closest('[data-brand]');
+  if (brand) {
+    activeBrand = brand.dataset.brand;
+    activeCategory = 'All';
+    query = '';
+    $('searchInput').value = '';
+    renderFilters();
+    renderProducts();
+  }
+
+  const category = e.target.closest('[data-category]');
+  if (category) {
+    activeCategory = category.dataset.category;
+    activeBrand = 'All';
+    renderFilters();
+    renderProducts();
+  }
+
+  const categoryLink = e.target.closest('[data-category-link]');
+  if (categoryLink) {
+    activeCategory = categoryLink.dataset.categoryLink;
+    activeBrand = 'All';
+    renderFilters();
+    renderProducts();
+  }
+
+  const add = e.target.closest('[data-add]');
+  if (add) {
+    const productId = add.dataset.add;
+    const cardElement = add.closest('.product-card');
+    const select = cardElement.querySelector('.variant-select');
+
+    if (!select || !select.value) {
+      alert('Please select a size and color first.');
+      return;
+    }
+
+    addToBag(productId, select.value);
+  }
+
+  const remove = e.target.closest('[data-remove]');
+  if (remove) {
+    bag.splice(Number(remove.dataset.remove), 1);
+    renderBag();
+  }
+});
+
+$('searchInput').addEventListener('input', e => {
+  query = e.target.value;
+  activeBrand = 'All';
+  activeCategory = 'All';
+  renderFilters();
+  renderProducts();
+});
+
+$('cartOpen').onclick = openCart;
+$('cartClose').onclick = closeCart;
+$('overlay').onclick = closeCart;
+
+$('searchToggle').onclick = () =>
+  $('searchPanel').classList.toggle('open');
+
+$('checkout').onclick = () =>
+  alert('Preview only. Live checkout is not enabled yet.');
+
+loadStore();
+</script>
+
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+
+const SUPABASE_URL = 'https://upckywwrstxlhdgxxsfa.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_LJKKM-toBQEbbUrpyWv_Mg_9nyNY-kC';
+
+const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+const categoriesFallback = [
+  'All', 'Tops', 'Bottoms', 'Denim',
+  'Outerwear', 'Hoodies & Sweatshirts',
+  'T-Shirts', 'Accessories'
+];
+
+const brandImages = {
+  'Ksubi': 'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2026/02/03/ksubi-spring-2026-collection-future-memory-release-info-16.jpg?cbr=1&fit=max&q=75&w=800',
+  'Purple Brand': 'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',
+  'Denim Tears': 'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',
+  'Off-White': 'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',
+  'Godspeed': 'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp'
+};
+
+let brands = [];
+let categories = categoriesFallback;
+let products = [];
+let activeBrand = 'All';
+let activeCategory = 'All';
+let query = '';
+let bag = [];
+
+const $ = id => document.getElementById(id);
+
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
+  '&': '&amp;',
+  '<': '&lt;',
+  '>': '&gt;',
+  '"': '&quot;',
+  "'": '&#39;'
+}[ch]));
+
+const money = n => '$' + Number(n || 0).toFixed(2);
+
+async function loadStore() {
+  try {
+    const [
+      brandResult,
+      categoryResult,
+      productResult
+    ] = await Promise.all([
+      supabase
+        .from('brands')
+        .select('id,name,logo_url')
+        .eq('is_active', true)
+        .order('name'),
+
+      supabase
+        .from('categories')
+        .select('id,name')
+        .eq('is_active', true)
+        .order('name'),
+
+      supabase
+        .from('products')
+        .select(`
+          id,
+          name,
+          slug,
+          description,
+          base_price,
+          is_active,
+          is_featured,
+          brand:brands(name),
+          category:categories(name),
+          images:product_images(image_url,alt_text,display_order),
+          variants:product_variants(id,sku,size,color,price_override,is_active)
+        `)
+        .eq('is_active', true)
+        .order('created_at', { ascending: false })
+    ]);
+
+    if (brandResult.error) throw brandResult.error;
+    if (categoryResult.error) throw categoryResult.error;
+    if (productResult.error) throw productResult.error;
+
+    brands = brandResult.data || [];
+
+    categories = [
+      'All',
+      ...(categoryResult.data || []).map(c => c.name)
+    ];
+
+    products = (productResult.data || []).map(p => ({
+      ...p,
+      brandName: p.brand?.name || 'Premium Stitches',
+      categoryName: p.category?.name || 'Uncategorized',
+      image: (p.images || [])
+        .sort((a, b) => a.display_order - b.display_order)[0]?.image_url || '',
+      variants: (p.variants || []).filter(v => v.is_active)
+    }));
+
+    renderBrands();
+    renderFilters();
+    renderProducts();
+    renderNewArrivals();
+
+  } catch (error) {
+    console.error('Supabase loading error:', error);
+
+    $('brandGrid').innerHTML =
+      '<p class="empty">Unable to load brands. Please try again later.</p>';
+
+    $('newProducts').innerHTML =
+      '<p class="empty">Unable to load products.</p>';
+
+    $('allProducts').innerHTML =
+      '<p class="empty">Unable to load products. Please check the database connection.</p>';
+  }
+}
+
+function renderBrands() {
+  $('brandGrid').innerHTML = brands.map(b => {
+    const image = b.logo_url || brandImages[b.name] || '';
+
+    return `
+      <a class="brand-card" href="#shop" data-brand="${escapeHTML(b.name)}">
+        ${image ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(b.name)}" loading="lazy">` : ''}
+        <strong>${escapeHTML(b.name.toUpperCase())}</strong>
+        <span>SHOP COLLECTION →</span>
+      </a>
+    `;
+  }).join('');
+}
+
+function card(p) {
+  const variants = p.variants || [];
+
+  const options = variants.map(v => {
+    const label = [
+      v.size,
+      v.color,
+      v.sku ? 'SKU ' + v.sku : ''
+    ].filter(Boolean).join(' · ');
+
+    return `<option value="${escapeHTML(v.id)}">${escapeHTML(label)}</option>`;
+  }).join('');
+
+  const price = p.base_price;
+
+  return `
+    <article class="product-card">
+      <div class="product-image">
+        ${p.is_featured ? '<span class="product-tag">FEATURED</span>' : ''}
+        <img src="${escapeHTML(p.image)}"
+             alt="${escapeHTML(p.name)}"
+             loading="lazy">
+      </div>
+
+      <div class="product-info">
+        <div class="product-brand">${escapeHTML(p.brandName.toUpperCase())}</div>
+        <div class="product-name">${escapeHTML(p.name)}</div>
+
+        <div class="product-meta">
+          <span>${escapeHTML(p.categoryName)}</span>
+          <strong>${money(price)}</strong>
+        </div>
+
+        ${variants.length ? `
+          <select class="filter variant-select" data-product="${escapeHTML(p.id)}"
+                  style="width:100%;margin-top:12px">
+            <option value="">SELECT SIZE / COLOR</option>
+            ${options}
+          </select>
+          <button class="add-button" data-add="${escapeHTML(p.id)}">
+            ADD TO BAG
+          </button>
+        ` : `
+          <button class="add-button" disabled>
+            CURRENTLY UNAVAILABLE
+          </button>
+        `}
+      </div>
+    </article>
+  `;
+}
+
+function getFilteredProducts() {
+  return products.filter(p => {
+    const matchesBrand =
+      activeBrand === 'All' || p.brandName === activeBrand;
+
+    const matchesCategory =
+      activeCategory === 'All' || p.categoryName === activeCategory;
+
+    const text = `${p.name} ${p.brandName} ${p.categoryName}`.toLowerCase();
+    const matchesSearch = text.includes(query.toLowerCase());
+
+    return matchesBrand && matchesCategory && matchesSearch;
+  });
+}
+
+function renderProducts() {
+  const filtered = getFilteredProducts();
+
+  $('allProducts').innerHTML = filtered.length
+    ? filtered.map(card).join('')
+    : '<div class="empty">No products available in this collection yet.</div>';
+
+  $('shopHeading').textContent =
+    activeBrand !== 'All' ? activeBrand.toUpperCase() :
+    activeCategory !== 'All' ? activeCategory.toUpperCase() :
+    'SHOP ALL';
+}
+
+function renderNewArrivals() {
+  const featured = products.filter(p => p.is_featured);
+  const latest = (featured.length ? featured : products).slice(0, 4);
+
+  $('newProducts').innerHTML = latest.length
+    ? latest.map(card).join('')
+    : '<div class="empty">New arrivals coming soon.</div>';
+}
+
+function renderFilters() {
+  $('filters').innerHTML = categories.map(c => `
+    <button class="filter ${activeCategory === c ? 'active' : ''}"
+            data-category="${escapeHTML(c)}">
+      ${escapeHTML(c.toUpperCase())}
+    </button>
+  `).join('');
+}
+
+function addToBag(productId, variantId) {
+  const product = products.find(p => p.id === productId);
+  if (!product) return;
+
+  const variant = product.variants.find(v => v.id === variantId);
+  if (!variant) {
+    alert('Please select a size and color first.');
+    return;
+  }
+
+  const price = variant.price_override ?? product.base_price;
+
+  bag.push({ product, variant, price });
+  renderBag();
+  openCart();
+}
+
+function renderBag() {
+  $('bagCount').textContent = bag.length;
+
+  $('cartItems').innerHTML = bag.length
+    ? bag.map((item, i) => `
+      <div class="cart-line">
+        <div>
+          ${escapeHTML(item.product.name)}
+          <small>
+            ${escapeHTML(item.product.brandName)}
+            · ${escapeHTML(item.variant.size || '')}
+            · ${escapeHTML(item.variant.color || '')}
+          </small>
+        </div>
+        <div>
+          ${money(item.price)}
+          <br>
+          <button data-remove="${i}"
+            style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">
+            REMOVE
+          </button>
+        </div>
+      </div>
+    `).join('')
+    : 'Your bag is empty.';
+
+  $('cartTotal').innerHTML = bag.length ? `
+    <div class="cart-total">
+      <span>SUBTOTAL</span>
+      <span>${money(bag.reduce((sum, item) => sum + item.price, 0))}</span>
+    </div>
+  ` : '';
+}
+
+function openCart() {
+  $('cart').classList.add('open');
+  $('overlay').classList.add('open');
+}
+
+function closeCart() {
+  $('cart').classList.remove('open');
+  $('overlay').classList.remove('open');
+}
+
+document.addEventListener('click', e => {
+  const brand = e.target.closest('[data-brand]');
+  if (brand) {
+    activeBrand = brand.dataset.brand;
+    activeCategory = 'All';
+    query = '';
+    $('searchInput').value = '';
+    renderFilters();
+    renderProducts();
+  }
+
+  const category = e.target.closest('[data-category]');
+  if (category) {
+    activeCategory = category.dataset.category;
+    activeBrand = 'All';
+    renderFilters();
+    renderProducts();
+  }
+
+  const categoryLink = e.target.closest('[data-category-link]');
+  if (categoryLink) {
+    activeCategory = categoryLink.dataset.categoryLink;
+    activeBrand = 'All';
+    renderFilters();
+    renderProducts();
+  }
+
+  const add = e.target.closest('[data-add]');
+  if (add) {
+    const productId = add.dataset.add;
+    const cardElement = add.closest('.product-card');
+    const select = cardElement.querySelector('.variant-select');
+
+    if (!select || !select.value) {
+      alert('Please select a size and color first.');
+      return;
+    }
+
+    addToBag(productId, select.value);
+  }
+
+  const remove = e.target.closest('[data-remove]');
+  if (remove) {
+    bag.splice(Number(remove.dataset.remove), 1);
+    renderBag();
+  }
+});
+
+$('searchInput').addEventListener('input', e => {
+  query = e.target.value;
+  activeBrand = 'All';
+  activeCategory = 'All';
+  renderFilters();
+  renderProducts();
+});
+
+$('cartOpen').onclick = openCart;
+$('cartClose').onclick = closeCart;
+$('overlay').onclick = closeCart;
+
+$('searchToggle').onclick = () =>
+  $('searchPanel').classList.toggle('open');
+
+$('checkout').onclick = () =>
+  alert('Preview only. Live checkout is not enabled yet.');
+
+loadStore();
+</script>
+
 </script>
 </body></html>
