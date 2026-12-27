@@ -6,7 +6,14 @@
 <meta name="description" content="Shop curated designer streetwear, premium denim, clothing and accessories at Premium Stitches.">
 <style>
 :root{--red:#ed1c2e;--black:#111;--white:#fff;--gray:#777;--soft:#f4f4f4;--line:#e8e8e8}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--black);background:#fff;font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}.announcement{background:var(--black);color:#fff;text-align:center;padding:10px 12px;font-size:10px;letter-spacing:2px}.header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 4.5vw;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:20}.logo img{width:190px;max-height:68px;object-fit:contain;display:block}.nav{display:flex;align-items:center;gap:24px;font-size:10px;letter-spacing:1.3px;font-weight:bold}.nav a:hover,.footer a:hover{color:var(--red)}.header-actions{display:flex;align-items:center;gap:16px;font-size:11px;letter-spacing:1px}.text-button{border:0;background:none;cursor:pointer;font-size:11px;letter-spacing:1px}.bag-button{border:0;background:none;cursor:pointer;font-size:11px;letter-spacing:1px}.hero{min-height:570px;display:flex;align-items:center;color:#fff;padding:7vw;background:linear-gradient(90deg,rgba(0,0,0,.75),rgba(0,0,0,.12)),url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=2000&q=85') center/cover}.hero-copy{max-width:590px}.eyebrow,.kicker{font-size:10px;letter-spacing:3px;font-weight:bold}.hero h1{font-size:clamp(48px,7vw,88px);line-height:.93;margin:18px 0;letter-spacing:-3px}.hero p{font-size:14px;line-height:1.8;color:#eee;max-width:420px}.btn{display:inline-block;background:var(--red);border:1px solid var(--red);color:#fff;padding:15px 24px;margin-top:18px;font-size:10px;letter-spacing:1.5px;font-weight:bold;cursor:pointer}.btn:hover{background:#c91424}.section{padding:68px 5vw}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:27px}.section h2{font-size:27px;letter-spacing:.7px;margin:7px 0 0}.kicker{color:var(--gray)}.muted{font-size:11px;color:var(--gray)}.brand-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.brand-card{min-height:220px;position:relative;isolation:isolate;overflow:hidden;background:#111;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:20px;text-align:left;transition:.2s;border-bottom:4px solid var(--red)}.brand-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .4s}.brand-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.08) 80%);z-index:-1}.brand-card:hover{transform:translateY(-4px)}.brand-card:hover img{transform:scale(1.06)}.brand-card strong{font-size:clamp(13px,1.5vw,19px);letter-spacing:1px}.brand-card span{font-size:9px;letter-spacing:1.5px;color:#eee;margin-top:9px}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category{height:300px;position:relative;overflow:hidden;background:#ddd}.category img{width:100%;height:100%;object-fit:cover;filter:brightness(.7);transition:transform .4s}.category:hover img{transform:scale(1.05)}.category span{position:absolute;bottom:22px;left:20px;color:#fff;font-size:20px;font-weight:900;letter-spacing:1px}.filterbar{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 24px}.filter{border:1px solid #ccc;background:#fff;padding:10px 14px;font-size:9px;letter-spacing:1px;cursor:pointer}.filter.active,.filter:hover{background:#111;color:#fff;border-color:#111}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.product-image{height:320px;position:relative;background:#eee;overflow:hidden}.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.product-card:hover .product-image img{transform:scale(1.04)}.product-tag{position:absolute;top:12px;left:12px;background:#fff;padding:7px 9px;font-size:9px;letter-spacing:1px}.product-info{padding:13px 0}.product-brand{font-size:9px;color:#777;letter-spacing:1.4px;margin-bottom:6px}.product-name{font-size:12px;font-weight:bold}.product-meta{display:flex;justify-content:space-between;align-items:center;margin-top:9px;font-size:12px}.add-button{width:100%;border:1px solid #111;background:#fff;padding:11px;margin-top:12px;font-size:9px;letter-spacing:1px;cursor:pointer}.add-button:hover{background:var(--red);border-color:var(--red);color:#fff}.brand-feature{background:#111;color:#fff;padding:52px 5vw;display:flex;justify-content:space-between;align-items:center;gap:25px}.brand-feature h2{font-size:30px;margin:0 0 10px}.brand-feature p{font-size:13px;color:#bbb;line-height:1.7}.brand-feature .btn{border-color:#fff}.notice{font-size:11px;color:#777;line-height:1.7;margin-top:18px}.footer{background:#f3f3f3;padding:42px 5vw;display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px;font-size:10px;color:#555;line-height:2}.footer img{width:190px;max-height:70px;object-fit:contain}.footer strong{color:#111;letter-spacing:1px}.drawer-overlay{position:fixed;inset:0;background:#0007;z-index:29;display:none}.drawer-overlay.open{display:block}.cart-drawer{position:fixed;z-index:30;right:0;top:0;height:100%;width:min(420px,100%);background:#fff;padding:24px;transform:translateX(105%);transition:.3s;overflow:auto}.cart-drawer.open{transform:translateX(0)}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:17px}.drawer-head button{border:0;background:none;font-size:25px;cursor:pointer}.cart-line{display:grid;grid-template-columns:1fr auto;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);font-size:12px}.cart-line small{display:block;color:#777;margin-top:6px}.cart-total{display:flex;justify-content:space-between;padding:18px 0;font-weight:bold}.checkout{width:100%;background:var(--red);color:#fff;border:0;padding:16px;font-size:10px;letter-spacing:1px;cursor:pointer}.fineprint{font-size:10px;color:#888;line-height:1.6}.search-panel{display:none;padding:18px 5vw;border-bottom:1px solid var(--line)}.search-panel.open{display:block}.search-panel input{width:100%;padding:13px;border:1px solid #ccc}.empty{padding:30px 0;color:#777;font-size:13px}.hidden{display:none!important}
-@media(max-width:900px){.nav{gap:12px}.brand-grid{grid-template-columns:repeat(3,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.product-image{height:290px}.category-grid{grid-template-columns:repeat(2,1fr)}}
+
+.variant-select{width:100%;margin-top:10px;padding:10px;border:1px solid #ccc;background:#fff;font-size:11px}
+.stock-line{font-size:10px;color:#666;margin-top:7px;display:flex;justify-content:space-between;gap:8px}
+.status-online{color:#16733b}.status-offline{color:#b42318}
+.add-button:disabled{opacity:.4;cursor:not-allowed}
+.filter-label{width:100%;font-size:9px;letter-spacing:1.2px;color:#777;margin:8px 0 0}
+.catalog-count{font-size:11px;color:#777;margin:-12px 0 20px}
+\n@media(max-width:900px){.nav{gap:12px}.brand-grid{grid-template-columns:repeat(3,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.product-image{height:290px}.category-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.header{height:68px;padding:0 4vw}.logo img{width:145px;max-height:54px}.nav{display:none}.header-actions{gap:10px}.hero{min-height:470px;padding:8vw 6vw}.hero h1{font-size:52px}.section{padding:48px 5vw}.section h2{font-size:22px}.brand-grid{grid-template-columns:repeat(2,1fr)}.brand-card{min-height:120px}.category{height:230px}.product-image{height:240px}.brand-feature,.footer{display:flex;flex-direction:column;align-items:flex-start}.section-head{align-items:flex-start;flex-direction:column}.footer{gap:20px}}
 </style>
 </head>
@@ -29,369 +36,114 @@
 </div></section>
 <section class="section" id="new"><div class="section-head"><div><div class="kicker">JUST LANDED</div><h2>NEW ARRIVALS</h2></div><a class="muted" href="#shop">VIEW ALL →</a></div><div class="product-grid" id="newProducts"></div></section>
 <section class="brand-feature"><div><h2>THE DETAILS MAKE THE DIFFERENCE.</h2><p>A considered edit of designer streetwear, contemporary fashion and everyday essentials.</p></div><a class="btn" href="#shop">EXPLORE THE STORE</a></section>
-<section class="section" id="shop"><div class="section-head"><div><div class="kicker">THE FULL EDIT</div><h2 id="shopHeading">SHOP ALL</h2></div></div><div class="filterbar" id="filters"></div><div class="product-grid" id="allProducts"></div></section>
-</main>
+<section class="section" id="shop"><div class="section-head"><div><div class="kicker">THE FULL EDIT</div><h2 id="shopHeading">SHOP ALL</h2></div></div><div class="filterbar" id="filters"></div><div class="product-grid" id="allProducts"></div></section></main>
 <footer class="footer"><div><img src="premium-stitches-logo.svg" alt="Premium Stitches"><p>Elevated streetwear. Curated for you.</p></div><div><strong>HELP & INFORMATION</strong><br><a href="#">Shipping & Returns</a><br><a href="#">Contact</a><br><a href="#">Privacy Policy</a></div><div><strong>FOLLOW US</strong><br><a href="#">Instagram</a><br><br><span>Brand image sources: <a href="https://ksubi.com/">Ksubi</a> · <a href="https://purple-brand.com/">Purple Brand</a> · <a href="https://denimtears.com/">Denim Tears</a> · <a href="https://www.off---white.com/">Off-White</a> · <a href="https://www.godspeedstyle.com/">Godspeed</a></span><br><br>© PREMIUM STITCHES</div></footer>
 <div class="drawer-overlay" id="overlay"></div><aside class="cart-drawer" id="cart"><div class="drawer-head"><strong>YOUR BAG</strong><button id="cartClose" aria-label="Close bag">×</button></div><div id="cartItems" class="empty">Your bag is empty.</div><div id="cartTotal"></div><button class="checkout" id="checkout">CONTINUE TO CHECKOUT</button><p class="fineprint">Preview only. No payment is collected and no order is sent. Live checkout, shipping and inventory sync will be configured after the store owner approves the providers and Lightspeed connection.</p></aside>
-
 <script type="module">
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+import { products as inventoryProducts } from './product-catalog.js';
 
-const SUPABASE_URL = 'https://upckywwrstxlhdgxxsfa.supabase.co';
-const SUPABASE_KEY = 'sb_publishable_LJKKM-toBQEbbUrpyWv_Mg_9nyNY-kC';
-
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
-
-const categoriesFallback = [
-  'All', 'Tops', 'Bottoms', 'Denim',
-  'Outerwear', 'Hoodies & Sweatshirts',
-  'T-Shirts', 'Accessories'
+const brands=[
+{name:'Ksubi',image:'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2026/02/03/ksubi-spring-2026-collection-future-memory-release-info-16.jpg?cbr=1&fit=max&q=75&w=800',source:'https://ksubi.com/'},
+{name:'Purple Brand',image:'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',source:'https://purple-brand.com/'},
+{name:'Denim Tears',image:'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',source:'https://denimtears.com/'},
+{name:'Off-White',image:'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',source:'https://www.off---white.com/'},
+{name:'Godspeed',image:'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp',source:'https://www.godspeedstyle.com/'}
 ];
 
-const brandImages = {
-  'Ksubi': 'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2026/02/03/ksubi-spring-2026-collection-future-memory-release-info-16.jpg?cbr=1&fit=max&q=75&w=800',
-  'Purple Brand': 'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',
-  'Denim Tears': 'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',
-  'Off-White': 'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',
-  'Godspeed': 'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp'
-};
+const products = inventoryProducts.map((p,index)=>({...p,id:index+1}));
+let activeBrand='All',activeCategory='All',query='',bag=[];
+const money=n=>'$'+Number(n||0).toFixed(2);
+const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const categories=['All',...Array.from(new Set(products.map(p=>p.category||'Uncategorized'))).sort()];
+const allBrands=Array.from(new Set(products.map(p=>p.brand||'Unbranded'))).sort();
 
-let brands = [];
-let categories = categoriesFallback;
-let products = [];
-let activeBrand = 'All';
-let activeCategory = 'All';
-let query = '';
-let bag = [];
+const brandGrid=document.getElementById('brandGrid');
+brandGrid.innerHTML=brands.map(b=>`<a class="brand-card" href="#shop" data-brand="${esc(b.name)}"><img src="${b.image}" alt="${esc(b.name)} fashion campaign" loading="lazy"><strong>${esc(b.name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`).join('');
 
-const $ = id => document.getElementById(id);
-
-const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
-  '&': '&amp;',
-  '<': '&lt;',
-  '>': '&gt;',
-  '"': '&quot;',
-  "'": '&#39;'
-}[ch]));
-
-const money = n => '$' + Number(n || 0).toFixed(2);
-
-async function loadStore() {
-  try {
-    const [
-      brandResult,
-      categoryResult,
-      productResult
-    ] = await Promise.all([
-      supabase
-        .from('brands')
-        .select('id,name,logo_url')
-        .eq('is_active', true)
-        .order('name'),
-
-      supabase
-        .from('categories')
-        .select('id,name')
-        .eq('is_active', true)
-        .order('name'),
-
-      supabase
-        .from('products')
-        .select(`
-          id,
-          name,
-          slug,
-          description,
-          base_price,
-          is_active,
-          is_featured,
-          brand:brands(name),
-          category:categories(name),
-          images:product_images(image_url,alt_text,display_order),
-          variants:product_variants(id,sku,size,color,price_override,is_active)
-        `)
-        .eq('is_active', true)
-        .order('created_at', { ascending: false })
-    ]);
-
-    if (brandResult.error) throw brandResult.error;
-    if (categoryResult.error) throw categoryResult.error;
-    if (productResult.error) throw productResult.error;
-
-    brands = brandResult.data || [];
-
-    categories = [
-      'All',
-      ...(categoryResult.data || []).map(c => c.name)
-    ];
-
-    products = (productResult.data || []).map(p => ({
-      ...p,
-      brandName: p.brand?.name || 'Premium Stitches',
-      categoryName: p.category?.name || 'Uncategorized',
-      image: (p.images || [])
-        .sort((a, b) => a.display_order - b.display_order)[0]?.image_url || '',
-      variants: (p.variants || []).filter(v => v.is_active)
-    }));
-
-    renderBrands();
-    renderFilters();
-    renderProducts();
-    renderNewArrivals();
-
-  } catch (error) {
-    console.error('Supabase loading error:', error);
-
-    $('brandGrid').innerHTML =
-      '<p class="empty">Unable to load brands. Please try again later.</p>';
-
-    $('newProducts').innerHTML =
-      '<p class="empty">Unable to load products.</p>';
-
-    $('allProducts').innerHTML =
-      '<p class="empty">Unable to load products. Please check the database connection.</p>';
-  }
+function variantName(v){
+ const vals=Object.values(v.options||{}).filter(Boolean);
+ return vals.length?vals.join(' / '):`SKU ${v.sku}`;
 }
-
-function renderBrands() {
-  $('brandGrid').innerHTML = brands.map(b => {
-    const image = b.logo_url || brandImages[b.name] || '';
-
-    return `
-      <a class="brand-card" href="#shop" data-brand="${escapeHTML(b.name)}">
-        ${image ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(b.name)}" loading="lazy">` : ''}
-        <strong>${escapeHTML(b.name.toUpperCase())}</strong>
-        <span>SHOP COLLECTION →</span>
-      </a>
-    `;
-  }).join('');
+function productCard(p){
+ const variants=p.variants||[];
+ const firstAvailable=Math.max(0,variants.findIndex(v=>Number(v.stock)>0));
+ const selected=variants[firstAvailable];
+ const status=p.activeOnline?'ONLINE STATUS: YES':'NOT MARKED FOR ONLINE';
+ const stock=Number(p.totalStock||0);
+ const optionMarkup=variants.map((v,i)=>{
+   const qty=Number(v.stock||0);
+   return `<option value="${i}" ${i===firstAvailable?'selected':''}>${esc(variantName(v))} · ${qty>0?`Stock: ${qty}`:'Out of stock'} · SKU ${esc(v.sku)}</option>`;
+ }).join('');
+ const unavailable=!selected||Number(selected.stock)<=0;
+ return `<article class="product-card" data-product="${p.id}">
+  <div class="product-image"><span class="product-tag">${p.activeOnline?'ONLINE':'NOT ONLINE'}</span><img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy"></div>
+  <div class="product-info">
+   <div class="product-brand">${esc((p.brand||'Unbranded').toUpperCase())}</div>
+   <div class="product-name">${esc(p.name)}</div>
+   <div class="product-meta"><span>${esc(p.category||'Uncategorized')}</span><strong>${money(p.price)}</strong></div>
+   <div class="stock-line"><span>Total stock: ${stock}</span><span class="${p.activeOnline?'status-online':'status-offline'}">${status}</span></div>
+   ${variants.length?`<select class="variant-select" data-variant-select="${p.id}" aria-label="Choose size or variant for ${esc(p.name)}">${optionMarkup}</select>`:'<div class="stock-line">No variants listed</div>'}
+   <button class="add-button" data-add="${p.id}" ${unavailable?'disabled':''}>${unavailable?'OUT OF STOCK':'ADD TO BAG'}</button>
+  </div>
+ </article>`;
 }
-
-function card(p) {
-  const variants = p.variants || [];
-
-  const options = variants.map(v => {
-    const label = [
-      v.size,
-      v.color,
-      v.sku ? 'SKU ' + v.sku : ''
-    ].filter(Boolean).join(' · ');
-
-    return `<option value="${escapeHTML(v.id)}">${escapeHTML(label)}</option>`;
-  }).join('');
-
-  const price = p.base_price;
-
-  return `
-    <article class="product-card">
-      <div class="product-image">
-        ${p.is_featured ? '<span class="product-tag">FEATURED</span>' : ''}
-        <img src="${escapeHTML(p.image)}"
-             alt="${escapeHTML(p.name)}"
-             loading="lazy">
-      </div>
-
-      <div class="product-info">
-        <div class="product-brand">${escapeHTML(p.brandName.toUpperCase())}</div>
-        <div class="product-name">${escapeHTML(p.name)}</div>
-
-        <div class="product-meta">
-          <span>${escapeHTML(p.categoryName)}</span>
-          <strong>${money(price)}</strong>
-        </div>
-
-        ${variants.length ? `
-          <select class="filter variant-select" data-product="${escapeHTML(p.id)}"
-                  style="width:100%;margin-top:12px">
-            <option value="">SELECT SIZE / COLOR</option>
-            ${options}
-          </select>
-          <button class="add-button" data-add="${escapeHTML(p.id)}">
-            ADD TO BAG
-          </button>
-        ` : `
-          <button class="add-button" disabled>
-            CURRENTLY UNAVAILABLE
-          </button>
-        `}
-      </div>
-    </article>
-  `;
+function renderProducts(){
+ const filtered=products.filter(p=>(activeBrand==='All'||(p.brand||'Unbranded')===activeBrand)&&(activeCategory==='All'||(p.category||'Uncategorized')===activeCategory)&&(`${p.name} ${p.brand} ${p.category} ${p.description}`.toLowerCase().includes(query.toLowerCase())));
+ document.getElementById('allProducts').innerHTML=filtered.length?filtered.map(productCard).join(''):'<div class="empty">No products match this selection.</div>';
+ document.getElementById('shopHeading').textContent=activeBrand!=='All'?activeBrand.toUpperCase():activeCategory!=='All'?activeCategory.toUpperCase():'SHOP ALL';
+ let count=document.getElementById('catalogCount');
+ if(!count){count=document.createElement('div');count.id='catalogCount';count.className='catalog-count';document.getElementById('filters').after(count);}
+ count.textContent=`Showing ${filtered.length} of ${products.length} products · Includes online and not-online items`;
 }
-
-function getFilteredProducts() {
-  return products.filter(p => {
-    const matchesBrand =
-      activeBrand === 'All' || p.brandName === activeBrand;
-
-    const matchesCategory =
-      activeCategory === 'All' || p.categoryName === activeCategory;
-
-    const text = `${p.name} ${p.brandName} ${p.categoryName}`.toLowerCase();
-    const matchesSearch = text.includes(query.toLowerCase());
-
-    return matchesBrand && matchesCategory && matchesSearch;
-  });
+function renderFilters(){
+ const categoryButtons=categories.map(c=>`<button class="filter ${activeCategory===c?'active':''}" data-category="${esc(c)}">${esc(c.toUpperCase())}</button>`).join('');
+ const brandButtons=allBrands.map(b=>`<button class="filter ${activeBrand===b?'active':''}" data-brand-filter="${esc(b)}">${esc(b.toUpperCase())}</button>`).join('');
+ document.getElementById('filters').innerHTML=`<div class="filter-label">CATEGORIES</div>${categoryButtons}<div class="filter-label">BRANDS</div>${brandButtons}`;
 }
+document.getElementById('newProducts').innerHTML=products.slice(0,4).map(productCard).join('');
+renderFilters();renderProducts();
 
-function renderProducts() {
-  const filtered = getFilteredProducts();
-
-  $('allProducts').innerHTML = filtered.length
-    ? filtered.map(card).join('')
-    : '<div class="empty">No products available in this collection yet.</div>';
-
-  $('shopHeading').textContent =
-    activeBrand !== 'All' ? activeBrand.toUpperCase() :
-    activeCategory !== 'All' ? activeCategory.toUpperCase() :
-    'SHOP ALL';
-}
-
-function renderNewArrivals() {
-  const featured = products.filter(p => p.is_featured);
-  const latest = (featured.length ? featured : products).slice(0, 4);
-
-  $('newProducts').innerHTML = latest.length
-    ? latest.map(card).join('')
-    : '<div class="empty">New arrivals coming soon.</div>';
-}
-
-function renderFilters() {
-  $('filters').innerHTML = categories.map(c => `
-    <button class="filter ${activeCategory === c ? 'active' : ''}"
-            data-category="${escapeHTML(c)}">
-      ${escapeHTML(c.toUpperCase())}
-    </button>
-  `).join('');
-}
-  function addToBag(productId, variantId) {
-  const product = products.find(p => p.id === productId);
-  if (!product) return;
-
-  const variant = product.variants.find(v => v.id === variantId);
-  if (!variant) {
-    alert('Please select a size and color first.');
-    return;
-  }
-
-  const price = variant.price_override ?? product.base_price;
-
-  bag.push({ product, variant, price });
-  renderBag();
-  openCart();
-}
-
-function renderBag() {
-  $('bagCount').textContent = bag.length;
-
-  $('cartItems').innerHTML = bag.length
-    ? bag.map((item, i) => `
-      <div class="cart-line">
-        <div>
-          ${escapeHTML(item.product.name)}
-          <small>
-            ${escapeHTML(item.product.brandName)}
-            · ${escapeHTML(item.variant.size || '')}
-            · ${escapeHTML(item.variant.color || '')}
-          </small>
-        </div>
-        <div>
-          ${money(item.price)}
-          <br>
-          <button data-remove="${i}"
-            style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">
-            REMOVE
-          </button>
-        </div>
-      </div>
-    `).join('')
-    : 'Your bag is empty.';
-
-  $('cartTotal').innerHTML = bag.length ? `
-    <div class="cart-total">
-      <span>SUBTOTAL</span>
-      <span>${money(bag.reduce((sum, item) => sum + item.price, 0))}</span>
-    </div>
-  ` : '';
-}
-
-function openCart() {
-  $('cart').classList.add('open');
-  $('overlay').classList.add('open');
-}
-
-function closeCart() {
-  $('cart').classList.remove('open');
-  $('overlay').classList.remove('open');
-}
-
-document.addEventListener('click', e => {
-  const brand = e.target.closest('[data-brand]');
-  if (brand) {
-    activeBrand = brand.dataset.brand;
-    activeCategory = 'All';
-    query = '';
-    $('searchInput').value = '';
-    renderFilters();
-    renderProducts();
-  }
-
-  const category = e.target.closest('[data-category]');
-  if (category) {
-    activeCategory = category.dataset.category;
-    activeBrand = 'All';
-    renderFilters();
-    renderProducts();
-  }
-
-  const categoryLink = e.target.closest('[data-category-link]');
-  if (categoryLink) {
-    activeCategory = categoryLink.dataset.categoryLink;
-    activeBrand = 'All';
-    renderFilters();
-    renderProducts();
-  }
-
-  const add = e.target.closest('[data-add]');
-  if (add) {
-    const productId = add.dataset.add;
-    const cardElement = add.closest('.product-card');
-    const select = cardElement.querySelector('.variant-select');
-
-    if (!select || !select.value) {
-      alert('Please select a size and color first.');
-      return;
-    }
-
-    addToBag(productId, select.value);
-  }
-
-  const remove = e.target.closest('[data-remove]');
-  if (remove) {
-    bag.splice(Number(remove.dataset.remove), 1);
-    renderBag();
-  }
+document.addEventListener('change',e=>{
+ const sel=e.target.closest('[data-variant-select]');
+ if(sel){
+  const p=products.find(x=>x.id===Number(sel.dataset.variantSelect));
+  const v=p?.variants?.[Number(sel.value)];
+  const btn=document.querySelector(`[data-add="${sel.dataset.variantSelect}"]`);
+  if(btn){const ok=!!v&&Number(v.stock)>0;btn.disabled=!ok;btn.textContent=ok?'ADD TO BAG':'OUT OF STOCK';}
+ }
 });
-
-$('searchInput').addEventListener('input', e => {
-  query = e.target.value;
-  activeBrand = 'All';
-  activeCategory = 'All';
-  renderFilters();
-  renderProducts();
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-brand]');
+ if(b){activeBrand=b.dataset.brand;activeCategory='All';query='';document.getElementById('searchInput').value='';renderFilters();renderProducts();}
+ const bf=e.target.closest('[data-brand-filter]');
+ if(bf){activeBrand=bf.dataset.brandFilter;activeCategory='All';renderFilters();renderProducts();}
+ const c=e.target.closest('[data-category]');
+ if(c){activeCategory=c.dataset.category;activeBrand='All';renderFilters();renderProducts();}
+ const cl=e.target.closest('[data-category-link]');
+ if(cl){const requested=cl.dataset.categoryLink;activeCategory=categories.includes(requested)?requested:'All';activeBrand='All';renderFilters();renderProducts();}
+ const add=e.target.closest('[data-add]');
+ if(add&&!add.disabled){
+  const p=products.find(x=>x.id===Number(add.dataset.add));
+  const sel=document.querySelector(`[data-variant-select="${add.dataset.add}"]`);
+  const variant=p?.variants?.[Number(sel?.value||0)];
+  if(!p||!variant||Number(variant.stock)<=0)return;
+  bag.push({product:p,variant});
+  renderBag();openCart();
+ }
 });
-
-$('cartOpen').onclick = openCart;
-$('cartClose').onclick = closeCart;
-$('overlay').onclick = closeCart;
-
-$('searchToggle').onclick = () =>
-  $('searchPanel').classList.toggle('open');
-
-$('checkout').onclick = () =>
-  alert('Preview only. Live checkout is not enabled yet.');
-
-loadStore();
+document.getElementById('searchInput').addEventListener('input',e=>{query=e.target.value;activeBrand='All';activeCategory='All';renderFilters();renderProducts();});
+function renderBag(){
+ document.getElementById('bagCount').textContent=bag.length;
+ document.getElementById('cartItems').innerHTML=bag.length?bag.map((item,i)=>`<div class="cart-line"><div>${esc(item.product.name)}<small>${esc(item.product.brand)} · ${esc(variantName(item.variant))} · SKU ${esc(item.variant.sku)}</small></div><div>${money(item.product.price)}<br><button data-remove="${i}" style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">REMOVE</button></div></div>`).join(''):'Your bag is empty.';
+ document.getElementById('cartTotal').innerHTML=bag.length?`<div class="cart-total"><span>SUBTOTAL</span><span>${money(bag.reduce((s,item)=>s+Number(item.product.price||0),0))}</span></div>`:'';
+}
+document.addEventListener('click',e=>{const r=e.target.closest('[data-remove]');if(r){bag.splice(Number(r.dataset.remove),1);renderBag();}});
+function openCart(){document.getElementById('cart').classList.add('open');document.getElementById('overlay').classList.add('open')}
+function closeCart(){document.getElementById('cart').classList.remove('open');document.getElementById('overlay').classList.remove('open')}
+document.getElementById('cartOpen').onclick=openCart;
+document.getElementById('cartClose').onclick=closeCart;
+document.getElementById('overlay').onclick=closeCart;
+document.getElementById('searchToggle').onclick=()=>document.getElementById('searchPanel').classList.toggle('open');
+document.getElementById('checkout').onclick=()=>alert('Demo checkout only. A live payment provider and shipping setup are required before accepting orders.');
 </script>
-</body>
-</html>
+</body></html>
