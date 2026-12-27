@@ -42,13 +42,17 @@
 <script type="module">
 import { products as inventoryProducts } from './product-catalog.js';
 
-const brands=[
-{name:'Ksubi',image:'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2026/02/03/ksubi-spring-2026-collection-future-memory-release-info-16.jpg?cbr=1&fit=max&q=75&w=800',source:'https://ksubi.com/'},
-{name:'Purple Brand',image:'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',source:'https://purple-brand.com/'},
-{name:'Denim Tears',image:'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',source:'https://denimtears.com/'},
-{name:'Off-White',image:'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',source:'https://www.off---white.com/'},
-{name:'Godspeed',image:'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp',source:'https://www.godspeedstyle.com/'}
-];
+// Build the brand tiles from the complete product catalog so no brand is omitted.
+const brandImageOverrides={
+ 'A BATHING APE':'https://int.bape.com/cdn/shop/files/0ZXSWM301141PBKX-pdp-1.jpg?v=1756983694&width=1200',
+ 'FEAR OF GOD ESSENTIALS':'https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600',
+ 'DENIM TEARS':'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',
+ 'PURPLE BRAND':'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',
+ 'GODSPEED':'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp',
+ 'SP5DER':'https://kingspider.co/cdn/shop/files/ST010FW26-MOSSHOODIE-1.jpg?format=webp&v=1791909566&width=1600',
+ 'SERENEDE':'https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632',
+ 'LAB OFF-WHITE':'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg'
+};
 
 const products = inventoryProducts.map((p,index)=>({...p,id:index+1}));
 let activeBrand='All',activeCategory='All',query='',bag=[];
@@ -58,7 +62,12 @@ const categories=['All',...Array.from(new Set(products.map(p=>p.category||'Uncat
 const allBrands=Array.from(new Set(products.map(p=>p.brand||'Unbranded'))).sort();
 
 const brandGrid=document.getElementById('brandGrid');
-brandGrid.innerHTML=brands.map(b=>`<a class="brand-card" href="#shop" data-brand="${esc(b.name)}"><img src="${b.image}" alt="${esc(b.name)} fashion campaign" loading="lazy"><strong>${esc(b.name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`).join('');
+const brandCards=allBrands.map(name=>{
+ const sample=products.find(p=>(p.brand||'Unbranded')===name);
+ const image=brandImageOverrides[name]||sample?.image||'./brand-images/unbranded.svg';
+ return {name,image};
+});
+brandGrid.innerHTML=brandCards.map(b=>`<a class="brand-card" href="#shop" data-brand="${esc(b.name)}"><img src="${b.image}" alt="${esc(b.name)} product" loading="lazy" onerror="this.onerror=null;this.src='./brand-images/unbranded.svg'"><strong>${esc(b.name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`).join('');
 
 function variantName(v){
  const vals=Object.values(v.options||{}).filter(Boolean);
