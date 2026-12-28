@@ -24,7 +24,7 @@
 <nav class="nav"><a href="#new">NEW ARRIVALS</a><a href="#brands">SHOP BY BRAND</a><a href="#categories">CATEGORIES</a><a href="#shop">SHOP ALL</a></nav>
 <div class="header-actions"><button class="text-button" id="searchToggle">SEARCH</button><button class="bag-button" id="cartOpen">BAG (<span id="bagCount">0</span>)</button></div>
 </header>
-<div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="Search products or brands..."></div>
+<div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="Search products or brands..." aria-label="Search products or brands"><div id="searchStatus" class="muted" aria-live="polite">Type a product name or brand, then press Enter to view results.</div></div>
 <main id="home">
 <section class="hero"><div class="hero-copy"><div class="eyebrow">CURATED DESIGNER STREETWEAR</div><h1>MAKE YOUR<br>STATEMENT.</h1><p>Discover elevated streetwear, premium denim and standout pieces from the brands shaping modern style.</p><a class="btn" href="#new">SHOP NEW ARRIVALS</a></div></section>
 <section class="section" id="brands"><div class="section-head"><div><div class="kicker">THE LABELS WE LOVE</div><h2>SHOP BY BRAND</h2></div><span class="muted">Explore each brand's collection</span></div><div class="brand-grid" id="brandGrid"></div></section>
@@ -42,23 +42,32 @@
 <script type="module">
 import { products as inventoryProducts } from './product-catalog.js';
 
-const brands=[
-{name:'Ksubi',image:'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2026/02/03/ksubi-spring-2026-collection-future-memory-release-info-16.jpg?cbr=1&fit=max&q=75&w=800',source:'https://ksubi.com/'},
-{name:'Purple Brand',image:'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',source:'https://purple-brand.com/'},
-{name:'Denim Tears',image:'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',source:'https://denimtears.com/'},
-{name:'Off-White',image:'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',source:'https://www.off---white.com/'},
-{name:'Godspeed',image:'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp',source:'https://www.godspeedstyle.com/'}
-];
+// Build the brand tiles from the complete product catalog so no brand is omitted.
+const brandImageOverrides={
+ 'A BATHING APE':'https://int.bape.com/cdn/shop/files/0ZXSWM301141PBKX-pdp-1.jpg?v=1756983694&width=1200',
+ 'FEAR OF GOD ESSENTIALS':'https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600',
+ 'DENIM TEARS':'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',
+ 'PURPLE BRAND':'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',
+ 'GODSPEED':'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp',
+ 'SP5DER':'https://kingspider.co/cdn/shop/files/ST010FW26-MOSSHOODIE-1.jpg?format=webp&v=1791909566&width=1600',
+ 'SERENEDE':'https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632',
+ 'LAB OFF-WHITE':'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg'
+};
 
 const products = inventoryProducts.map((p,index)=>({...p,id:index+1}));
-let activeBrand='All',activeCategory='All',query='',bag=[];
+let activeBrand='All',activeCategory='All',query='',bag=(()=>{try{return JSON.parse(localStorage.getItem('ps_cart')||'[]')}catch{return []}})();
 const money=n=>'$'+Number(n||0).toFixed(2);
 const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const categories=['All',...Array.from(new Set(products.map(p=>p.category||'Uncategorized'))).sort()];
 const allBrands=Array.from(new Set(products.map(p=>p.brand||'Unbranded'))).sort();
 
 const brandGrid=document.getElementById('brandGrid');
-brandGrid.innerHTML=brands.map(b=>`<a class="brand-card" href="#shop" data-brand="${esc(b.name)}"><img src="${b.image}" alt="${esc(b.name)} fashion campaign" loading="lazy"><strong>${esc(b.name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`).join('');
+const brandCards=allBrands.map(name=>{
+ const sample=products.find(p=>(p.brand||'Unbranded')===name);
+ const image=brandImageOverrides[name]||sample?.image||'./brand-images/unbranded.svg';
+ return {name,image};
+});
+brandGrid.innerHTML=brandCards.map(b=>`<a class="brand-card" href="#shop" data-brand="${esc(b.name)}"><img src="${b.image}" alt="${esc(b.name)} product" loading="lazy" onerror="this.onerror=null;this.src='./brand-images/unbranded.svg'"><strong>${esc(b.name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`).join('');
 
 function variantName(v){
  const vals=Object.values(v.options||{}).filter(Boolean);
@@ -131,8 +140,21 @@ document.addEventListener('click',e=>{
   renderBag();openCart();
  }
 });
-document.getElementById('searchInput').addEventListener('input',e=>{query=e.target.value;activeBrand='All';activeCategory='All';renderFilters();renderProducts();});
+const searchInput=document.getElementById('searchInput');
+const searchStatus=document.getElementById('searchStatus');
+searchInput.addEventListener('input',e=>{
+ query=e.target.value.trim();
+ activeBrand='All';activeCategory='All';
+ renderFilters();renderProducts();
+ const filtered=products.filter(p=>(`${p.name} ${p.brand||''} ${p.category||''} ${p.description||''}`).toLowerCase().includes(query.toLowerCase()));
+ searchStatus.textContent=query?`${filtered.length} result${filtered.length===1?'':'s'} found for “${query}”. Press Enter to view results.`:'Type a product name or brand, then press Enter to view results.';
+});
+searchInput.addEventListener('keydown',e=>{
+ if(e.key==='Enter' && query){e.preventDefault();document.getElementById('shop').scrollIntoView({behavior:'smooth',block:'start'});}
+ if(e.key==='Escape'){searchInput.value='';query='';renderFilters();renderProducts();searchStatus.textContent='Search cleared.';}
+});
 function renderBag(){
+ localStorage.setItem('ps_cart',JSON.stringify(bag));
  document.getElementById('bagCount').textContent=bag.length;
  document.getElementById('cartItems').innerHTML=bag.length?bag.map((item,i)=>`<div class="cart-line"><div>${esc(item.product.name)}<small>${esc(item.product.brand)} · ${esc(variantName(item.variant))} · SKU ${esc(item.variant.sku)}</small></div><div>${money(item.product.price)}<br><button data-remove="${i}" style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">REMOVE</button></div></div>`).join(''):'Your bag is empty.';
  document.getElementById('cartTotal').innerHTML=bag.length?`<div class="cart-total"><span>SUBTOTAL</span><span>${money(bag.reduce((s,item)=>s+Number(item.product.price||0),0))}</span></div>`:'';
@@ -143,7 +165,8 @@ function closeCart(){document.getElementById('cart').classList.remove('open');do
 document.getElementById('cartOpen').onclick=openCart;
 document.getElementById('cartClose').onclick=closeCart;
 document.getElementById('overlay').onclick=closeCart;
-document.getElementById('searchToggle').onclick=()=>document.getElementById('searchPanel').classList.toggle('open');
-document.getElementById('checkout').onclick=()=>alert('Demo checkout only. A live payment provider and shipping setup are required before accepting orders.');
+document.getElementById('searchToggle').onclick=()=>{const panel=document.getElementById('searchPanel');panel.classList.toggle('open');if(panel.classList.contains('open'))searchInput.focus();};
+document.getElementById('checkout').onclick=()=>{if(!bag.length){alert('Your bag is empty.');return;}localStorage.setItem('ps_cart',JSON.stringify(bag));window.location.href='checkout.html';};
+renderBag();
 </script>
 </body></html>
