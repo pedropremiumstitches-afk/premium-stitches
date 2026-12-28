@@ -1,6 +1,4 @@
-// Generated from the complete Lightspeed CSV export.
-// Includes every product, including activeOnline=false items.
-// Images are generic temporary placeholders; replace each image URL with the correct product photo.
+// Premium Stitches product catalog. Product and variant data preserved; image references updated.
 export const products = [
   {
     "handle": "bape-hoodie-black-zip-up",
@@ -12,7 +10,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://int.bape.com/cdn/shop/files/0ZXSWM301141PBKX-pdp-1.jpg?v=1756983694&width=1200",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -63,7 +61,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://int.bape.com/cdn/shop/files/0ZXSWM301141PBKX-pdp-1.jpg?v=1756983694&width=1200",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -114,7 +112,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://int.bape.com/cdn/shop/files/0ZXSWM301141PBKX-pdp-1.jpg?v=1756983694&width=1200",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -165,7 +163,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://int.bape.com/cdn/shop/files/0ZXSWM301141PBKX-pdp-1.jpg?v=1756983694&width=1200",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -216,7 +214,7 @@ export const products = [
     "totalStock": 12,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "https://int.bape.com/cdn/shop/files/0ZXSWM301141PBKX-pdp-1.jpg?v=1756983694&width=1200",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -351,7 +349,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/bb-simon.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -411,7 +409,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/concept.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -462,7 +460,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/concept.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -513,7 +511,7 @@ export const products = [
     "totalStock": -5,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/unbranded.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -535,7 +533,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -586,7 +584,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -637,7 +635,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/eptm.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -697,7 +695,7 @@ export const products = [
     "totalStock": 8,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/eptm.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -757,7 +755,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/eptm.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -808,7 +806,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -886,7 +884,7 @@ export const products = [
     "totalStock": 10,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -964,7 +962,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1033,7 +1031,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1102,7 +1100,7 @@ export const products = [
     "totalStock": 7,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1153,7 +1151,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1195,7 +1193,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1273,7 +1271,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1351,7 +1349,7 @@ export const products = [
     "totalStock": 8,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1420,7 +1418,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1489,7 +1487,7 @@ export const products = [
     "totalStock": 9,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1558,7 +1556,7 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1636,7 +1634,7 @@ export const products = [
     "totalStock": 9,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1714,7 +1712,7 @@ export const products = [
     "totalStock": 8,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/forever-situated.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1783,7 +1781,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1843,7 +1841,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1912,7 +1910,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -1981,7 +1979,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2003,7 +2001,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2025,7 +2023,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2047,7 +2045,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2069,7 +2067,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2091,7 +2089,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2160,7 +2158,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2182,7 +2180,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2204,7 +2202,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2226,7 +2224,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2295,7 +2293,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2364,7 +2362,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2386,7 +2384,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2408,7 +2406,7 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2430,7 +2428,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2499,7 +2497,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2521,7 +2519,7 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2543,7 +2541,7 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2565,7 +2563,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2634,7 +2632,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2703,7 +2701,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2772,7 +2770,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2794,7 +2792,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2863,7 +2861,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2932,7 +2930,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -2983,7 +2981,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3005,7 +3003,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3027,7 +3025,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3049,7 +3047,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3118,7 +3116,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3187,7 +3185,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3256,7 +3254,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3325,7 +3323,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3347,7 +3345,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3416,7 +3414,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/hmbl.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3476,7 +3474,7 @@ export const products = [
     "totalStock": -1,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/unbranded.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3498,7 +3496,7 @@ export const products = [
     "totalStock": 7,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/hmbl.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3576,7 +3574,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/hmbl.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3654,7 +3652,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/hmbl.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3676,7 +3674,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/hmbl.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3736,7 +3734,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/hmbl.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3787,7 +3785,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/hmbl.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3847,7 +3845,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/hmbl.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3907,7 +3905,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -3967,7 +3965,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4027,7 +4025,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4096,7 +4094,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4165,7 +4163,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/rta.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4234,7 +4232,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/mixed-emotion.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4294,7 +4292,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/mixed-emotion.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4354,7 +4352,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/mixed-emotion.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4414,7 +4412,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/mixed-emotion.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4474,7 +4472,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/mixed-emotion.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4516,7 +4514,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/mixed-emotion.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4576,7 +4574,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/mixed-emotion.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4636,7 +4634,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/mixed-emotion.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4696,7 +4694,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/mixed-emotion.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4756,7 +4754,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/mixed-emotion.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4816,7 +4814,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/precept.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4876,7 +4874,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/premium-disaster.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -4954,7 +4952,7 @@ export const products = [
     "totalStock": 12,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/premium-disaster.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5041,7 +5039,7 @@ export const products = [
     "totalStock": 9,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/premium-disaster.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5119,7 +5117,7 @@ export const products = [
     "totalStock": 10,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/premium-disaster.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5197,7 +5195,7 @@ export const products = [
     "totalStock": 11,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/premium-disaster.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5275,7 +5273,7 @@ export const products = [
     "totalStock": 12,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/premium-disaster.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5344,7 +5342,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/prestige.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5395,7 +5393,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/prestige.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5455,7 +5453,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/prestige.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5497,7 +5495,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/prestige.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5557,7 +5555,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/prestige.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5608,7 +5606,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/prestige.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5668,7 +5666,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5782,7 +5780,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -5896,7 +5894,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6010,7 +6008,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6061,7 +6059,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/rta.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6130,7 +6128,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/rta.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6205,7 +6203,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/rta.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6274,7 +6272,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/rta.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6343,7 +6341,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/rta.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6412,7 +6410,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/rta.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6472,7 +6470,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/rta.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6586,7 +6584,7 @@ export const products = [
     "totalStock": 7,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/rta.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6700,7 +6698,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/rta.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6769,7 +6767,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6847,7 +6845,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -6925,7 +6923,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7012,7 +7010,7 @@ export const products = [
     "totalStock": 7,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7099,7 +7097,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7186,7 +7184,7 @@ export const products = [
     "totalStock": 7,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7273,7 +7271,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/solitaire.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7306,7 +7304,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/solitaire.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7357,7 +7355,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/solitaire.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7426,7 +7424,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://kingspider.co/cdn/shop/files/ST010FW26-MOSSHOODIE-1.jpg?format=webp&v=1791909566&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7477,7 +7475,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "https://kingspider.co/cdn/shop/files/ST010FW26-MOSSHOODIE-1.jpg?format=webp&v=1791909566&width=1600",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7519,7 +7517,7 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/unbranded.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7543,7 +7541,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/stussy.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7594,7 +7592,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/stussy.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7645,7 +7643,7 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/supreme.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7667,7 +7665,7 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/supreme.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7689,7 +7687,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/supreme.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7711,7 +7709,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/supreme.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7744,7 +7742,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/supreme.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7766,7 +7764,7 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/valabasas.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7799,7 +7797,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/valabasas.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7868,7 +7866,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/valabasas.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7937,7 +7935,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/vale.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -7988,7 +7986,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/vale.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -8048,7 +8046,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/vale.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -8099,7 +8097,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/vale.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -8150,7 +8148,7 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/vale.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -8201,7 +8199,7 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/vale.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -8252,7 +8250,7 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/vale.svg",
     "imageIsTemporary": true,
     "variants": [
       {
@@ -8321,7 +8319,7 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": false,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "./brand-images/vale.svg",
     "imageIsTemporary": true,
     "variants": [
       {
