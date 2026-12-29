@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f6f3"/><stop offset="1" stop-color="#e8e6e1"/></linearGradient></defs>
+<rect width="900" height="1100" fill="url(#g)"/><rect x="42" y="42" width="816" height="1016" fill="none" stroke="#d5d1ca" stroke-width="2"/>
+<path d="M90 180H810" stroke="#ed1c2e" stroke-width="5"/><text x="450" y="390" text-anchor="middle" fill="#77716a" font-family="Arial,sans-serif" font-size="22" letter-spacing="8">PREMIUM STITCHES</text>
+<text x="450" y="545" text-anchor="middle" fill="#171717" font-family="Arial,sans-serif" font-size="58" font-weight="700">LAB OFF-WHITE</text>
+<path d="M250 615H650" stroke="#ed1c2e" stroke-width="3"/><text x="450" y="690" text-anchor="middle" fill="#77716a" font-family="Arial,sans-serif" font-size="22" letter-spacing="7">COLLECTION</text>
+<text x="450" y="970" text-anchor="middle" fill="#8b8780" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">PREMIUM STREETWEAR</text></svg>

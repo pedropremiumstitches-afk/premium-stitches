@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout | Premium Stitches</title>
+<meta name="description" content="Secure test checkout for Premium Stitches.">
+<style>
+:root{--red:#ed1c2e;--black:#111;--white:#fff;--gray:#777;--soft:#f5f5f5;--line:#e7e7e7}*{box-sizing:border-box}body{margin:0;color:var(--black);background:#fff;font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}.announcement{background:#111;color:#fff;text-align:center;padding:10px;font-size:10px;letter-spacing:2px}.header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid var(--line)}.header img{width:180px;max-height:65px;object-fit:contain}.back{font-size:10px;font-weight:bold;letter-spacing:1.2px}.back:hover{color:var(--red)}main{max-width:1120px;margin:48px auto;padding:0 24px 70px}.eyebrow{font-size:10px;letter-spacing:2.5px;color:var(--gray);font-weight:bold}.title{font-size:34px;letter-spacing:-1px;margin:9px 0 32px}.layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);gap:56px}.panel-title{font-size:14px;letter-spacing:1px;border-bottom:1px solid var(--line);padding-bottom:14px;margin:0 0 20px}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px;margin-bottom:15px}.field.full{grid-column:1/-1}.field label{font-size:10px;letter-spacing:1px;font-weight:bold}.field input{width:100%;padding:14px;border:1px solid #ccc;border-radius:0;background:#fff;font-size:13px;outline:none}.field input:focus{border-color:#111}.note{font-size:11px;color:#777;line-height:1.7;margin:7px 0 20px}.summary{background:var(--soft);padding:25px;height:max-content}.summary .panel-title{border-color:#ddd}.item{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid #ddd;font-size:12px}.item small{display:block;color:#777;margin-top:6px;line-height:1.5}.item-price{font-weight:bold;white-space:nowrap}.totals{padding-top:17px}.total-line{display:flex;justify-content:space-between;margin:10px 0;font-size:12px}.grand{font-size:16px;font-weight:bold;border-top:1px solid #ccc;padding-top:16px;margin-top:17px}.pay{width:100%;background:var(--red);border:1px solid var(--red);color:#fff;padding:17px;margin-top:18px;font-size:10px;font-weight:bold;letter-spacing:1.5px;cursor:pointer}.pay:hover{background:#c91424}.pay:disabled{opacity:.55;cursor:wait}.security{font-size:10px;color:#777;line-height:1.7;text-align:center;margin-top:13px}.status{display:none;padding:13px;margin:15px 0;font-size:12px;line-height:1.5}.status.show{display:block}.status.error{background:#fff0f0;color:#9b1c1c}.status.ok{background:#eef8f0;color:#176b2c}.test-label{display:inline-block;background:#111;color:#fff;padding:6px 9px;font-size:9px;letter-spacing:1.5px;margin-bottom:15px}.empty{padding:25px 0;color:#777;font-size:13px}.footer{background:#f3f3f3;padding:25px 5vw;text-align:center;color:#666;font-size:10px;letter-spacing:1px}@media(max-width:760px){main{margin:30px auto;padding:0 18px 50px}.layout{grid-template-columns:1fr;gap:32px}.summary{grid-row:1}.title{font-size:29px}.header{height:68px;padding:0 18px}.header img{width:145px}.field-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="announcement">PREMIUM STREETWEAR · SECURE CHECKOUT</div>
+<header class="header"><a href="index.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGt4aHLpDE4cTApXShMxz3ujqYi2amdH2P-XtiwWKWdw&amp;s=10" alt="Premium Stitches"></a><a class="back" href="index.html">← CONTINUE SHOPPING</a></header>
+<main>
+<div class="eyebrow">YOUR ORDER</div><h1 class="title">CHECKOUT</h1><span class="test-label">STRIPE TEST MODE</span>
+<div class="layout">
+<section>
+<h2 class="panel-title">CONTACT INFORMATION</h2>
+<form id="checkoutForm">
+<div class="field"><label for="email">EMAIL ADDRESS *</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+<div class="field"><label for="deliveryMethod">DELIVERY METHOD *</label><select id="deliveryMethod" required style="width:100%;padding:14px;border:1px solid #ccc;background:#fff;font-size:13px"><option value="delivery">UPS Ground Delivery</option><option value="pickup">Free Store Pickup — Annapolis Mall</option></select></div>
+<div class="field" id="zipField"><label for="zipCode">DELIVERY ZIP CODE *</label><input id="zipCode" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="Enter 5-digit ZIP code"></div>
+<p class="note" id="deliveryNote">Delivery is an estimated flat fee based on straight-line distance from Premium Stitches at Annapolis Mall. The fee is the same for all order weights. The final UPS label cost may differ.</p>
+<div id="status" class="status" role="status" aria-live="polite"></div>
+<button class="pay" id="payButton" type="submit">CONTINUE TO SECURE PAYMENT</button>
+<p class="security">Payments are processed on Stripe-hosted Checkout. TEST MODE ONLY — no real charge will be made.</p>
+</form>
+</section>
+<aside class="summary"><h2 class="panel-title">ORDER SUMMARY</h2><div id="items"><div class="empty">Loading your bag…</div></div><div class="totals"><div class="total-line"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div><div class="total-line"><span>Shipping</span><strong id="shipping">Enter ZIP code</strong></div><div class="total-line grand"><span>ESTIMATED TOTAL*</span><strong id="total">$0.00</strong></div></div><p class="note">Shipping estimate is based on ZIP-code centroid distance, not UPS live rates or road mileage. Free store pickup is available. Taxes are not yet calculated.</p></aside>
+</div>
+</main>
+<footer class="footer">
+  <div><strong>PREMIUM STITCHES</strong></div>
+  <div><a href="https://www.google.com/maps/search/?api=1&amp;query=2002+Annapolis+Mall%2C+Annapolis%2C+MD+21401" target="_blank" rel="noopener">2002 Annapolis Mall, Annapolis, MD 21401</a></div>
+  <div><a href="tel:+12672507109">267-250-7109</a> · <a href="mailto:pedro.premiumstitches@gmail.com">pedro.premiumstitches@gmail.com</a></div>
+  <div>STRIPE TEST CHECKOUT</div>
+</footer>
+<script type="module">
+// After deploying stripe-worker.js, paste its workers.dev URL below, without a trailing slash.
+const STRIPE_API_URL = 'https://premium-stitches-checkout.pedro-hilevelfashion.workers.dev';
+const money=n=>'$'+Number(n||0).toFixed(2);
+const deliveryMethod=document.getElementById('deliveryMethod');
+const zipInput=document.getElementById('zipCode');
+const shippingDisplay=document.getElementById('shipping');
+let shippingFee=0, shippingEstimateReady=false, estimateTimer;
+const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+let cart=[];
+try{cart=JSON.parse(localStorage.getItem('ps_cart')||'[]')}catch{cart=[]}
+const items=document.getElementById('items');
+const subtotal=cart.reduce((sum,item)=>sum+Number(item.product?.price||0),0);
+if(!cart.length){items.innerHTML='<div class="empty">Your bag is empty. <a href="index.html" style="color:#ed1c2e;text-decoration:underline">Return to shop</a>.</div>';document.getElementById('payButton').disabled=true;}
+else{items.innerHTML=cart.map(item=>`<div class="item"><div>${esc(item.product?.name)}<small>${esc(item.product?.brand)} · ${esc(Object.values(item.variant?.options||{}).filter(Boolean).join(' / '))} · SKU ${esc(item.variant?.sku)}</small></div><div class="item-price">${money(item.product?.price)}</div></div>`).join('');}
+document.getElementById('subtotal').textContent=money(subtotal);document.getElementById('total').textContent=money(subtotal);
+function updateTotals(){document.getElementById('total').textContent=money(subtotal+(shippingEstimateReady?shippingFee:0));}
+function setMethodUI(){const pickup=deliveryMethod.value==='pickup';document.getElementById('zipField').style.display=pickup?'none':'flex';zipInput.required=!pickup;shippingFee=pickup?0:0;shippingEstimateReady=pickup;if(pickup){shippingDisplay.textContent='FREE';document.getElementById('deliveryNote').textContent='Pick up your order for free at Premium Stitches, Annapolis Mall.';}else{shippingDisplay.textContent='Enter ZIP code';document.getElementById('deliveryNote').textContent='Enter your ZIP code to estimate delivery. Fee is based on straight-line distance from Annapolis Mall and is the same for all order weights. Final UPS label cost may differ.';}updateTotals();}
+deliveryMethod.addEventListener('change',setMethodUI);
+zipInput.addEventListener('input',()=>{clearTimeout(estimateTimer);shippingEstimateReady=false;shippingDisplay.textContent='Calculating…';updateTotals();const zip=zipInput.value.trim();if(!/^\d{5}$/.test(zip)){shippingDisplay.textContent='Enter 5-digit ZIP';return;}estimateTimer=setTimeout(async()=>{try{const r=await fetch(STRIPE_API_URL+'/estimate-shipping',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({zip})});const d=await r.json();if(!r.ok)throw new Error(d.error||'Could not estimate delivery.');shippingFee=d.shippingFee;shippingEstimateReady=true;shippingDisplay.textContent=money(shippingFee)+` (${d.distanceMiles} mi)`;updateTotals();}catch(err){shippingEstimateReady=false;shippingDisplay.textContent='Estimate unavailable';updateTotals();}},450);});
+setMethodUI();
+const status=document.getElementById('status');
+const params=new URLSearchParams(location.search);
+if(params.get('payment')==='cancelled'){status.textContent='Payment was cancelled. Your bag is still saved so you can try again.';status.className='status show error';}
+if(params.get('payment')==='returned'){
+ status.textContent='You returned from Stripe test checkout. This page does not verify payment completion yet; check the Stripe Dashboard test payments. Orders and Lightspeed synchronization are not enabled.';
+ status.className='status show ok';
+ // Keep the bag until a server-side webhook/order confirmation flow is added.
+}
+document.getElementById('checkoutForm').addEventListener('submit',async e=>{
+ e.preventDefault();if(!cart.length)return;
+ const button=document.getElementById('payButton');button.disabled=true;button.textContent='CONNECTING TO STRIPE…';status.className='status';
+ if(STRIPE_API_URL.includes('YOUR-STRIPE-WORKER')){status.textContent='Stripe test backend is not connected yet. Deploy stripe-worker.js and replace STRIPE_API_URL in checkout.html with its workers.dev address.';status.className='status show error';button.disabled=false;button.textContent='CONTINUE TO SECURE PAYMENT';return;}
+ try{
+  const method=deliveryMethod.value;const zip=zipInput.value.trim();if(method==='delivery'&&!/^\d{5}$/.test(zip)){throw new Error('Please enter a valid 5-digit delivery ZIP code.');}if(method==='delivery'&&!shippingEstimateReady){throw new Error('Please wait for the delivery estimate, or check the ZIP code.');}
+  const response=await fetch(STRIPE_API_URL+'/create-checkout-session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:document.getElementById('email').value,deliveryMethod:method,zip:method==='delivery'?zip:'',items:cart.map(x=>({sku:String(x.variant?.sku),quantity:1}))})});
+  const data=await response.json();if(!response.ok)throw new Error(data.error||'Unable to start checkout.');
+  if(!data.url)throw new Error('Stripe did not return a checkout URL.');
+  location.href=data.url;
+ }catch(err){status.textContent=err.message||'Could not connect to Stripe. Please try again.';status.className='status show error';button.disabled=false;button.textContent='CONTINUE TO SECURE PAYMENT';}
+});
+</script>
+</body></html>
