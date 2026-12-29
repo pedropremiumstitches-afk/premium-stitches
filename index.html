@@ -48,6 +48,11 @@ import { products as inventoryProducts } from './product-catalog.js';
 
 // Build the brand tiles from the complete product catalog so no brand is omitted.
 const brandImageOverrides={
+ 'CONCEPT':'https://www.dtlr.com/cdn/shop/files/concept_DTCH-023-BLK_M-136_1200x1200.jpg?v=1763054325',
+ 'SUPREME':'https://kream-phinf.pstatic.net/MjAyNTA3MzFfMTU0/MDAxNzUzODkzMDcyNjU2.SetKQkXCH_SjSOCVJIU3gP3qKtT7TnGOPJBUEMbeKMog.d3vmO5HqaozmCvZ97bpf1hw1gXcmTll8r14CG_x6_YAg.PNG/a_00d0bfc1038748eebcd95929994a7712.png',
+ 'PRESTIGE':'https://prestigecollection.store/cdn/shop/files/4da15f54-9aee-4a24-80df-6b2973c781de.jpg?v=1775743937&width=1946',
+ 'PREMIUM DISASTER':'https://premiumdisaster.com/cdn/shop/files/SAB_8679.jpg?v=1776690860&width=1024',
+ 'VALE':'https://cdn.whatsonthestar.com/uploads/1642267163981.png',
  'A BATHING APE':'https://int.bape.com/cdn/shop/files/0ZXSWM301141PBKX-pdp-1.jpg?v=1756983694&width=1200',
  'FEAR OF GOD ESSENTIALS':'https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600',
  'DENIM TEARS':'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',
@@ -55,9 +60,27 @@ const brandImageOverrides={
  'GODSPEED':'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp',
  'SP5DER':'https://kingspider.co/cdn/shop/files/ST010FW26-MOSSHOODIE-1.jpg?format=webp&v=1791909566&width=1600',
  'SERENEDE':'https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632',
- 'LAB OFF-WHITE':'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg'
+ 'LAB OFF-WHITE':'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',
+ 'RTA':'https://rta.com/cdn/shop/files/D_P4_Denim_2.png?v=1776983863&width=1200',
+ 'MIXED EMOTION':'https://mixedemotion.net/cdn/shop/files/IMG-9267.jpg?v=1737472987&width=1200',
+ 'HMBL':'https://www.stay-hmbl.com/cdn/shop/collections/IMG_3960.jpg?v=1758889763&width=832',
+ 'EPTM':'https://eptmusa.com/cdn/shop/files/sunfade_mobile_2048x2048.jpg?v=1702014905',
+ 'SOLITAIRE':'https://solitaireus.com/cdn/shop/files/S-10.png?v=1777975942&width=1200',
+ 'VALABASAS':'https://variations-cdn.figpii.com/variations/valabasas/R_HP_Highlight_Category/straight_mobile.jpg?v=07021988',
+ 'DENIM TEARS':'https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F04%2F16%2FftDenim-Tears-Denim-spring-summer-ss-2026-Campaign-ms-lauryn-hill.jpg?cbr=1&fit=max&q=90&w=960',
+ 'SP5DER':'https://kingspider.co/cdn/shop/files/img20251023_18495250.jpg?v=1762199425&width=1024',
+ 'STUSSY':'https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/38450-1681287124.jpg',
+ 'FOREVER SITUATED':'https://thehutbxstore.com/cdn/shop/files/fsgreenset.webp?v=1762023914&width=1000',
+ 'BB SIMON':'https://dudesboutique.com/cdn/shop/files/IMG-9901-1S.png?v=1706215411&width=1000'
 };
 
+const brandAsset=name=>'./brand-images/'+String(name||'unbranded').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.svg';
+const brandFallback=name=>brandImageOverrides[name]||brandAsset(name);
+const productImage=p=>{
+ const image=String(p.image||'');
+ // Use a brand campaign image whenever an exact product photo is unavailable.
+ return (!image || image.startsWith('./brand-images/')) ? brandFallback(p.brand||'Unbranded') : image;
+};
 const products = inventoryProducts.map((p,index)=>({...p,id:index+1}));
 let activeBrand='All',activeCategory='All',query='',bag=(()=>{try{return JSON.parse(localStorage.getItem('ps_cart')||'[]')}catch{return []}})();
 const money=n=>'$'+Number(n||0).toFixed(2);
@@ -71,7 +94,7 @@ const brandCards=allBrands.map(name=>{
  const image=brandImageOverrides[name]||sample?.image||'./brand-images/unbranded.svg';
  return {name,image};
 });
-brandGrid.innerHTML=brandCards.map(b=>`<a class="brand-card" href="#shop" data-brand="${esc(b.name)}"><img src="${b.image}" alt="${esc(b.name)} product" loading="lazy" onerror="this.onerror=null;this.src='./brand-images/unbranded.svg'"><strong>${esc(b.name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`).join('');
+brandGrid.innerHTML=brandCards.map(b=>`<a class="brand-card" href="#shop" data-brand="${esc(b.name)}"><img src="${b.image}" alt="${esc(b.name)} product" loading="lazy" onerror="this.onerror=null;this.src=brandAsset('${esc(b.name)}')"><strong>${esc(b.name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`).join('');
 
 function variantName(v){
  const vals=Object.values(v.options||{}).filter(Boolean);
@@ -89,7 +112,7 @@ function productCard(p){
  }).join('');
  const unavailable=!selected||Number(selected.stock)<=0;
  return `<article class="product-card" data-product="${p.id}">
-  <div class="product-image"><span class="product-tag">${p.activeOnline?'ONLINE':'NOT ONLINE'}</span><img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy"></div>
+  <div class="product-image"><span class="product-tag">${p.activeOnline?'ONLINE':'NOT ONLINE'}</span><img src="${esc(productImage(p))}" alt="${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='${esc(brandFallback(p.brand||'Unbranded'))}';this.onerror=function(){this.onerror=null;this.src='${esc(brandAsset(p.brand||'Unbranded'))}'}"></div>
   <div class="product-info">
    <div class="product-brand">${esc((p.brand||'Unbranded').toUpperCase())}</div>
    <div class="product-name">${esc(p.name)}</div>
@@ -113,7 +136,8 @@ function renderFilters(){
  const brandButtons=allBrands.map(b=>`<button class="filter ${activeBrand===b?'active':''}" data-brand-filter="${esc(b)}">${esc(b.toUpperCase())}</button>`).join('');
  document.getElementById('filters').innerHTML=`<div class="filter-label">CATEGORIES</div>${categoryButtons}<div class="filter-label">BRANDS</div>${brandButtons}`;
 }
-document.getElementById('newProducts').innerHTML=products.slice(0,4).map(productCard).join('');
+// New Arrivals uses the same image resolver as Shop All, including brand-image fallbacks.
+document.getElementById('newProducts').innerHTML=products.slice(0,8).map(productCard).join('');
 renderFilters();renderProducts();
 
 document.addEventListener('change',e=>{
