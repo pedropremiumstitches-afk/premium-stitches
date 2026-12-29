@@ -4901,15 +4901,15 @@ export const products = [
   },
   {
     "handle": "precept-hot-work",
-    "name": "PRECEPT HOT WORK",
-    "brand": "PRECEPT",
+    "name": "CONCEPT HOT WORK",
+    "brand": "CONCEPT",
     "category": "Uncategorized",
     "description": "Black PRECEPT script overlays a green sports-car graphic on the front. \n Made from 230 GSM cotton with a crew neck, short sleeves, direct-to-garment printing and water-drop crystal accents. \n 100% cotton Color: White Style: PRCPT-034",
     "price": 80,
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/precept.svg",
+    "image": "https://www.dtlr.com/cdn/shop/files/concept_DTCH-023-BLK_M-136_1200x1200.jpg?v=1763054325",
     "imageIsTemporary": false,
     "variants": [
       {
@@ -4958,7 +4958,8 @@ export const products = [
         "activeOnline": true
       }
     ],
-    "imageSource": "brand-fallback"
+    "imageSource": "matched-product-photo",
+    "imageMatchNote": "Concept Fear No Evil hoodie photo used as brand/product visual"
   },
   {
     "handle": "premium-disaster-anchor-grey",
@@ -8497,5 +8498,85 @@ export const products = [
       }
     ],
     "imageSource": "brand-fallback"
+  },
+  {
+    "handle": "concept-fear-no-evil-hoodie",
+    "name": "CONCEPT FEAR NO EVIL HOODIE",
+    "brand": "CONCEPT",
+    "category": "Hoodies",
+    "description": "Concept graphic pullover hoodie with bold gothic Concept lettering and illustrated western/skull artwork. Product image is a representative Concept hoodie. Confirm exact colorway and store SKU before sale.",
+    "price": 100,
+    "totalStock": 0,
+    "active": true,
+    "activeOnline": true,
+    "image": "https://www.dtlr.com/cdn/shop/files/concept_DTCH-023-BLK_M-136_1200x1200.jpg?v=1763054325",
+    "imageIsTemporary": false,
+    "variants": [],
+    "imageSource": "matched-product-photo",
+    "imageMatchNote": "Concept Fear No Evil black hoodie, representative Concept hoodie"
+  },
+  {
+    "handle": "supreme-box-logo-beanie-black",
+    "name": "SUPREME BOX LOGO BEANIE BLACK",
+    "brand": "SUPREME",
+    "category": "Accessories",
+    "description": "Black rib-knit Supreme beanie with white Box Logo patch. Confirm exact season and store SKU before sale.",
+    "price": 80,
+    "totalStock": 0,
+    "active": true,
+    "activeOnline": true,
+    "image": "https://kream-phinf.pstatic.net/MjAyNTA3MzFfMTU0/MDAxNzUzODkzMDcyNjU2.SetKQkXCH_SjSOCVJIU3gP3qKtT7TnGOPJBUEMbeKMog.d3vmO5HqaozmCvZ97bpf1hw1gXcmTll8r14CG_x6_YAg.PNG/a_00d0bfc1038748eebcd95929994a7712.png",
+    "imageIsTemporary": false,
+    "variants": [],
+    "imageSource": "matched-product-photo",
+    "imageMatchNote": "Supreme New Era black Box Logo beanie product photo"
+  },
+  {
+    "handle": "prestige-angel-hoodie-cream",
+    "name": "PRESTIGE ANGEL HOODIE CREAM",
+    "brand": "PRESTIGE",
+    "category": "Hoodies",
+    "description": "Cream Prestige zip hoodie featuring a large angel/cherub front graphic and Prestige lettering. Representative angel hoodie image; confirm exact colorway and store SKU before sale.",
+    "price": 130,
+    "totalStock": 0,
+    "active": true,
+    "activeOnline": true,
+    "image": "https://prestigecollection.store/cdn/shop/files/4da15f54-9aee-4a24-80df-6b2973c781de.jpg?v=1775743937&width=1946",
+    "imageIsTemporary": false,
+    "variants": [],
+    "imageSource": "matched-product-photo",
+    "imageMatchNote": "Prestige Angel Hoodie cream with angel graphic"
+  },
+  {
+    "handle": "premium-disaster-blue-ice-jeans",
+    "name": "PREMIUM DISASTER BLUE ICE JEANS",
+    "brand": "PREMIUM DISASTER",
+    "category": "Jeans",
+    "description": "Premium Disaster light-blue washed denim jeans. Product photo is from the Premium Disaster Blue Ice denim listing. Confirm exact store SKU and sizes before sale.",
+    "price": 70,
+    "totalStock": 0,
+    "active": true,
+    "activeOnline": true,
+    "image": "https://premiumdisaster.com/cdn/shop/files/SAB_8679.jpg?v=1776690860&width=1024",
+    "imageIsTemporary": false,
+    "variants": [],
+    "imageSource": "matched-product-photo",
+    "imageMatchNote": "Premium Disaster Blue Ice jeans official product image"
+  },
+  {
+    "handle": "vale-forever-blue-stacked-denim",
+    "name": "VALE FOREVER BLUE STACKED DENIM JEANS",
+    "brand": "VALE",
+    "category": "Jeans",
+    "description": "Vale Forever blue stacked denim jeans with a slim leg and gathered stacking at the ankles. Representative Vale stacked denim image; confirm exact store SKU and sizes before sale.",
+    "price": 170,
+    "totalStock": 0,
+    "active": true,
+    "activeOnline": true,
+    "image": "https://cdn.whatsonthestar.com/uploads/1642267163981.png",
+    "imageIsTemporary": false,
+    "variants": [],
+    "imageSource": "matched-product-photo",
+    "imageMatchNote": "Vale Forever Blue Stack Denim image"
   }
 ];
