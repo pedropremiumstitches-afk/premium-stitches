@@ -89,7 +89,7 @@ function productCard(p){
  }).join('');
  const unavailable=!selected||Number(selected.stock)<=0;
  return `<article class="product-card" data-product="${p.id}">
-  <div class="product-image"><span class="product-tag">${p.activeOnline?'ONLINE':'NOT ONLINE'}</span><img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy"></div>
+  <div class="product-image"><span class="product-tag">${p.activeOnline?'ONLINE':'NOT ONLINE'}</span><img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='./brand-images/unbranded.svg'"></div>
   <div class="product-info">
    <div class="product-brand">${esc((p.brand||'Unbranded').toUpperCase())}</div>
    <div class="product-name">${esc(p.name)}</div>
