@@ -55,9 +55,21 @@ const brandImageOverrides={
  'GODSPEED':'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp',
  'SP5DER':'https://kingspider.co/cdn/shop/files/ST010FW26-MOSSHOODIE-1.jpg?format=webp&v=1791909566&width=1600',
  'SERENEDE':'https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632',
- 'LAB OFF-WHITE':'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg'
+ 'LAB OFF-WHITE':'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',
+ 'RTA':'https://rta.com/cdn/shop/files/D_P4_Denim_2.png?v=1776983863&width=1200',
+ 'MIXED EMOTION':'https://mixedemotion.net/cdn/shop/files/IMG-9267.jpg?v=1737472987&width=1200',
+ 'HMBL':'https://www.stay-hmbl.com/cdn/shop/collections/IMG_3960.jpg?v=1758889763&width=832',
+ 'EPTM':'https://eptmusa.com/cdn/shop/files/sunfade_mobile_2048x2048.jpg?v=1702014905',
+ 'SOLITAIRE':'https://solitaireus.com/cdn/shop/files/S-10.png?v=1777975942&width=1200',
+ 'VALABASAS':'https://variations-cdn.figpii.com/variations/valabasas/R_HP_Highlight_Category/straight_mobile.jpg?v=07021988',
+ 'DENIM TEARS':'https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F04%2F16%2FftDenim-Tears-Denim-spring-summer-ss-2026-Campaign-ms-lauryn-hill.jpg?cbr=1&fit=max&q=90&w=960',
+ 'SP5DER':'https://kingspider.co/cdn/shop/files/img20251023_18495250.jpg?v=1762199425&width=1024',
+ 'STUSSY':'https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/38450-1681287124.jpg',
+ 'FOREVER SITUATED':'https://thehutbxstore.com/cdn/shop/files/fsgreenset.webp?v=1762023914&width=1000',
+ 'BB SIMON':'https://dudesboutique.com/cdn/shop/files/IMG-9901-1S.png?v=1706215411&width=1000'
 };
 
+const brandAsset=name=>'./brand-images/'+String(name||'unbranded').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.svg';
 const products = inventoryProducts.map((p,index)=>({...p,id:index+1}));
 let activeBrand='All',activeCategory='All',query='',bag=(()=>{try{return JSON.parse(localStorage.getItem('ps_cart')||'[]')}catch{return []}})();
 const money=n=>'$'+Number(n||0).toFixed(2);
@@ -71,7 +83,7 @@ const brandCards=allBrands.map(name=>{
  const image=brandImageOverrides[name]||sample?.image||'./brand-images/unbranded.svg';
  return {name,image};
 });
-brandGrid.innerHTML=brandCards.map(b=>`<a class="brand-card" href="#shop" data-brand="${esc(b.name)}"><img src="${b.image}" alt="${esc(b.name)} product" loading="lazy" onerror="this.onerror=null;this.src='./brand-images/unbranded.svg'"><strong>${esc(b.name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`).join('');
+brandGrid.innerHTML=brandCards.map(b=>`<a class="brand-card" href="#shop" data-brand="${esc(b.name)}"><img src="${b.image}" alt="${esc(b.name)} product" loading="lazy" onerror="this.onerror=null;this.src=brandAsset('${esc(b.name)}')"><strong>${esc(b.name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`).join('');
 
 function variantName(v){
  const vals=Object.values(v.options||{}).filter(Boolean);
