@@ -185,7 +185,8 @@ function renderBag(){
  localStorage.setItem('ps_cart',JSON.stringify(bag));
  document.getElementById('bagCount').textContent=bag.length;
  document.getElementById('cartItems').innerHTML=bag.length?bag.map((item,i)=>`<div class="cart-line"><div>${esc(item.product.name)}<small>${esc(item.product.brand)} · ${esc(variantName(item.variant))} · SKU ${esc(item.variant.sku)}</small></div><div>${money(item.product.price)}<br><button data-remove="${i}" style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">REMOVE</button></div></div>`).join(''):'Your bag is empty.';
- document.getElementById('cartTotal').innerHTML=bag.length?`<div class="cart-total"><span>SUBTOTAL</span><span>${money(bag.reduce((s,item)=>s+Number(item.product.price||0),0))}</span></div>`:'';
+ const cartSubtotal=bag.reduce((s,item)=>s+Number(item.product.price||0),0);
+ document.getElementById('cartTotal').innerHTML=bag.length?`<div class="cart-total"><span>SUBTOTAL</span><span>${money(cartSubtotal)}</span></div><p class="fineprint" style="margin:0 0 14px">${cartSubtotal>1000?'Your order qualifies for FREE SHIPPING.':'Free shipping on orders over $1,000.'}</p>`:'';
 }
 document.addEventListener('click',e=>{const r=e.target.closest('[data-remove]');if(r){bag.splice(Number(r.dataset.remove),1);renderBag();}});
 function openCart(){document.getElementById('cart').classList.add('open');document.getElementById('overlay').classList.add('open')}
