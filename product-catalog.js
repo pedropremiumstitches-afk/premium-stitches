@@ -1,4 +1,4 @@
-// Premium Stitches catalog. Exact product photos where matched; brand-specific visual fallback otherwise.
+// Updated Premium Stitches catalog: category-aware imagery and corrected brand names.
 export const products = [
   {
     "handle": "bape-hoodie-black-zip-up",
@@ -10,8 +10,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://cdn.shopify.com/s/files/1/0408/9909/files/2nd-Shark-Full-Zip-Hoodie---Black---Double-Check-Retail----001ZPK701006M-BLK---08-10-25---Feature--JA_600x600.jpg?v=1755118082",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10551,
@@ -49,9 +49,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "BAPE black shark full-zip hoodie"
+    ]
   },
   {
     "handle": "bape-hoodie-pink-camo-zip-up",
@@ -63,8 +61,8 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/a-bathing-ape.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10547,
@@ -102,8 +100,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "bape-hoodie-purple-zip-up",
@@ -115,8 +112,8 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/a-bathing-ape.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10560,
@@ -154,8 +151,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "bape-hoodie-red-zip-up",
@@ -167,8 +163,8 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://tshop.r10s.jp/beegle/cabinet/item20240912/14050366-a.jpg?fitin=720%3A720",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10556,
@@ -206,9 +202,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "BAPE red shark full-zip hoodie"
+    ]
   },
   {
     "handle": "bape-tee",
@@ -220,8 +214,8 @@ export const products = [
     "totalStock": 12,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/a-bathing-ape.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10573,
@@ -343,8 +337,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "bb-simon-charlie-kish--black--ltsiam",
@@ -356,8 +349,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/bb-simon.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 82607331,
@@ -404,8 +397,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "concept-faith-zip-up-hoodie-whtgreen",
@@ -417,8 +409,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/concept.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 7682275,
@@ -456,8 +448,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "concept-over-fear-zip-up",
@@ -469,8 +460,8 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/concept.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 16267491,
@@ -508,8 +499,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "custome-sale",
@@ -521,8 +511,8 @@ export const products = [
     "totalStock": -5,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/unbranded.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 123456,
@@ -531,8 +521,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "denim-tears--cotton-wreath-hoodie-pink",
@@ -544,8 +533,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "https://cdn.shopify.com/s/files/1/0258/6102/9962/files/MonoCWSweatshirtPink-Front.png?v=1755848863",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10803,
@@ -583,9 +572,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Denim Tears Cotton Wreath Hoodie Powder Pink"
+    ]
   },
   {
     "handle": "denim-tears-cotton-wreath-hoodie-black",
@@ -597,8 +584,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://bluecitynyc.com/cdn/shop/files/DenimTearsTheCottonWreath_blk-1_grande.webp?v=1758316749",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10799,
@@ -636,9 +623,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Denim Tears Cotton Wreath Hoodie Black"
+    ]
   },
   {
     "handle": "eptm-riser-et-blk",
@@ -650,8 +635,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/eptm.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10307,
@@ -698,8 +683,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "eptm-riser-set-blue",
@@ -711,8 +695,8 @@ export const products = [
     "totalStock": 8,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/eptm.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10313,
@@ -759,8 +743,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "eptm-riser-set-red",
@@ -772,8 +755,8 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/eptm.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10320,
@@ -811,8 +794,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-dark-oatmeal-hoodie",
@@ -824,8 +806,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10577,
@@ -890,21 +872,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-dark-oatmeal-sweatpants",
     "name": "ESSENTIALS DARK OATMEAL SWEATPANTS",
     "brand": "FEAR OF GOD ESSENTIALS",
-    "category": "Uncategorized",
+    "category": "Pants",
     "description": "The Fear of God ESSENTIALS Dark Oatmeal  Sweatpants are built for laid-back comfort with a bold silhouette. They feature a drawstring waistband with long drawcords, side hand pockets,  a slim fit through the leg that tapers, and a rubber brand label on the front. \n \n Drawstring waistband with long drawstrings \n Rubber brand label on front \n Side hand pockets \n Slim through the leg \n  Hand wash, flat or line dry",
     "price": 150,
     "totalStock": 10,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://www.srpls.ca/cdn/shop/files/9ee1350e-a587-4ccb-8274-315e090504e7_1.jpg?v=1765896640&width=840",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10599,
@@ -969,8 +950,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-fw26-zip-up-hoodie-jet-black",
@@ -982,8 +962,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10746,
@@ -1039,21 +1019,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-hoodie-dark-oatmeal-kids",
     "name": "ESSENTIALS HOODIE DARK OATMEAL KIDS",
     "brand": "FEAR OF GOD ESSENTIALS",
-    "category": "Uncategorized",
+    "category": "Hoodies",
     "description": "ESSENTIALS HOODIE DARK OATMEAL KIDS",
     "price": 100,
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10819,
@@ -1109,21 +1088,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-hoodie-light-oatmeal-kids",
     "name": "ESSENTIALS HOODIE LIGHT OATMEAL KIDS",
     "brand": "FEAR OF GOD ESSENTIALS",
-    "category": "Uncategorized",
+    "category": "Hoodies",
     "description": "ESSENTIALS HOODIE LIGHT OATMEAL KIDS",
     "price": 100,
     "totalStock": 7,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10837,
@@ -1161,21 +1139,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-hoodie-stretch-limo-kids",
     "name": "ESSENTIALS HOODIE STRETCH LIMO KIDS",
     "brand": "FEAR OF GOD ESSENTIALS",
-    "category": "Uncategorized",
+    "category": "Hoodies",
     "description": "Essentials Hoodie KIDS 'Stretch Limo'",
     "price": 100,
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10810,
@@ -1204,8 +1181,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-light-oatmeal-hoodie",
@@ -1217,8 +1193,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10584,
@@ -1283,21 +1259,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-light-oatmeal-sweatpants",
     "name": "ESSENTIALS LIGHT OATMEAL SWEATPANTS",
     "brand": "FEAR OF GOD ESSENTIALS",
-    "category": "Uncategorized",
+    "category": "Pants",
     "description": "The Fear of God ESSENTIALS Light Oatmeal  Sweatpants are built for laid-back comfort with a bold silhouette. They feature a drawstring waistband with long drawcords, side hand pockets,  a slim fit through the leg that tapers, and a rubber brand label on the front. \n \n Drawstring waistband with long drawstrings \n Rubber brand label on front \n Side hand pockets \n Slim through the leg \n  Hand wash, flat or line dry",
     "price": 150,
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://www.srpls.ca/cdn/shop/files/9ee1350e-a587-4ccb-8274-315e090504e7_1.jpg?v=1765896640&width=840",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10591,
@@ -1362,21 +1337,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-pants-dark-oatmeal-kids",
     "name": "ESSENTIALS PANTS DARK OATMEAL KIDS",
     "brand": "FEAR OF GOD ESSENTIALS",
-    "category": "Uncategorized",
+    "category": "Pants",
     "description": "ESSENTIALS PANTS DARK OATMEAL KIDS",
     "price": 100,
     "totalStock": 8,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10825,
@@ -1432,21 +1406,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-pants-light-oatmeal-kids",
     "name": "ESSENTIALS PANTS LIGHT OATMEAL KIDS",
     "brand": "FEAR OF GOD ESSENTIALS",
-    "category": "Uncategorized",
+    "category": "Pants",
     "description": "ESSENTIALS PANTS LIGHT OATMEAL KIDS",
     "price": 100,
     "totalStock": 5,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10841,
@@ -1502,21 +1475,20 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-pants-stretch-limo-kids",
     "name": "ESSENTIALS PANTS STRETCH LIMO KIDS",
     "brand": "FEAR OF GOD ESSENTIALS",
-    "category": "Uncategorized",
+    "category": "Pants",
     "description": "ESSENTIALS PANTS STRETCH LIMO KIDS",
     "price": 100,
     "totalStock": 9,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10813,
@@ -1572,8 +1544,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-stretch-lime-hoodie",
@@ -1585,8 +1556,8 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10473,
@@ -1651,21 +1622,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "essentials-stretch-limo-sweatpants",
     "name": "ESSENTIALS STRETCH LIMO SWEATPANTS",
     "brand": "FEAR OF GOD ESSENTIALS",
-    "category": "Uncategorized",
+    "category": "Pants",
     "description": "The Fear of God ESSENTIALS Stretch Limo  Sweatpants are built for laid-back comfort with a bold silhouette. They feature a drawstring waistband with long drawcords, side hand pockets,  a slim fit through the leg that tapers, and a rubber brand label on the front. \n \n Drawstring waistband with long drawstrings \n Rubber brand label on front \n Side hand pockets \n Slim through the leg \n  Hand wash, flat or line dry",
     "price": 150,
     "totalStock": 9,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/fear-of-god-essentials.svg",
-    "imageIsTemporary": false,
+    "image": "https://www.srpls.ca/cdn/shop/files/9ee1350e-a587-4ccb-8274-315e090504e7_1.jpg?v=1765896640&width=840",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10606,
@@ -1730,8 +1700,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "forever-situated-fs-nylon-tracksuit-black",
@@ -1743,8 +1712,8 @@ export const products = [
     "totalStock": 8,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/forever-situated.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10229,
@@ -1800,8 +1769,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-alien-ng-h-blk-md",
@@ -1813,8 +1781,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10041,
@@ -1861,8 +1829,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-empire-guardian-hoodie-grey-wash",
@@ -1874,8 +1841,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10021,
@@ -1931,8 +1898,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-finally-hoodie-blk",
@@ -1944,8 +1910,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10050,
@@ -2001,8 +1967,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-forever-burgundy",
@@ -2014,8 +1979,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10031,
@@ -2024,8 +1989,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-forever-blackred",
@@ -2037,8 +2001,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10032,
@@ -2047,8 +2011,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-forever-whiteblack",
@@ -2060,8 +2023,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10029,
@@ -2070,8 +2033,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-forever-whitered",
@@ -2083,8 +2045,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10028,
@@ -2093,8 +2055,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-lox",
@@ -2106,8 +2067,8 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10030,
@@ -2116,8 +2077,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-nwo-hoodie-black",
@@ -2129,8 +2089,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10034,
@@ -2186,8 +2146,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-trucker-blk",
@@ -2199,8 +2158,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10048,
@@ -2209,8 +2168,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-trucker-blk-pink",
@@ -2222,8 +2180,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10047,
@@ -2232,8 +2190,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-trucker-pink",
@@ -2245,8 +2202,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10046,
@@ -2255,8 +2212,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "gs-war-games-hoodie-black",
@@ -2268,8 +2224,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10001,
@@ -2325,8 +2281,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-mia-raw-import-sweatsuit",
@@ -2338,8 +2293,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10244,
@@ -2395,8 +2350,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-blk-hat",
@@ -2408,8 +2362,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 1232432,
@@ -2418,8 +2372,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-blk-lox",
@@ -2431,8 +2384,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 9089876,
@@ -2441,8 +2394,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-blk-whit-trucker",
@@ -2454,8 +2406,8 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 74352867,
@@ -2464,8 +2416,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-blk-white-set",
@@ -2477,8 +2428,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10237,
@@ -2534,8 +2485,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-blue-lox",
@@ -2547,8 +2497,8 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 35226595,
@@ -2557,8 +2507,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-brown-hat",
@@ -2570,8 +2519,8 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 98989776,
@@ -2580,8 +2529,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-cream-red",
@@ -2593,8 +2541,8 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 989766,
@@ -2603,8 +2551,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-empire-guardian-h",
@@ -2616,8 +2563,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10285,
@@ -2673,8 +2620,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-gt-tracksuit-3m-blackblue",
@@ -2686,8 +2632,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10350,
@@ -2743,8 +2689,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-gt-tracksuit-3m-redyellowblack",
@@ -2756,8 +2701,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10739,
@@ -2813,8 +2758,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-lox-blblk",
@@ -2826,8 +2770,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 35193827,
@@ -2836,8 +2780,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-neighborhood-watch-h",
@@ -2849,8 +2792,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10292,
@@ -2906,8 +2849,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-ng-long",
@@ -2919,8 +2861,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 48300771,
@@ -2976,8 +2918,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-nwo-ls-t-shirt-black-wash",
@@ -2989,8 +2930,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10265,
@@ -3028,8 +2969,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-pink-blk-hat",
@@ -3041,8 +2981,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 7654543,
@@ -3051,8 +2991,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-red-yel-hat",
@@ -3064,8 +3003,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 9987776556,
@@ -3074,8 +3013,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-teal-washed-hat",
@@ -3087,8 +3025,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 989809897,
@@ -3097,8 +3035,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-team-ls",
@@ -3110,8 +3047,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 40662243,
@@ -3167,8 +3104,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-the-landing-ls-t-shirt",
@@ -3180,8 +3116,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10251,
@@ -3237,8 +3173,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-war-games-hoodie-black",
@@ -3250,8 +3185,8 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10299,
@@ -3307,8 +3242,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-war-games-ls-t-shirt",
@@ -3320,8 +3254,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10258,
@@ -3377,8 +3311,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "godspeed-white-trucker",
@@ -3390,8 +3323,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 36529123,
@@ -3400,8 +3333,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "goodspeed-gt-tracksuit-3m",
@@ -3413,8 +3345,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/godspeed.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10467,
@@ -3470,8 +3402,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "hmbl-against-the-world-graphic-tee",
@@ -3483,8 +3414,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/hmbl.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10736,
@@ -3531,8 +3462,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "hmbl-beanie-",
@@ -3544,8 +3474,8 @@ export const products = [
     "totalStock": -1,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/unbranded.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10809,
@@ -3554,8 +3484,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "hmbl-blk-red-zip-up",
@@ -3567,8 +3496,8 @@ export const products = [
     "totalStock": 7,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/hmbl.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10445,
@@ -3633,8 +3562,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "hmbl-blue-zip-up",
@@ -3646,8 +3574,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/hmbl.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10438,
@@ -3712,8 +3640,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "hmbl-mask",
@@ -3725,8 +3652,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/hmbl.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 98965985,
@@ -3735,8 +3662,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "hmbl-nelson-mandela-vintage-rap-tee-graphic",
@@ -3748,8 +3674,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/hmbl.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10789,
@@ -3796,8 +3722,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "hmbl-set-off-brown",
@@ -3809,8 +3734,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/hmbl.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10509,
@@ -3848,8 +3773,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "hmbl-young-and-turnt-graphic-tee",
@@ -3861,8 +3785,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/hmbl.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10794,
@@ -3909,8 +3833,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "hmbl-zip-up-brown",
@@ -3922,8 +3845,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/hmbl.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10433,
@@ -3970,8 +3893,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "lab--off-white-core-diagonal-hoodie-black",
@@ -3983,8 +3905,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/lab-off-white.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 199476058278,
@@ -4031,8 +3953,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "lab-diagonal-oversized-t-shirt-blue",
@@ -4044,8 +3965,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/lab-off-white.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 199476058919,
@@ -4092,8 +4013,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "lab-off-white-diag-shorts-blue",
@@ -4105,8 +4025,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/lab-off-white.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 199476135580,
@@ -4162,8 +4082,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "lab-off-white-ls-white",
@@ -4175,8 +4094,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/lab-off-white.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 199476135320,
@@ -4232,8 +4151,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "liam-short-sleeve-tee--white-old",
@@ -4245,8 +4163,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/rta.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 194693276153,
@@ -4302,8 +4220,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "mixed-emotion-outcast-tee",
@@ -4315,8 +4232,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/mixed-emotion.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10137,
@@ -4363,8 +4280,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "mixed-emotion-secret-t-blk",
@@ -4376,8 +4292,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/mixed-emotion.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 1092292,
@@ -4424,8 +4340,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "mixed-emotion-varsity-hoodie",
@@ -4437,8 +4352,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": false,
-    "image": "https://empxreboutique.com/cdn/shop/files/1_0f709053-3799-4030-b346-1cde88e8094c.jpg?crop=center&height=1200&v=1788316273&width=1200",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10457,
@@ -4485,9 +4400,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Mixed Emotion Varsity Hoodie"
+    ]
   },
   {
     "handle": "mixed-emotion-black-ai",
@@ -4499,8 +4412,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/mixed-emotion.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10150,
@@ -4547,8 +4460,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "mixed-emotion-black-end-rhine-tee",
@@ -4560,8 +4472,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/mixed-emotion.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 74030563,
@@ -4590,8 +4502,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "mixed-emotion-last-forever-h",
@@ -4603,8 +4514,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/mixed-emotion.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 40071907,
@@ -4651,8 +4562,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "mixed-emotion-last-forver",
@@ -4664,8 +4574,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/mixed-emotion.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 39908067,
@@ -4712,8 +4622,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "mixed-emotion-me-airborne-tee",
@@ -4725,8 +4634,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/mixed-emotion.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 6288099,
@@ -4773,8 +4682,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "mixed-emotion-red-split-decision",
@@ -4786,8 +4694,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "https://mixedemotion.net/cdn/shop/files/IMG-0750.jpg?v=1785718823&width=2000",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10205,
@@ -4834,9 +4742,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Mixed Emotion Red Split Decision Hoodie"
+    ]
   },
   {
     "handle": "mixed-emotion-red-ai",
@@ -4848,8 +4754,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/mixed-emotion.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10144,
@@ -4896,8 +4802,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "precept-hot-work",
@@ -4909,8 +4814,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "https://www.dtlr.com/cdn/shop/files/concept_DTCH-023-BLK_M-136_1200x1200.jpg?v=1763054325",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 95426019,
@@ -4957,22 +4862,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Concept Fear No Evil hoodie photo used as brand/product visual"
+    ]
   },
   {
     "handle": "premium-disaster-anchor-grey",
     "name": "Premium Disaster ANCHOR GREY",
     "brand": "PREMIUM DISASTER",
-    "category": "Uncategorized",
+    "category": "Denim",
     "description": "Frostbitten heritage.  \n The DZTR-641 combines a high-exposure chill with time-worn character, delivering a faded, lived-in aesthetic straight out of the box. \n \n \n  The Fit:  A razor-sharp skinny cut with a tailored taper and a clean ankle stack. \n \n \n  The Wash:  An icy, ultra-light indigo heavily stone-washed to reveal natural whiskering and vintage, sun-faded highs and lows. \n \n \n  The Build:  Premium, high-recovery denim engineered to hold its shape and handle the daily grind perfectly. \n \n \n  The Feel:  Pre-broken-in buttery softness from day one, loaded with high-stretch performance for an unrestrictive feel. \n \n \n  Style Tip:  Channel classic West Coast vibes by pairi \n   Care &amp; Maintenance   \n  To maintain the beauty and integrity of your purchase, we recommend treating it with care. Simple maintenance practices, such as gentle washing and proper storage, can effectively preserve the longevity of your favorites. We encourage you to refer to the care instructions included with each item, designed to help you keep your purchase in top condition.  \n   \n   Size &amp; Fit   \n \n • Size 28: Waist 28\", Length 41.5\", Bottom 10.5\" • Size 30: Waist 30\", Length 42\", Bottom 11\" • Size 32: Waist 32\", Length 42.5\", Bottom 11.5\" • Size 34: Waist 34\", Length 43\", Bottom 12\" • Size 36: Waist 36\", Length 43.5\", Bottom 12.5\" • Size 38: Waist 38\", Length 44\", Bottom 13\" • Size 40: Waist 40\", Length 44.5\", Bottom 13.5\" • Size 42: Waist 42\", Length 45\", Bottom 14\"",
     "price": 70,
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/premium-disaster.svg",
-    "imageIsTemporary": false,
+    "image": "https://dresscodeclothingstore.com/cdn/shop/files/2_37e5aed5-6589-48d9-8481-8fb9f34d3e51.webp?v=1763850878&width=1600",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10486,
@@ -5037,21 +4940,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "premium-disaster-black-3d-topper",
     "name": "Premium Disaster BLACK 3D TOPPER",
     "brand": "PREMIUM DISASTER",
-    "category": "Uncategorized",
+    "category": "Denim",
     "description": "The peak of textured darkness.  \n The 3D Topper Black is for those who want more than just a flat black jean—it’s a sculpted, high-dimension wash that feels like industrial art. \n \n \n  The Fit:  A razor-sharp skinny cut with a tailored taper and a clean ankle stack. \n \n \n  The Wash:  \"Topper Black\"—a deep charcoal base with a hand-applied 3D finish that creates high-contrast textures and a metallic, weathered sheen. \n \n \n  The Build:  Engineered from high-recovery denim that keeps its structure and refuses to bag out at the knees. \n \n \n  The Feel:  A premium, substantial feel that’s soft on the skin, featuring high-stretch flexibility for total freedom. \n \n \n   Care &amp; Maintenance   \n  To maintain the beauty and integrity of your purchase, we recommend treating it with care. Simple maintenance practices, such as gentle washing and proper storage, can effectively preserve the longevity of your favorites. We encourage you to refer to the care instructions included with each item, designed to help you keep your purchase in top condition.  \n   \n   Size &amp; Fit   \n \n • Size 28: Waist 28\", Length 41.5\", Bottom 10.5\" • Size 30: Waist 30\", Length 42\", Bottom 11\" • Size 32: Waist 32\", Length 42.5\", Bottom 11.5\" • Size 34: Waist 34\", Length 43\", Bottom 12\" • Size 36: Waist 36\", Length 43.5\", Bottom 12.5\" • Size 38: Waist 38\", Length 44\", Bottom 13\" • Size 40: Waist 40\", Length 44.5\", Bottom 13.5\" • Size 42: Waist 42\", Length 45\", Bottom 14\"",
     "price": 70,
     "totalStock": 12,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/premium-disaster.svg",
-    "imageIsTemporary": false,
+    "image": "https://dresscodeclothingstore.com/cdn/shop/files/2_37e5aed5-6589-48d9-8481-8fb9f34d3e51.webp?v=1763850878&width=1600",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10500,
@@ -5125,21 +5027,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "premium-disaster-black-ripped",
     "name": "premium disaster BLACK RIPPED",
     "brand": "PREMIUM DISASTER",
-    "category": "Uncategorized",
+    "category": "Denim",
     "description": "Experience ultimate comfort with our Men's Classic Ultra Stretch Denim in Jet Black 3D.   Tailored for a sleek, modern fit, this denim features a deep Jet Black 3D wash that adds depth and style to your wardrobe. Crafted with ultra-stretch fabric, it ensures maximum flexibility and comfort for all-day wear, whether you're dressing up or going casual.  \n  Care &amp; Maintenance  \n  To maintain the beauty and integrity of your purchase, we recommend treating it with care. Simple maintenance practices, such as gentle washing and proper storage, can effectively preserve the longevity of your favorites. We encourage you to refer to the care instructions included with each item, designed to help you keep your purchase in top condition.  \n  Size &amp; Fit  \n  • Size 28: Waist 28\", Length 41.5\", Bottom 10.5\" • Size 30: Waist 30\", Length 42\", Bottom 11\" • Size 32: Waist 32\", Length 42.5\", Bottom 11.5\" • Size 34: Waist 34\", Length 43\", Bottom 12\" • Size 36: Waist 36\", Length 43.5\", Bottom 12.5\" • Size 38: Waist 38\", Length 44\", Bottom 13\" • Size 40: Waist 40\", Length 44.5\", Bottom 13.5\" • Size 42: Waist 42\", Length 45\", Bottom 14\"",
     "price": 70,
     "totalStock": 9,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/premium-disaster.svg",
-    "imageIsTemporary": false,
+    "image": "https://dresscodeclothingstore.com/cdn/shop/files/2_37e5aed5-6589-48d9-8481-8fb9f34d3e51.webp?v=1763850878&width=1600",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10516,
@@ -5204,21 +5105,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "premium-disaster-chalk-wash",
     "name": "Premium Disaster CHALK WASH",
     "brand": "PREMIUM DISASTER",
-    "category": "Uncategorized",
+    "category": "Denim",
     "description": "A muted masterpiece.  \n The Chalk Wash delivers an ultra-matte, powdery aesthetic. It’s a desaturated, dusty tone that feels both vintage and entirely modern, giving your rotation a highly textured, understated edge without being loud. \n \n \n  The Fit:  A razor-sharp skinny silhouette with a tailored taper and a clean ankle stack. \n \n \n  The Wash:  A unique \"Chalk Wash\" treatment—a desaturated, powdery blend of light grey and off-white with subtle, cloudy fades for a perfectly matte finish. \n \n \n  The Build:  Crafted from premium high-recovery denim engineered to hold its structured shape and completely eliminate bagging out at the knees. \n \n \n  The Feel:  Ultra-soft, pre-broken-in feel right out of the box, featuring a high-stretch performance blend for total freedom of movement. \n \n \n  Style Tip:  Let the matte finish stand out by contrasting it with a heavyweight, dark vintage graphic tee and scuffed-up retro sneakers for an effortless, lived-in aesthetic. \n   \n  Care &amp; Maintenance  \n   \n To maintain the beauty and integrity of your purchase, we recommend treating it with care. Simple maintenance practices, such as gentle washing and proper storage, can effectively preserve the longevity of your favorites. We encourage you to refer to the care instructions included with each item, designed to help you keep your purchase in top condition. \n   \n  Size &amp; Fit  \n  • Size 28: Waist 28\", Length 41.5\", Bottom 10.5\"   • Size 30: Waist 30\", Length 42\", Bottom 11\"   • Size 32: Waist 32\", Length 42.5\", Bottom 11.5\"   • Size 34: Waist 34\", Length 43\", Bottom 12\"   • Size 36: Waist 36\", Length 43.5\", Bottom 12.5\"   • Size 38: Waist 38\", Length 44\", Bottom 13\"   • Size 40: Waist 40\", Length 44.5\", Bottom 13.5\"   • Size 42: Waist 42\", Length 45\", Bottom 14\"",
     "price": 70,
     "totalStock": 10,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/premium-disaster.svg",
-    "imageIsTemporary": false,
+    "image": "https://dresscodeclothingstore.com/cdn/shop/files/2_37e5aed5-6589-48d9-8481-8fb9f34d3e51.webp?v=1763850878&width=1600",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10524,
@@ -5283,21 +5183,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "premium-disaster-classic-ultra",
     "name": "Premium Disaster CLASSIC ULTRA",
     "brand": "PREMIUM DISASTER",
-    "category": "Uncategorized",
+    "category": "Denim",
     "description": "Frozen in time.  \n A high-exposure, ultra-light wash that brings a crisp, chilled aesthetic to your everyday rotation. \n \n \n  The Fit:  Precision skinny cut with a sharp taper and a perfect ankle stack. \n \n \n  The Wash:  A vibrant, light-indigo base bleached to a \"frozen\" finish for a clean, high-impact look. \n \n \n  The Build:  High-recovery denim that maintains its razor-sharp silhouette without bagging out. \n \n \n  The Feel:  Exceptionally soft with a high-performance stretch that moves with you. \n \n \n  Care &amp; Maintenance  \n   \n To maintain the beauty and integrity of your purchase, we recommend treating it with care. Simple maintenance practices, such as gentle washing and proper storage, can effectively preserve the longevity of your favorites. We encourage you to refer to the care instructions included with each item, designed to help you keep your purchase in top condition. \n   \n  Size &amp; Fit  \n   \n  • Size 28: Waist 28\", Length 41.5\", Bottom 10.5\"   • Size 30: Waist 30\", Length 42\", Bottom 11\"   • Size 32: Waist 32\", Length 42.5\", Bottom 11.5\"   • Size 34: Waist 34\", Length 43\", Bottom 12\"   • Size 36: Waist 36\", Length 43.5\", Bottom 12.5\"   • Size 38: Waist 38\", Length 44\", Bottom 13\"   • Size 40: Waist 40\", Length 44.5\", Bottom 13.5\"   • Size 42: Waist 42\", Length 45\", Bottom 14\"",
     "price": 70,
     "totalStock": 11,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/premium-disaster.svg",
-    "imageIsTemporary": false,
+    "image": "https://dresscodeclothingstore.com/cdn/shop/files/2_37e5aed5-6589-48d9-8481-8fb9f34d3e51.webp?v=1763850878&width=1600",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10493,
@@ -5362,21 +5261,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "premium-disaster-lava-rock",
     "name": "Premium Disaster LAVA ROCK",
     "brand": "PREMIUM DISASTER",
-    "category": "Uncategorized",
+    "category": "Denim",
     "description": "Frostbitten heritage.  \n The DZTR-641 combines a high-exposure chill with time-worn character, delivering a faded, lived-in aesthetic straight out of the box. \n \n \n  The Fit:  A razor-sharp skinny cut with a tailored taper and a clean ankle stack. \n \n \n  The Wash:  An icy, ultra-light indigo heavily stone-washed to reveal natural whiskering and vintage, sun-faded highs and lows. \n \n \n  The Build:  Premium, high-recovery denim engineered to hold its shape and handle the daily grind perfectly. \n \n \n  The Feel:  Pre-broken-in buttery softness from day one, loaded with high-stretch performance for an unrestrictive feel. \n \n \n  Style Tip:  Channel classic West Coast vibes by pairing these with an unbuttoned flannel and retro low-top sneakers. \n  Care &amp; Maintenance  \n To maintain the beauty and integrity of your purchase, we recommend treating it with care. Simple maintenance practices, such as gentle washing and proper storage, can effectively preserve the longevity of your favorites. We encourage you to refer to the care instructions included with each item, designed to help you keep your purchase in top condition. \n  Size &amp; Fit    \n products are crafted to fit true to size, ensuring that you can confidently select your usual size with ease. Whether you’re looking for a relaxed or tailored fit, our designs are made to complement your unique shape and style.",
     "price": 70,
     "totalStock": 12,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/premium-disaster.svg",
-    "imageIsTemporary": false,
+    "image": "https://dresscodeclothingstore.com/cdn/shop/files/2_37e5aed5-6589-48d9-8481-8fb9f34d3e51.webp?v=1763850878&width=1600",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10480,
@@ -5432,8 +5330,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "prestige-p-logo-red-h",
@@ -5445,8 +5342,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/prestige.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10339,
@@ -5484,8 +5381,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "prestige-heather-angel",
@@ -5497,7 +5393,7 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/prestige.svg",
+    "image": "https://citymanusa.com/cdn/shop/files/FullSizeRender_b949e67d-ce70-4b77-ba37-c6344b247330.jpg?v=1764791853&width=2048",
     "imageIsTemporary": false,
     "variants": [
       {
@@ -5545,8 +5441,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "prestige-more-money-less-mistakes-t",
@@ -5558,8 +5453,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/prestige.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 11601123,
@@ -5588,8 +5483,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "prestige-pink-angel-hoodie",
@@ -5601,8 +5495,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/prestige.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10357,
@@ -5649,8 +5543,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "prestige-prestige-p-logo-p",
@@ -5662,8 +5555,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/prestige.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10345,
@@ -5701,8 +5594,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "prestige-prestige-ls-phx",
@@ -5714,8 +5606,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/prestige.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 3693539,
@@ -5762,8 +5654,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "purple-brand-reflective-paint-repair",
@@ -5775,8 +5666,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://i.ebayimg.com/images/g/LcEAAeSwdR9oEXJk/s-l1200.jpg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10069,
@@ -5877,9 +5768,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Purple Brand Black Reflective Repair jeans"
+    ]
   },
   {
     "handle": "purple-brand-superlight-oil-repair",
@@ -5891,8 +5780,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/purple-brand.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 840068436393,
@@ -5993,8 +5882,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "purple-brand-worn-slashed-paint",
@@ -6006,8 +5894,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/purple-brand.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 197027176020,
@@ -6108,8 +5996,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "purple-jeans-black-oil-spill-ss25",
@@ -6121,8 +6008,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/purple-brand.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 65609443,
@@ -6160,8 +6047,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "rta-dion-hoodie--black-scattered",
@@ -6173,8 +6059,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/rta.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 194693275316,
@@ -6230,8 +6116,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "rta-lawerence-ls",
@@ -6243,8 +6128,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/rta.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 194693276504,
@@ -6306,8 +6191,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "rta-old-english-blu-h",
@@ -6319,8 +6203,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/rta.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 194693275453,
@@ -6376,8 +6260,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "rta-old-english-blue",
@@ -6389,8 +6272,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/rta.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 194693274968,
@@ -6446,8 +6329,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "rta-pullover-hoodie--black-old-english",
@@ -6459,8 +6341,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/rta.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 194693275248,
@@ -6516,8 +6398,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "rta-zev-pant",
@@ -6529,8 +6410,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/rta.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10201,
@@ -6577,8 +6458,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "rta-black-sinners",
@@ -6590,8 +6470,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/rta.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10156,
@@ -6692,8 +6572,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "rta-olivier-smoky",
@@ -6705,8 +6584,8 @@ export const products = [
     "totalStock": 7,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/rta.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 194693225274,
@@ -6807,8 +6686,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "rta-zev-oversized-zip-hoodie",
@@ -6820,8 +6698,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/rta.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 194693234139,
@@ -6877,8 +6755,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "serenede-euphoria-jeans",
@@ -6890,8 +6767,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/serenede.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10121,
@@ -6956,8 +6833,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "serenede-lucien-jeans",
@@ -6969,8 +6845,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/serenede.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10129,
@@ -7035,8 +6911,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "serenede-oud-stacked-jeans",
@@ -7048,8 +6923,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/serenede.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10112,
@@ -7123,8 +6998,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "serenede-rome-black",
@@ -7136,8 +7010,8 @@ export const products = [
     "totalStock": 7,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/serenede.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10415,
@@ -7211,8 +7085,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "serenede-sedona",
@@ -7224,8 +7097,8 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/serenede.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10399,
@@ -7299,8 +7172,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "serenede-shadow-33",
@@ -7312,8 +7184,8 @@ export const products = [
     "totalStock": 7,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/serenede.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10407,
@@ -7387,8 +7259,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "solitaire-set-blkwhite",
@@ -7400,8 +7271,8 @@ export const products = [
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/solitaire.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10277,
@@ -7421,8 +7292,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "solitaire-set-garwhite",
@@ -7434,8 +7304,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/solitaire.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10280,
@@ -7473,8 +7343,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "solitaire-set-red-blk",
@@ -7486,8 +7355,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/solitaire.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10270,
@@ -7543,8 +7412,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "sp5der-beluga-hoodie-cream",
@@ -7556,8 +7424,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/sp5der.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10780,
@@ -7595,8 +7463,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "sp5der-beluga-hoodie-royal-blue",
@@ -7608,8 +7475,8 @@ export const products = [
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/sp5der.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10774,
@@ -7638,8 +7505,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "sp5der-hoodie-blk-wht-m",
@@ -7651,8 +7517,8 @@ export const products = [
     "totalStock": 0,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/unbranded.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10808,
@@ -7663,8 +7529,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "stussy-la-hoodie-ash-heather",
@@ -7676,8 +7541,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://kream-phinf.pstatic.net/MjAyMjA1MDRfMjk5/MDAxNjUxNjUyNzU3NzQ4.itK7NpstSJQFA4FnBAqlYesUY5Tkm2EEaUMN3dQG03Eg.lZVOROGe7jIKzQ6mdVoKQh_UC-dOjHZfuy4nGNt4Ra0g.JPEG/a_411efc3707b146e88126b4a45ca8de66.jpg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10618,
@@ -7715,9 +7580,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Stussy ash-heather zip hoodie"
+    ]
   },
   {
     "handle": "stussy-la-zip-up-hoodie-black",
@@ -7729,8 +7592,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "https://127315472.cdn6.editmysite.com/uploads/1/2/7/3/127315472/4YXQU4N2ZU7R6BRP4BM7D7Q5.jpeg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10613,
@@ -7768,21 +7631,19 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Stussy Los Angeles black zip-up hoodie"
+    ]
   },
   {
     "handle": "supreme-beanie-box-blk",
     "name": "SUPREME BEANIE BOX BLK",
     "brand": "SUPREME",
-    "category": "Uncategorized",
+    "category": "Accessories",
     "description": "T he Supreme New Era Box Logo Beanie (FW24) in Black is a stylish and cozy accessory that combines streetwear fashion with winter warmth. This collaboration between Supreme and New Era showcases the iconic Box Logo design, prominently featured on the cuff of the beanie. Crafted from high-quality materials, this beanie offers both comfort and durability, making it perfect for chilly days and nights.    The sleek black color of this beanie makes it a versatile piece that can easily complement various outfits and styles. Whether you're hitting the streets or heading to a casual event, this Supreme x New Era beanie adds an element of urban sophistication to your look. The snug fit and soft texture ensure that you stay warm without compromising on style.    Our experts state this product is great for fashion-forward individuals who appreciate the blend of iconic branding and practical design. The Supreme New Era Box Logo Beanie is an essential accessory for those looking to make a statement while staying cozy during the colder months.",
     "price": 80,
     "totalStock": 0,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/supreme.svg",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/113/876/745/original/1708464_01.jpg.jpeg?action=crop&width=850",
     "imageIsTemporary": false,
     "variants": [
       {
@@ -7792,21 +7653,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "supreme-box-logo-beanie",
     "name": "SUPREME BOX LOGO BEANIE CREAM",
     "brand": "SUPREME",
-    "category": "Uncategorized",
+    "category": "Accessories",
     "description": "",
     "price": 80,
     "totalStock": 0,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/supreme.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 44862435,
@@ -7815,21 +7675,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "supreme-box-logo-beanie-pink",
     "name": "SUPREME BOX LOGO BEANIE PINK",
     "brand": "SUPREME",
-    "category": "Uncategorized",
+    "category": "Accessories",
     "description": "",
     "price": 80,
     "totalStock": 1,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/supreme.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 66305507,
@@ -7838,21 +7697,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "supreme-metallic-mesh-cap",
     "name": "SUPREME METALLIC MESH CAP",
     "brand": "SUPREME",
-    "category": "Uncategorized",
+    "category": "Accessories",
     "description": "",
     "price": 130,
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://cdn.imweb.me/thumbnail/20250125/9de528d350c9e.jpg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 199310217700,
@@ -7872,22 +7730,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Supreme black mesh 6-panel cap"
+    ]
   },
   {
     "handle": "supreme-socks-white",
     "name": "SUPREME SOCKS WHITE",
     "brand": "SUPREME",
-    "category": "Uncategorized",
+    "category": "Accessories",
     "description": "Supreme®/Hanes® \n Crew Socks (4 Pack) \n White \n Cotton blend Hanes® cushion comfort crew sock with jacquard logo at top.",
     "price": 50,
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "https://urbanstreetwearpr.com/cdn/shop/files/df089303d5ee13724d1307a71f2aee91.jpg?v=1715112733&width=1080",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 888977946725,
@@ -7896,22 +7752,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Supreme x Hanes white crew socks"
+    ]
   },
   {
     "handle": "valabasas-socks",
     "name": "VALABASAS SOCKS",
     "brand": "VALABASAS",
-    "category": "Uncategorized",
+    "category": "Accessories",
     "description": "",
     "price": 15,
     "totalStock": 2,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/valabasas.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 704415324217,
@@ -7931,21 +7785,20 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "valabasas-thatch-stacked-light-blue-wash-jeans",
     "name": "Valabasas Thatch Stacked Light Blue Wash Jeans",
     "brand": "VALABASAS",
-    "category": "Uncategorized",
+    "category": "Denim",
     "description": "Valabasas Thatch Stacked Light Blue Wash Jeans",
     "price": 120,
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/valabasas.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 50699492,
@@ -8001,20 +7854,19 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "valabasas-thatch-stacked-vintage-wash-jeans",
     "name": "Valabasas Thatch Stacked Vintage Wash Jeans",
     "brand": "VALABASAS",
-    "category": "Uncategorized",
+    "category": "Denim",
     "description": "Valabasas Thatch Stacked Vintage Wash Jeans",
     "price": 120,
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/valabasas.svg",
+    "image": "https://valabasas.com/cdn/shop/files/thatch-stacked-vintage-wash-8818977.jpg?v=1779572655&width=1500",
     "imageIsTemporary": false,
     "variants": [
       {
@@ -8071,8 +7923,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "vale-concrete-cross-ls",
@@ -8084,8 +7935,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/vale.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10107,
@@ -8123,8 +7974,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "vale-doghouse-tee-black",
@@ -8136,8 +7986,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/vale.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10532,
@@ -8184,8 +8034,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "vale-forever-classico-zip-up-black",
@@ -8197,8 +8046,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/vale.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10852,
@@ -8236,8 +8085,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "vale-forever-collage-zip-up-mono",
@@ -8249,8 +8097,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/vale.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10856,
@@ -8288,8 +8136,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "vale-forever-iceberg-zip-up-hoodie-blue",
@@ -8301,8 +8148,8 @@ export const products = [
     "totalStock": 6,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/vale.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10537,
@@ -8340,8 +8187,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "vale-forever-schwab-rugby-blue",
@@ -8353,8 +8199,8 @@ export const products = [
     "totalStock": 5,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/vale.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10542,
@@ -8392,8 +8238,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "vale-moonlight-pant",
@@ -8405,8 +8250,8 @@ export const products = [
     "totalStock": 4,
     "active": true,
     "activeOnline": true,
-    "image": "./brand-images/vale.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 10100,
@@ -8462,8 +8307,7 @@ export const products = [
         "active": true,
         "activeOnline": true
       }
-    ],
-    "imageSource": "brand-fallback"
+    ]
   },
   {
     "handle": "vale-t-sum-tee",
@@ -8475,8 +8319,8 @@ export const products = [
     "totalStock": 3,
     "active": true,
     "activeOnline": false,
-    "image": "./brand-images/vale.svg",
-    "imageIsTemporary": false,
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
+    "imageIsTemporary": true,
     "variants": [
       {
         "sku": 24494819,
@@ -8496,87 +8340,7 @@ export const products = [
         "active": true,
         "activeOnline": false
       }
-    ],
-    "imageSource": "brand-fallback"
-  },
-  {
-    "handle": "concept-fear-no-evil-hoodie",
-    "name": "CONCEPT FEAR NO EVIL HOODIE",
-    "brand": "CONCEPT",
-    "category": "Hoodies",
-    "description": "Concept graphic pullover hoodie with bold gothic Concept lettering and illustrated western/skull artwork. Product image is a representative Concept hoodie. Confirm exact colorway and store SKU before sale.",
-    "price": 100,
-    "totalStock": 0,
-    "active": true,
-    "activeOnline": true,
-    "image": "https://www.dtlr.com/cdn/shop/files/concept_DTCH-023-BLK_M-136_1200x1200.jpg?v=1763054325",
-    "imageIsTemporary": false,
-    "variants": [],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Concept Fear No Evil black hoodie, representative Concept hoodie"
-  },
-  {
-    "handle": "supreme-box-logo-beanie-black",
-    "name": "SUPREME BOX LOGO BEANIE BLACK",
-    "brand": "SUPREME",
-    "category": "Accessories",
-    "description": "Black rib-knit Supreme beanie with white Box Logo patch. Confirm exact season and store SKU before sale.",
-    "price": 80,
-    "totalStock": 0,
-    "active": true,
-    "activeOnline": true,
-    "image": "https://kream-phinf.pstatic.net/MjAyNTA3MzFfMTU0/MDAxNzUzODkzMDcyNjU2.SetKQkXCH_SjSOCVJIU3gP3qKtT7TnGOPJBUEMbeKMog.d3vmO5HqaozmCvZ97bpf1hw1gXcmTll8r14CG_x6_YAg.PNG/a_00d0bfc1038748eebcd95929994a7712.png",
-    "imageIsTemporary": false,
-    "variants": [],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Supreme New Era black Box Logo beanie product photo"
-  },
-  {
-    "handle": "prestige-angel-hoodie-cream",
-    "name": "PRESTIGE ANGEL HOODIE CREAM",
-    "brand": "PRESTIGE",
-    "category": "Hoodies",
-    "description": "Cream Prestige zip hoodie featuring a large angel/cherub front graphic and Prestige lettering. Representative angel hoodie image; confirm exact colorway and store SKU before sale.",
-    "price": 130,
-    "totalStock": 0,
-    "active": true,
-    "activeOnline": true,
-    "image": "https://prestigecollection.store/cdn/shop/files/4da15f54-9aee-4a24-80df-6b2973c781de.jpg?v=1775743937&width=1946",
-    "imageIsTemporary": false,
-    "variants": [],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Prestige Angel Hoodie cream with angel graphic"
-  },
-  {
-    "handle": "premium-disaster-blue-ice-jeans",
-    "name": "PREMIUM DISASTER BLUE ICE JEANS",
-    "brand": "PREMIUM DISASTER",
-    "category": "Jeans",
-    "description": "Premium Disaster light-blue washed denim jeans. Product photo is from the Premium Disaster Blue Ice denim listing. Confirm exact store SKU and sizes before sale.",
-    "price": 70,
-    "totalStock": 0,
-    "active": true,
-    "activeOnline": true,
-    "image": "https://premiumdisaster.com/cdn/shop/files/SAB_8679.jpg?v=1776690860&width=1024",
-    "imageIsTemporary": false,
-    "variants": [],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Premium Disaster Blue Ice jeans official product image"
-  },
-  {
-    "handle": "vale-forever-blue-stacked-denim",
-    "name": "VALE FOREVER BLUE STACKED DENIM JEANS",
-    "brand": "VALE",
-    "category": "Jeans",
-    "description": "Vale Forever blue stacked denim jeans with a slim leg and gathered stacking at the ankles. Representative Vale stacked denim image; confirm exact store SKU and sizes before sale.",
-    "price": 170,
-    "totalStock": 0,
-    "active": true,
-    "activeOnline": true,
-    "image": "https://cdn.whatsonthestar.com/uploads/1642267163981.png",
-    "imageIsTemporary": false,
-    "variants": [],
-    "imageSource": "matched-product-photo",
-    "imageMatchNote": "Vale Forever Blue Stack Denim image"
+    ]
   }
 ];
+export default products;

@@ -16,18 +16,19 @@
 \n@media(max-width:900px){.nav{gap:12px}.brand-grid{grid-template-columns:repeat(3,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.product-image{height:290px}.category-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.header{height:68px;padding:0 4vw}.logo img{width:145px;max-height:54px}.nav{display:none}.header-actions{gap:10px}.hero{min-height:470px;padding:8vw 6vw}.hero h1{font-size:52px}.section{padding:48px 5vw}.section h2{font-size:22px}.brand-grid{grid-template-columns:repeat(2,1fr)}.brand-card{min-height:120px}.category{height:230px}.product-image{height:240px}.brand-feature,.footer{display:flex;flex-direction:column;align-items:flex-start}.section-head{align-items:flex-start;flex-direction:column}.footer{gap:20px}}
 </style>
+<meta name="theme-color" content="#111111">
 </head>
 <body>
 <div class="announcement">PREMIUM STREETWEAR · SHOP THE LATEST COLLECTION</div>
 <header class="header">
-<a class="logo" href="#home" aria-label="Premium Stitches home"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGt4aHLpDE4cTApXShMxz3ujqYi2amdH2P-XtiwWKWdw&amp;s=10" alt="Premium Stitches logo"></a>
+<a class="logo" href="#home" aria-label="Premium Stitches home"><img src="premium-stitches-logo.svg" alt="Premium Stitches logo"></a>
 <nav class="nav"><a href="#new">NEW ARRIVALS</a><a href="#brands">SHOP BY BRAND</a><a href="#categories">CATEGORIES</a><a href="#shop">SHOP ALL</a></nav>
 <div class="header-actions"><button class="text-button" id="searchToggle">SEARCH</button><button class="bag-button" id="cartOpen">BAG (<span id="bagCount">0</span>)</button></div>
 </header>
-<div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="Search products or brands..." aria-label="Search products or brands"><div id="searchStatus" class="muted" aria-live="polite">Type a product name or brand, then press Enter to view results.</div></div>
+<div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="Search products or brands..."></div>
 <main id="home">
 <section class="hero"><div class="hero-copy"><div class="eyebrow">CURATED DESIGNER STREETWEAR</div><h1>MAKE YOUR<br>STATEMENT.</h1><p>Discover elevated streetwear, premium denim and standout pieces from the brands shaping modern style.</p><a class="btn" href="#new">SHOP NEW ARRIVALS</a></div></section>
-<section class="section" id="brands"><div class="section-head"><div><div class="kicker">THE LABELS WE LOVE</div><h2>SHOP BY BRAND</h2></div><span class="muted">Explore each brand's collection</span></div><div class="brand-grid" id="brandGrid"></div></section>
+<section class="section" id="brands"><div class="section-head"><div><div class="kicker">THE LABELS WE LOVE</div><h2>SHOP BY BRAND</h2></div><span class="muted">All store brands · Select a brand to shop</span></div><div class="brand-grid" id="brandGrid"></div></section>
 <section class="section" id="categories"><div class="section-head"><div><div class="kicker">FIND YOUR LOOK</div><h2>SHOP BY CATEGORY</h2></div></div><div class="category-grid">
 <a class="category" href="#shop" data-category-link="Tops"><img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=80" alt="Tops"><span>TOPS</span></a>
 <a class="category" href="#shop" data-category-link="Denim"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=80" alt="Denim"><span>DENIM</span></a>
@@ -37,64 +38,32 @@
 <section class="section" id="new"><div class="section-head"><div><div class="kicker">JUST LANDED</div><h2>NEW ARRIVALS</h2></div><a class="muted" href="#shop">VIEW ALL →</a></div><div class="product-grid" id="newProducts"></div></section>
 <section class="brand-feature"><div><h2>THE DETAILS MAKE THE DIFFERENCE.</h2><p>A considered edit of designer streetwear, contemporary fashion and everyday essentials.</p></div><a class="btn" href="#shop">EXPLORE THE STORE</a></section>
 <section class="section" id="shop"><div class="section-head"><div><div class="kicker">THE FULL EDIT</div><h2 id="shopHeading">SHOP ALL</h2></div></div><div class="filterbar" id="filters"></div><div class="product-grid" id="allProducts"></div></section></main>
-<footer class="footer">
-<div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGt4aHLpDE4cTApXShMxz3ujqYi2amdH2P-XtiwWKWdw&amp;s=10" alt="Premium Stitches logo"><p>Elevated streetwear. Curated for you.</p></div>
-<div><strong>CONTACT & VISIT</strong><br><a href="https://www.google.com/maps/search/?api=1&amp;query=2002+Annapolis+Mall%2C+Annapolis%2C+MD+21401" target="_blank" rel="noopener">2002 Annapolis Mall<br>Annapolis, MD 21401</a><br><a href="tel:+12672507109">267-250-7109</a><br><a href="mailto:pedro.premiumstitches@gmail.com">pedro.premiumstitches@gmail.com</a></div>
-<div><strong>HELP & INFORMATION</strong><br><a href="#">Shipping & Returns</a><br><a href="#">Privacy Policy</a><br><br><strong>FOLLOW US</strong><br><a href="#">Instagram</a><br><br><span>© PREMIUM STITCHES</span></div>
-</footer>
+<footer class="footer"><div><img src="premium-stitches-logo.svg" alt="Premium Stitches"><p>Elevated streetwear. Curated for you.</p></div><div><strong>HELP & INFORMATION</strong><br><a href="#">Shipping & Returns</a><br><a href="#">Contact</a><br><a href="#">Privacy Policy</a></div><div><strong>FOLLOW US</strong><br><a href="#">Instagram</a><br><br><span>Brand image sources: <a href="https://ksubi.com/">Ksubi</a> · <a href="https://purple-brand.com/">Purple Brand</a> · <a href="https://denimtears.com/">Denim Tears</a> · <a href="https://www.off---white.com/">Off-White</a> · <a href="https://www.godspeedstyle.com/">Godspeed</a></span><br><br>© PREMIUM STITCHES</div></footer>
 <div class="drawer-overlay" id="overlay"></div><aside class="cart-drawer" id="cart"><div class="drawer-head"><strong>YOUR BAG</strong><button id="cartClose" aria-label="Close bag">×</button></div><div id="cartItems" class="empty">Your bag is empty.</div><div id="cartTotal"></div><button class="checkout" id="checkout">CONTINUE TO CHECKOUT</button><p class="fineprint">Preview only. No payment is collected and no order is sent. Live checkout, shipping and inventory sync will be configured after the store owner approves the providers and Lightspeed connection.</p></aside>
 <script type="module">
 import { products as inventoryProducts } from './product-catalog.js';
 
-// Build the brand tiles from the complete product catalog so no brand is omitted.
-const brandImageOverrides={
- 'CONCEPT':'https://www.dtlr.com/cdn/shop/files/concept_DTCH-023-BLK_M-136_1200x1200.jpg?v=1763054325',
- 'SUPREME':'https://kream-phinf.pstatic.net/MjAyNTA3MzFfMTU0/MDAxNzUzODkzMDcyNjU2.SetKQkXCH_SjSOCVJIU3gP3qKtT7TnGOPJBUEMbeKMog.d3vmO5HqaozmCvZ97bpf1hw1gXcmTll8r14CG_x6_YAg.PNG/a_00d0bfc1038748eebcd95929994a7712.png',
- 'PRESTIGE':'https://prestigecollection.store/cdn/shop/files/4da15f54-9aee-4a24-80df-6b2973c781de.jpg?v=1775743937&width=1946',
- 'PREMIUM DISASTER':'https://premiumdisaster.com/cdn/shop/files/SAB_8679.jpg?v=1776690860&width=1024',
- 'VALE':'https://cdn.whatsonthestar.com/uploads/1642267163981.png',
- 'A BATHING APE':'https://int.bape.com/cdn/shop/files/0ZXSWM301141PBKX-pdp-1.jpg?v=1756983694&width=1200',
- 'FEAR OF GOD ESSENTIALS':'https://fearofgod.com/cdn/shop/files/192AS262071F_CLASSIC_FIT_FLEECE_ZIP_UP_HOODIE-VINTAGE_BLACK_WHITE_1.jpg?v=1770738701&width=1600',
- 'DENIM TEARS':'https://cdn.sanity.io/images/qsh6lkxs/production/cfcd8cad8df7f8a2a0e32dc791de1e17ca5f7a1f-1300x868.jpg',
- 'PURPLE BRAND':'https://cdn.shopify.com/s/files/1/1544/1395/files/PS26_P018-BDRL126_004_5cb089d3-36be-4883-b92d-d089720abd6e_300x%402x.jpg?v=1757615085',
- 'GODSPEED':'https://img.staticdj.com/f9c3b5bdcefff1f022d92e793943b18f.webp',
- 'SP5DER':'https://kingspider.co/cdn/shop/files/ST010FW26-MOSSHOODIE-1.jpg?format=webp&v=1791909566&width=1600',
- 'SERENEDE':'https://serenede.com/cdn/shop/files/SDN2.0-ERTH-28_F_00360.png?v=1769038604&width=1632',
- 'LAB OFF-WHITE':'https://i.mdel.net/i/db/2022/9/1767109/1767109-800w.jpg',
- 'RTA':'https://rta.com/cdn/shop/files/D_P4_Denim_2.png?v=1776983863&width=1200',
- 'MIXED EMOTION':'https://mixedemotion.net/cdn/shop/files/IMG-9267.jpg?v=1737472987&width=1200',
- 'HMBL':'https://www.stay-hmbl.com/cdn/shop/collections/IMG_3960.jpg?v=1758889763&width=832',
- 'EPTM':'https://eptmusa.com/cdn/shop/files/sunfade_mobile_2048x2048.jpg?v=1702014905',
- 'SOLITAIRE':'https://solitaireus.com/cdn/shop/files/S-10.png?v=1777975942&width=1200',
- 'VALABASAS':'https://variations-cdn.figpii.com/variations/valabasas/R_HP_Highlight_Category/straight_mobile.jpg?v=07021988',
- 'DENIM TEARS':'https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F04%2F16%2FftDenim-Tears-Denim-spring-summer-ss-2026-Campaign-ms-lauryn-hill.jpg?cbr=1&fit=max&q=90&w=960',
- 'SP5DER':'https://kingspider.co/cdn/shop/files/img20251023_18495250.jpg?v=1762199425&width=1024',
- 'STUSSY':'https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/38450-1681287124.jpg',
- 'FOREVER SITUATED':'https://thehutbxstore.com/cdn/shop/files/fsgreenset.webp?v=1762023914&width=1000',
- 'BB SIMON':'https://dudesboutique.com/cdn/shop/files/IMG-9901-1S.png?v=1706215411&width=1000'
-};
-
-const brandAsset=name=>'./brand-images/'+String(name||'unbranded').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.svg';
-const brandFallback=name=>brandImageOverrides[name]||brandAsset(name);
-const productImage=p=>{
- const image=String(p.image||'');
- // Use a brand campaign image whenever an exact product photo is unavailable.
- return (!image || image.startsWith('./brand-images/')) ? brandFallback(p.brand||'Unbranded') : image;
-};
 const products = inventoryProducts.map((p,index)=>({...p,id:index+1}));
-let activeBrand='All',activeCategory='All',query='',bag=(()=>{try{return JSON.parse(localStorage.getItem('ps_cart')||'[]')}catch{return []}})();
+let activeBrand='All',activeCategory='All',query='',bag=[];
 const money=n=>'$'+Number(n||0).toFixed(2);
 const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const categories=['All',...Array.from(new Set(products.map(p=>p.category||'Uncategorized'))).sort()];
 const allBrands=Array.from(new Set(products.map(p=>p.brand||'Unbranded'))).sort();
-
+const categoryFallbacks={
+ 'Hoodies':'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85',
+ 'Denim':'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85',
+ 'Pants':'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85',
+ 'Accessories':'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85',
+ 'T-Shirts':'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85',
+ 'Outerwear':'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=85',
+ 'Uncategorized':'https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85'
+};
+const productImage=p=>p.image||categoryFallbacks[p.category]||categoryFallbacks.Uncategorized;
 const brandGrid=document.getElementById('brandGrid');
-const brandCards=allBrands.map(name=>{
+brandGrid.innerHTML=allBrands.map(name=>{
  const sample=products.find(p=>(p.brand||'Unbranded')===name);
- const image=brandImageOverrides[name]||sample?.image||'./brand-images/unbranded.svg';
- return {name,image};
-});
-brandGrid.innerHTML=brandCards.map(b=>`<a class="brand-card" href="#shop" data-brand="${esc(b.name)}"><img src="${b.image}" alt="${esc(b.name)} product" loading="lazy" onerror="this.onerror=null;this.src=brandAsset('${esc(b.name)}')"><strong>${esc(b.name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`).join('');
+ return `<a class="brand-card" href="#shop" data-brand="${esc(name)}"><img src="${esc(productImage(sample||{}))}" alt="${esc(name)} collection" loading="lazy" onerror="this.onerror=null;this.src='${categoryFallbacks.Uncategorized}'"><strong>${esc(name.toUpperCase())}</strong><span>SHOP COLLECTION →</span></a>`;
+}).join('');
 
 function variantName(v){
  const vals=Object.values(v.options||{}).filter(Boolean);
@@ -112,7 +81,7 @@ function productCard(p){
  }).join('');
  const unavailable=!selected||Number(selected.stock)<=0;
  return `<article class="product-card" data-product="${p.id}">
-  <div class="product-image"><span class="product-tag">${p.activeOnline?'ONLINE':'NOT ONLINE'}</span><img src="${esc(productImage(p))}" alt="${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='${esc(brandFallback(p.brand||'Unbranded'))}';this.onerror=function(){this.onerror=null;this.src='${esc(brandAsset(p.brand||'Unbranded'))}'}"></div>
+  <div class="product-image"><span class="product-tag">${p.activeOnline?'ONLINE':'NOT ONLINE'}</span><img src="${esc(productImage(p))}" alt="${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='${categoryFallbacks[p.category]||categoryFallbacks.Uncategorized}'"></div>
   <div class="product-info">
    <div class="product-brand">${esc((p.brand||'Unbranded').toUpperCase())}</div>
    <div class="product-name">${esc(p.name)}</div>
@@ -136,8 +105,9 @@ function renderFilters(){
  const brandButtons=allBrands.map(b=>`<button class="filter ${activeBrand===b?'active':''}" data-brand-filter="${esc(b)}">${esc(b.toUpperCase())}</button>`).join('');
  document.getElementById('filters').innerHTML=`<div class="filter-label">CATEGORIES</div>${categoryButtons}<div class="filter-label">BRANDS</div>${brandButtons}`;
 }
-// New Arrivals uses the same image resolver as Shop All, including brand-image fallbacks.
-document.getElementById('newProducts').innerHTML=products.slice(0,8).map(productCard).join('');
+const featuredHandles=['concept-faith-zip-up-hoodie-whtgreen','supreme-beanie-box-blk','supreme-box-logo-beanie-pink','prestige-heather-angel','premium-disaster-black-ripped','valabasas-thatch-stacked-light-blue-wash-jeans'];
+const featuredProducts=featuredHandles.map(h=>products.find(p=>p.handle===h)).filter(Boolean);
+document.getElementById('newProducts').innerHTML=featuredProducts.map(productCard).join('');
 renderFilters();renderProducts();
 
 document.addEventListener('change',e=>{
@@ -168,21 +138,8 @@ document.addEventListener('click',e=>{
   renderBag();openCart();
  }
 });
-const searchInput=document.getElementById('searchInput');
-const searchStatus=document.getElementById('searchStatus');
-searchInput.addEventListener('input',e=>{
- query=e.target.value.trim();
- activeBrand='All';activeCategory='All';
- renderFilters();renderProducts();
- const filtered=products.filter(p=>(`${p.name} ${p.brand||''} ${p.category||''} ${p.description||''}`).toLowerCase().includes(query.toLowerCase()));
- searchStatus.textContent=query?`${filtered.length} result${filtered.length===1?'':'s'} found for “${query}”. Press Enter to view results.`:'Type a product name or brand, then press Enter to view results.';
-});
-searchInput.addEventListener('keydown',e=>{
- if(e.key==='Enter' && query){e.preventDefault();document.getElementById('shop').scrollIntoView({behavior:'smooth',block:'start'});}
- if(e.key==='Escape'){searchInput.value='';query='';renderFilters();renderProducts();searchStatus.textContent='Search cleared.';}
-});
+document.getElementById('searchInput').addEventListener('input',e=>{query=e.target.value;activeBrand='All';activeCategory='All';renderFilters();renderProducts();});
 function renderBag(){
- localStorage.setItem('ps_cart',JSON.stringify(bag));
  document.getElementById('bagCount').textContent=bag.length;
  document.getElementById('cartItems').innerHTML=bag.length?bag.map((item,i)=>`<div class="cart-line"><div>${esc(item.product.name)}<small>${esc(item.product.brand)} · ${esc(variantName(item.variant))} · SKU ${esc(item.variant.sku)}</small></div><div>${money(item.product.price)}<br><button data-remove="${i}" style="border:0;background:none;color:#888;font-size:10px;margin-top:7px;cursor:pointer">REMOVE</button></div></div>`).join(''):'Your bag is empty.';
  document.getElementById('cartTotal').innerHTML=bag.length?`<div class="cart-total"><span>SUBTOTAL</span><span>${money(bag.reduce((s,item)=>s+Number(item.product.price||0),0))}</span></div>`:'';
@@ -193,8 +150,7 @@ function closeCart(){document.getElementById('cart').classList.remove('open');do
 document.getElementById('cartOpen').onclick=openCart;
 document.getElementById('cartClose').onclick=closeCart;
 document.getElementById('overlay').onclick=closeCart;
-document.getElementById('searchToggle').onclick=()=>{const panel=document.getElementById('searchPanel');panel.classList.toggle('open');if(panel.classList.contains('open'))searchInput.focus();};
-document.getElementById('checkout').onclick=()=>{if(!bag.length){alert('Your bag is empty.');return;}localStorage.setItem('ps_cart',JSON.stringify(bag));window.location.href='checkout.html';};
-renderBag();
+document.getElementById('searchToggle').onclick=()=>document.getElementById('searchPanel').classList.toggle('open');
+document.getElementById('checkout').onclick=()=>alert('Demo checkout only. A live payment provider and shipping setup are required before accepting orders.');
 </script>
 </body></html>
