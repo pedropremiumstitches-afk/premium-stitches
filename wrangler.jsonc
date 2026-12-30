@@ -1,4 +1,3 @@
-
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "premium-stitches",
@@ -23,6 +22,5 @@
         "ProductViewers"
       ]
     }
-  ],
-  "previews": {}
+  ]
 }
