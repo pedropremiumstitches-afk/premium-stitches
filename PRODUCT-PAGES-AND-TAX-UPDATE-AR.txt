@@ -1,0 +1,17 @@
+PREMIUM STITCHES — PRODUCT PAGES + 6% TAX DISPLAY
+
+WHAT CHANGED
+- Added product.html, a dedicated product detail page. Each catalog item now opens its own URL: product.html?handle=PRODUCT-HANDLE.
+- Product photos and names in the homepage catalog link to the corresponding product page.
+- Product page uses the existing product-catalog.js catalog, product image, description, price, size/variant stock and SKU.
+- Add to Bag from a product page saves the same cart format used by the storefront and checkout.
+- Checkout now displays 6% estimated sales tax and includes it in the displayed estimated total.
+- Cart drawer explains that shipping is calculated at checkout, and displays the free-shipping threshold.
+
+IMPORTANT BEFORE LIVE PAYMENTS
+- This package does not include stripe-worker.js. The checkout page's 6% tax is currently a front-end estimate only. Update the Stripe Worker to calculate the applicable tax from its own verified SKU prices and apply it to the Stripe Checkout Session. Never trust a tax amount sent by the browser.
+- The existing Stripe Worker must also independently enforce free shipping only when verified merchandise subtotal is strictly greater than $1,000 (not $1,000 exactly).
+- Test Stripe in test mode before accepting real orders. This ZIP does not deploy itself and does not change Cloudflare.
+
+DEPLOY
+Upload all files and folders in this package to the root of the existing storefront project/repository, preserving the brand-images folder. Keep the separate checkout Worker and its secrets intact.
