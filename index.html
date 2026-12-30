@@ -15,6 +15,10 @@
 .catalog-count{font-size:11px;color:#777;margin:-12px 0 20px}
 \n@media(max-width:900px){.nav{gap:12px}.brand-grid{grid-template-columns:repeat(3,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.product-image{height:290px}.category-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.header{height:68px;padding:0 4vw}.logo img{width:145px;max-height:54px}.nav{display:none}.header-actions{gap:10px}.hero{min-height:470px;padding:8vw 6vw}.hero h1{font-size:52px}.section{padding:48px 5vw}.section h2{font-size:22px}.brand-grid{grid-template-columns:repeat(2,1fr)}.brand-card{min-height:120px}.category{height:230px}.product-image{height:240px}.brand-feature,.footer{display:flex;flex-direction:column;align-items:flex-start}.section-head{align-items:flex-start;flex-direction:column}.footer{gap:20px}}
+
+/* Premium Stitches daily giveaway */
+.promo-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:1000;display:none;align-items:center;justify-content:center;padding:18px}.promo-backdrop.open{display:flex}.promo-modal{position:relative;width:min(470px,100%);background:#fff;padding:30px 28px 26px;text-align:center;box-shadow:0 20px 70px #0006;border-top:5px solid #ed1c2e}.promo-close{position:absolute;right:12px;top:8px;border:0;background:none;font-size:26px;cursor:pointer;color:#555}.promo-logo{width:205px;max-height:76px;object-fit:contain;margin:4px auto 12px;display:block}.promo-kicker{font-size:10px;letter-spacing:2.5px;color:#777;font-weight:bold}.promo-modal h2{font-size:26px;letter-spacing:-.5px;margin:10px 0}.promo-modal p{font-size:13px;line-height:1.6;color:#666}.promo-prizes{background:#111;color:#fff;padding:15px;margin:18px 0;font-size:17px;font-weight:bold;letter-spacing:.3px}.promo-prizes small{display:block;font-size:9px;letter-spacing:2px;color:#ddd;margin-top:7px}.promo-form{display:grid;gap:10px;text-align:left}.promo-form input[type=email],.promo-form input[type=tel]{width:100%;padding:13px;border:1px solid #ccc;font-size:13px}.promo-consent{display:flex;align-items:flex-start;gap:8px;font-size:10px;line-height:1.5;color:#666}.promo-submit{background:#ed1c2e;color:#fff;border:0;padding:15px;font-size:10px;font-weight:bold;letter-spacing:1.5px;cursor:pointer}.promo-submit:disabled{opacity:.6}.promo-message{font-size:12px;line-height:1.5;margin-top:10px;color:#333;min-height:18px}.promo-message.error{color:#a00}.promo-message.success{color:#176b2c}.promo-foot{font-size:9px!important;color:#888!important;margin:12px 0 0!important}
+
 </style>
 </head>
 <body>
@@ -38,6 +42,26 @@
 <div><strong>HELP & INFORMATION</strong><br><a href="#">Shipping & Returns</a><br><a href="#">Privacy Policy</a><br><br><strong>FOLLOW US</strong><br><a href="#">Instagram</a><br><br><span>© PREMIUM STITCHES</span></div>
 </footer>
 <div class="drawer-overlay" id="overlay"></div><aside class="cart-drawer" id="cart"><div class="drawer-head"><strong>YOUR BAG</strong><button id="cartClose" aria-label="Close bag">×</button></div><div id="cartItems" class="empty">Your bag is empty.</div><div id="cartTotal"></div><button class="checkout" id="checkout">CONTINUE TO CHECKOUT</button><p class="fineprint">Preview only. No payment is collected and no order is sent. Live checkout, shipping and inventory sync will be configured after the store owner approves the providers and Lightspeed connection.</p></aside>
+
+<div class="promo-backdrop" id="promoBackdrop" aria-hidden="true">
+ <section class="promo-modal" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+  <button class="promo-close" id="promoClose" aria-label="Close">&times;</button>
+  <img class="promo-logo" src="./premium-stitches-logo.svg" alt="Premium Stitches">
+  <div class="promo-kicker">PREMIUM STITCHES · DAILY GIVEAWAY</div>
+  <h2 id="promoTitle">YOUR STYLE. YOUR REWARD.</h2>
+  <p>Enter for a chance to be one of today’s 10 winners.</p>
+  <div class="promo-prizes">10% OFF OR FREE DELIVERY<small>UP TO 10 WINNERS EACH DAY</small></div>
+  <form class="promo-form" id="promoSignup">
+   <input id="promoEmail" type="email" autocomplete="email" placeholder="Email address" required maxlength="180">
+   <input id="promoPhone" type="tel" autocomplete="tel" placeholder="Mobile phone number" required maxlength="25">
+   <label class="promo-consent"><input id="promoSmsConsent" type="checkbox" required> I agree to receive my giveaway result and promotional SMS from Premium Stitches. Message/data rates may apply. Reply STOP to opt out.</label>
+   <button class="promo-submit" id="promoSubmit" type="submit">ENTER THE GIVEAWAY</button>
+  </form>
+  <div class="promo-message" id="promoMessage" role="status" aria-live="polite"></div>
+  <p class="promo-foot">No purchase necessary. One entry per person per day. Your reward code will be sent to your email and mobile number if selected.</p>
+ </section>
+</div>
+
 <script type="module">
 import { products as inventoryProducts } from './product-catalog.js';
 
@@ -203,5 +227,16 @@ document.getElementById('overlay').onclick=closeCart;
 document.getElementById('searchToggle').onclick=()=>{const panel=document.getElementById('searchPanel');panel.classList.toggle('open');if(panel.classList.contains('open'))searchInput.focus();};
 document.getElementById('checkout').onclick=()=>{if(!bag.length){alert('Your bag is empty.');return;}localStorage.setItem('ps_cart',JSON.stringify(bag));window.location.href='checkout.html';};
 renderBag();
+
+// Daily promotion entry. API keys and winner selection stay on the checkout Worker.
+const PROMO_API_URL='https://premium-stitches-checkout.pedro-hilevelfashion.workers.dev';
+const promoBackdrop=document.getElementById('promoBackdrop');
+const promoMessage=document.getElementById('promoMessage');
+function closePromo(){promoBackdrop.classList.remove('open');promoBackdrop.setAttribute('aria-hidden','true');try{localStorage.setItem('ps_promo_closed_at',String(Date.now()))}catch{}}
+document.getElementById('promoClose').addEventListener('click',closePromo);
+promoBackdrop.addEventListener('click',e=>{if(e.target===promoBackdrop)closePromo()});
+try{const last=Number(localStorage.getItem('ps_promo_closed_at')||0);if(Date.now()-last>86400000)setTimeout(()=>{promoBackdrop.classList.add('open');promoBackdrop.setAttribute('aria-hidden','false')},2800)}catch{setTimeout(()=>promoBackdrop.classList.add('open'),2800)}
+document.getElementById('promoSignup').addEventListener('submit',async e=>{e.preventDefault();const button=document.getElementById('promoSubmit');button.disabled=true;button.textContent='ENTERING…';promoMessage.className='promo-message';promoMessage.textContent='';try{const r=await fetch(PROMO_API_URL+'/promo/signup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:document.getElementById('promoEmail').value.trim(),phone:document.getElementById('promoPhone').value.trim(),smsConsent:document.getElementById('promoSmsConsent').checked})});const d=await r.json();if(!r.ok)throw new Error(d.error||'Unable to enter the giveaway.');promoMessage.className='promo-message success';promoMessage.textContent=d.selected?`Congratulations! You won ${d.prize}. Your unique code was sent to your email and phone.`:'Your entry was received. If selected, your reward details will be sent to you.';if(d.selected){button.textContent='YOU WON!';}else{button.textContent='ENTRY RECEIVED';}try{localStorage.setItem('ps_promo_entry_day',d.day||new Date().toISOString().slice(0,10))}catch{}}catch(err){promoMessage.className='promo-message error';promoMessage.textContent=err.message||'Please try again later.';button.disabled=false;button.textContent='ENTER THE GIVEAWAY';}});
+
 </script>
 </body></html>
