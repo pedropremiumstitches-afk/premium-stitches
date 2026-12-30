@@ -1,0 +1,15 @@
+PREMIUM STITCHES — PATCH 17 SHIPPING THRESHOLD UPDATE
+
+Implemented in this package:
+- Merchandise subtotal strictly greater than $1,000: delivery shipping displays FREE SHIPPING and the checkout UI adds $0 shipping.
+- Merchandise subtotal of exactly $1,000 or less: the existing ZIP-based shipping estimate remains in effect.
+- Free store pickup remains free.
+- Cart drawer displays the free-shipping eligibility message.
+- Delivery ZIP code is still required for shipped orders.
+
+IMPORTANT — STRIPE BACKEND STILL NEEDS THE SAME RULE
+The ZIP supplied for this update does not contain stripe-worker.js. checkout.html calls the existing remote Stripe Worker at:
+https://premium-stitches-checkout.pedro-hilevelfashion.workers.dev
+The browser-side display cannot enforce shipping charges securely. The Stripe Worker must independently look up the submitted SKUs/prices and set shipping to $0 when the verified merchandise subtotal is greater than 100000 cents; otherwise it must apply its existing shipping fee. Do not treat a subtotal sent by the browser as authoritative.
+
+Before accepting live payments, update and test the Stripe Worker as well. Test $999.99, $1,000.00, and $1,000.01, both delivery and store pickup.

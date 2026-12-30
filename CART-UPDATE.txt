@@ -1,0 +1,19 @@
+PREMIUM STITCHES — CART / CHECKOUT UPDATE
+
+Added to the storefront bag drawer:
+- Product thumbnail using the catalog product image (brand fallback if no product photo exists).
+- Quantity decrease and increase controls.
+- Quantity-aware line totals, subtotal, and bag item count.
+- Remove item control.
+- Repeated adds of the same SKU combine into one line and respect listed stock.
+
+Added to checkout order summary:
+- Product thumbnail and product/variant details.
+- Quantity decrease and increase controls.
+- Remove item control.
+- Quantity-aware subtotal and estimated total.
+- Checkout request sends each SKU with its selected quantity.
+
+The existing free-shipping frontend threshold update is retained: merchandise subtotal must be greater than $1,000. This is still a frontend display/estimate rule; the separate Stripe Worker must enforce the same rule server-side before it can be considered secure/complete.
+
+Deploy the contents of this folder as the storefront Worker. Keep the separate premium-stitches-checkout Worker and its secrets unchanged.
