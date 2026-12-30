@@ -3,9 +3,19 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "premium-stitches",
   "compatibility_date": "2026-12-22",
+  "main": "worker.js",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "binding": "ASSETS"
   },
+  "durable_objects": {
+    "bindings": [
+      { "name": "PRODUCT_VIEWERS", "class_name": "ProductViewers" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["ProductViewers"] }
+  ],
   "previews": {}
 }
 
