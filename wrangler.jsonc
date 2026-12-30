@@ -1,4 +1,3 @@
-
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "premium-stitches",
@@ -10,12 +9,18 @@
   },
   "durable_objects": {
     "bindings": [
-      { "name": "PRODUCT_VIEWERS", "class_name": "ProductViewers" }
+      {
+        "name": "PRODUCT_VIEWERS",
+        "class_name": "ProductViewers"
+      }
     ]
   },
   "migrations": [
-    { "tag": "v1", "new_sqlite_classes": ["ProductViewers"] }
-  ],
-  "previews": {}
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "ProductViewers"
+      ]
+    }
+  ]
 }
-
